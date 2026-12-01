@@ -33,8 +33,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-09-15 18:23:36.425372",
-      "last_modified": "2026-09-15 18:23:36.425372",
+      "created": "2026-12-01 18:15:18.894802",
+      "last_modified": "2026-12-01 18:15:18.894802",
       "vintage": {},
       "row_count": 24960,
       "entity_count": 3120,
@@ -6429,7 +6429,7 @@
     {
       "bytes": 729162,
       "encoding": "windows-1252",
-      "md5": "552ed29cc7197f63e5b4e4de2c9ededc",
+      "md5": "63fdf0a891041c881f3eb44a7a7603bd",
       "format": "csv",
       "name": "monthly_injury.csv",
       "filename": "monthly_injury.csv.gz",
@@ -6457,8 +6457,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-09-15 18:23:35.805371",
-      "last_modified": "2026-09-15 18:23:35.805371",
+      "created": "2026-12-01 18:15:18.600806",
+      "last_modified": "2026-12-01 18:15:18.600806",
       "vintage": {},
       "row_count": 29016,
       "entity_count": 52,
@@ -6652,8 +6652,8 @@
             "missing": 0,
             "table": {
               "<15 Years": 4836,
-              "15-25 Years": 4836,
-              "25-45 Years": 4836,
+              "15-24 Years": 4836,
+              "25-44 Years": 4836,
               "45-64 Years": 4836,
               "65+ Years": 4836,
               "Total": 4836
@@ -6895,12 +6895,12 @@
           }
         ]
       },
-      "sha512": "88f7c888ba993bc3a65e738649836f93d3aa4e41a33d4a98452d7c98f076c6a7e24aff2c6b49c33adc84c5cdd4ee3945fd141da19eb2915859f54d3c62782c64"
+      "sha512": "c035b28ec9dfa50182e11074e8ce3cca03731c6e12441c1194c03833f399128afe9290216ad4e2d50e174f76f3b3ddebfd6a0992084f02bc0b9c8828133d5a8d"
     },
     {
       "bytes": 87680,
       "encoding": "windows-1252",
-      "md5": "72b26195a4cc57f633f6cfde63cfec22",
+      "md5": "56b0d3ad4d44cbd247cccdc2112a36bc",
       "format": "csv",
       "name": "yearly_injury.csv",
       "filename": "yearly_injury.csv.gz",
@@ -6928,8 +6928,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-09-15 18:23:36.109371",
-      "last_modified": "2026-09-15 18:23:36.109371",
+      "created": "2026-12-01 18:15:18.756804",
+      "last_modified": "2026-12-01 18:15:18.756804",
       "vintage": {},
       "row_count": 2496,
       "entity_count": 52,
@@ -7038,8 +7038,8 @@
             "missing": 0,
             "table": {
               "<15 Years": 416,
-              "15-25 Years": 416,
-              "25-45 Years": 416,
+              "15-24 Years": 416,
+              "25-44 Years": 416,
               "45-64 Years": 416,
               "65+ Years": 416,
               "Total": 416
@@ -7281,7 +7281,7 @@
           }
         ]
       },
-      "sha512": "d1242608fcea5d201771ac593436c35c65783862546db9d3623c0afe6eea7d5f7603cdedb7473a9488fa044bfdd090c33c32bfb4b0b1ea3429d21c55b6a28cb0"
+      "sha512": "c2ab68173b1023f1419d828d1466e2fd3b2a4de1263c0a84a51546340e468f870227a7c183671ac01802bd4303c1556db037c528bac534491cbe245580d3fc56"
     }
   ],
   "measure_info": {
@@ -7533,10 +7533,122 @@
       "state": "unchanged"
     },
     "monthly_injury.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": ["15-24 Years", "25-44 Years"],
+          "dropped_levels": ["15-25 Years", "25-45 Years"]
+        },
+        "epic_n_ed_firearm": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_rate_ed_firearm": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_n_ed_opioid": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_n_ed_heat": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_rate_ed_opioid": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_rate_ed_heat": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_opioid": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_firearm": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_heat": {
+          "status": "present",
+          "same_type": true
+        }
+      }
     },
     "yearly_injury.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": ["15-24 Years", "25-44 Years"],
+          "dropped_levels": ["15-25 Years", "25-45 Years"]
+        },
+        "epic_n_ed_firearm": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_rate_ed_firearm": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_n_ed_opioid": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_n_ed_heat": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_rate_ed_opioid": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_rate_ed_heat": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_opioid": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_firearm": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_heat": {
+          "status": "present",
+          "same_type": true
+        }
+      }
     }
   }
 }
