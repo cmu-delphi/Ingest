@@ -5,116 +5,11 @@
     {
       "path": "build.R",
       "manual": false,
-      "last_run": "2026-12-01 20:02:12",
+      "last_run": "2026-12-03 07:20:25",
       "frequency": 0,
-      "run_time": 59.9,
+      "run_time": 50.332,
       "last_status": {
-        "log": [
-          "Rows: 3586 Columns: 9",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"",
-          "chr  (3): source, geography, epiyr",
-          "dbl  (5): scaled_cases, pcr_detections, epiwk, week, year",
-          "date (1): time",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "Rows: 18760 Columns: 7",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"",
-          "chr  (2): geography, age",
-          "dbl  (4): epic_pct_rsv_pos_tests, epic_pct_j12_j18_tested_rsv, epic_n_ed_j12...",
-          "date (1): time",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "Rows: 692881 Columns: 6",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"",
-          "chr  (1): geography",
-          "dbl  (4): percent_visits_rsv, percent_visits_flu, percent_visits_covid, is_s...",
-          "date (1): time",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "Rows: 1347730 Columns: 12",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"",
-          "chr   (1): geography",
-          "dbl  (10): gtrends_drug+overdose, gtrends_naloxone, gtrends_narcan, gtrends_...",
-          "date  (1): time",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "Rows: 104544 Columns: 8",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"",
-          "chr  (3): geography, age, serotype",
-          "dbl  (4): N_IPD, pct_IPD, pop, rate_IPD",
-          "date (1): time",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "Rows: 104544 Columns: 8",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"",
-          "chr  (3): geography, age, serotype",
-          "dbl  (4): N_IPD, pct_IPD, pop, rate_IPD",
-          "date (1): time",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "Rows: 104544 Columns: 8",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"",
-          "chr  (3): geography, age, serotype",
-          "dbl  (4): N_IPD, pct_IPD, pop, rate_IPD",
-          "date (1): time",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "Rows: 17 Columns: 4",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"",
-          "chr  (2): geography, serotype",
-          "dbl  (1): N_SSUAD",
-          "date (1): time",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r",
-          "",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.",
-          "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r"
-        ],
+        "log": ["", "Attaching package: ‘dplyr’", "", "The following objects are masked from ‘package:stats’:", "", "    filter, lag", "", "The following objects are masked from ‘package:base’:", "", "    intersect, setdiff, setequal, union", "", "", "Attaching package: ‘arrow’", "", "The following object is masked from ‘package:utils’:", "", "    timestamp", "", "", "Attaching package: ‘lubridate’", "", "The following object is masked from ‘package:arrow’:", "", "    duration", "", "The following objects are masked from ‘package:base’:", "", "    date, intersect, setdiff, union", "", "── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──", "✔ forcats 1.0.1     ✔ stringr 1.6.0", "✔ ggplot2 4.0.4     ✔ tibble  3.3.1", "✔ purrr   1.2.2     ✔ tidyr   1.3.2", "✔ readr   2.2.0     ", "── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──", "✖ lubridate::duration() masks arrow::duration()", "✖ dplyr::filter()       masks stats::filter()", "✖ dplyr::lag()          masks stats::lag()", "ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors", "Rows: 3586 Columns: 9", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"", "chr  (3): source, geography, epiyr", "dbl  (5): scaled_cases, pcr_detections, epiwk, week, year", "date (1): time", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "Rows: 18760 Columns: 7", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"", "chr  (2): geography, age", "dbl  (4): epic_pct_rsv_pos_tests, epic_pct_j12_j18_tested_rsv, epic_n_ed_j12...", "date (1): time", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "Rows: 692881 Columns: 6", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"", "chr  (1): geography", "dbl  (4): percent_visits_rsv, percent_visits_flu, percent_visits_covid, is_s...", "date (1): time", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "Rows: 1347730 Columns: 12", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"", "chr   (1): geography", "dbl  (10): gtrends_drug+overdose, gtrends_naloxone, gtrends_narcan, gtrends_...", "date  (1): time", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "Rows: 104544 Columns: 8", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"", "chr  (3): geography, age, serotype", "dbl  (4): N_IPD, pct_IPD, pop, rate_IPD", "date (1): time", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "Rows: 104544 Columns: 8", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"", "chr  (3): geography, age, serotype", "dbl  (4): N_IPD, pct_IPD, pop, rate_IPD", "date (1): time", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "Rows: 104544 Columns: 8", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"", "chr  (3): geography, age, serotype", "dbl  (4): N_IPD, pct_IPD, pop, rate_IPD", "date (1): time", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "Rows: 17 Columns: 4", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r── Column specification ────────────────────────────────────────────────────────", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rDelimiter: \",\"", "chr  (2): geography, serotype", "dbl  (1): N_SSUAD", "date (1): time", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r", "", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Use `spec()` to retrieve the full column specification for this data.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\rℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.", "⠙ processing bundle bundle_respiratory (./data/bundle_respiratory/build.R)\r"],
         "success": true
       }
     }
@@ -199,23 +94,23 @@
     ]
   },
   "dist_state": {
-    "./data/bundle_respiratory/dist/covid_ed_visits_by_county.parquet": "f2f14217e2acb2613c2e97ff78a6aa9e",
-    "./data/bundle_respiratory/dist/covid_overall_trends.parquet": "800121540704438da8f1e1841e1d3e1e",
-    "./data/bundle_respiratory/dist/covid_trends_by_age.parquet": "47ee39684ac9cefbfcd8915b1e998c4b",
-    "./data/bundle_respiratory/dist/flu_ed_visits_by_county.parquet": "a3f9ea7349b68da470bd14e13530d65f",
-    "./data/bundle_respiratory/dist/flu_overall_trends.parquet": "94246eeb592c79016fb1dbd72bd54d52",
-    "./data/bundle_respiratory/dist/flu_trends_by_age.parquet": "0674e2a0745f164e2cc80494a8ebc1b1",
-    "./data/bundle_respiratory/dist/other_measures_trends.parquet": "6f87a0ba42942a43e81ce175e164eefb",
-    "./data/bundle_respiratory/dist/pneumococcus_by_geography_year.parquet": "4ae52f67551a8c5cbf64c1325b9b7866",
-    "./data/bundle_respiratory/dist/pneumococcus_by_geography.parquet": "db606f14cbec5ef3cc7c6ecf137d7d76",
-    "./data/bundle_respiratory/dist/pneumococcus_comparison.parquet": "5bd128f5875aa7beef9e9c995766fbe0",
-    "./data/bundle_respiratory/dist/pneumococcus_serotype_trends.parquet": "eeef8921e750e6abc7a268e06c38a0cb",
-    "./data/bundle_respiratory/dist/rsv_ed_visits_by_county.parquet": "3e56a29de61cd44b0adc2650b46ea473",
-    "./data/bundle_respiratory/dist/rsv_google_dma.parquet": "28ff5f19ce0205b26c5f468f1f579722",
-    "./data/bundle_respiratory/dist/rsv_overall_trends.parquet": "0e09009c70426c98b45bfb4bfc610741",
-    "./data/bundle_respiratory/dist/rsv_positive_tests.parquet": "06aff5aa1219642c4631ad6bd3d8e6c3",
-    "./data/bundle_respiratory/dist/rsv_testing_pct.parquet": "82d1823d22a3888cfa77f44081d58440",
-    "./data/bundle_respiratory/dist/rsv_trends_by_age.parquet": "3ae4b4121a90763488871f61c9f6ff84",
+    "./data/bundle_respiratory/dist/covid_ed_visits_by_county.parquet": "6ffc494a1c770840e2ed896083cf6fef",
+    "./data/bundle_respiratory/dist/covid_overall_trends.parquet": "6773bbc6aa083f89f12f79a1fe8ee626",
+    "./data/bundle_respiratory/dist/covid_trends_by_age.parquet": "5f53e012b10e72c36efd7211f9ff8111",
+    "./data/bundle_respiratory/dist/flu_ed_visits_by_county.parquet": "5764e04d91ccf7a841e3dcb655f749c8",
+    "./data/bundle_respiratory/dist/flu_overall_trends.parquet": "2efb57965f94d6e89ae769a7d3c64c8d",
+    "./data/bundle_respiratory/dist/flu_trends_by_age.parquet": "8c12af1698f42d074b8fd2ba4a7a4cc1",
+    "./data/bundle_respiratory/dist/other_measures_trends.parquet": "dd1bc3c56711764bbeb44d69671e6ed1",
+    "./data/bundle_respiratory/dist/pneumococcus_by_geography_year.parquet": "c76a619b458a053dbaa826a03b60f893",
+    "./data/bundle_respiratory/dist/pneumococcus_by_geography.parquet": "8483cd54b7539b64a939aad78d636a6c",
+    "./data/bundle_respiratory/dist/pneumococcus_comparison.parquet": "a9968b6721573c9c5d537b6672877e7c",
+    "./data/bundle_respiratory/dist/pneumococcus_serotype_trends.parquet": "4e64150971292ab2b368315ff343a5fe",
+    "./data/bundle_respiratory/dist/rsv_ed_visits_by_county.parquet": "7fbaba931e728791681c023c1323e8e5",
+    "./data/bundle_respiratory/dist/rsv_google_dma.parquet": "875108c8b31b76bd737b5de2da1d07eb",
+    "./data/bundle_respiratory/dist/rsv_overall_trends.parquet": "d4208b1f14b6c01df497d6ca07c800e9",
+    "./data/bundle_respiratory/dist/rsv_positive_tests.parquet": "acbca438e7385d211202759fabd03493",
+    "./data/bundle_respiratory/dist/rsv_testing_pct.parquet": "37aaf28a4508148d4363ec40ea4377c9",
+    "./data/bundle_respiratory/dist/rsv_trends_by_age.parquet": "ea0d11ed9757278d0c1a31f01bddf7df",
     "./data/epic_resp_infections/standard/datapackage.json": "d536d6f3d56d2a41e4a5411e03b8f4c8",
     "./data/gtrends/standard/datapackage.json": "4c37afd94144b4e1235d6d5e2257aa31",
     "./data/nssp/standard/datapackage.json": "20ce803df502fd7971bd292c500325d9",
@@ -230,7 +125,7 @@
     "./data/abcs/standard/datapackage.json": "f4505e6ff9ed7795668701f07c196485",
     "./data/cdc_cfa_rt/standard/datapackage.json": "5c29203ec079682a79b98c31e176072c",
     "./data/nchs_mortality/standard/datapackage.json": "a1e6636094bcba1dd8d813894df4f7e4",
-    "./data/nnds/standard/datapackage.json": "6f660cda53bed32bd40d731571f7d51c"
+    "./data/nnds/standard/datapackage.json": "2850d5210a1fecea601badbf5e500111"
   },
   "checked": "2026-12-01 20:03:23",
   "check_results": {
@@ -242,7 +137,10 @@
     },
     "data/bundle_respiratory/dist/covid_trends_by_age.parquet": {
       "data": "geography_nas",
-      "measures": ["missing_info: date", "missing_info: age"]
+      "measures": [
+        "missing_info: date",
+        "missing_info: age"
+      ]
     },
     "data/bundle_respiratory/dist/flu_ed_visits_by_county.parquet": {
       "measures": "missing_info: fips"
@@ -251,41 +149,75 @@
       "measures": "missing_info: date"
     },
     "data/bundle_respiratory/dist/flu_trends_by_age.parquet": {
-      "measures": ["missing_info: date", "missing_info: age"]
+      "measures": [
+        "missing_info: date",
+        "missing_info: age"
+      ]
     },
     "data/bundle_respiratory/dist/other_measures_trends.parquet": {
-      "measures": ["missing_info: date", "missing_info: source", "missing_info: variable", "missing_info: value"]
+      "measures": [
+        "missing_info: date",
+        "missing_info: source",
+        "missing_info: variable",
+        "missing_info: value"
+      ]
     },
     "data/bundle_respiratory/dist/pneumococcus_by_geography_year.parquet": {
-      "measures": ["missing_info: serotype", "missing_info: year"]
+      "measures": [
+        "missing_info: serotype",
+        "missing_info: year"
+      ]
     },
     "data/bundle_respiratory/dist/pneumococcus_by_geography.parquet": {
-      "measures": ["missing_info: serotype", "missing_info: year"]
+      "measures": [
+        "missing_info: serotype",
+        "missing_info: year"
+      ]
     },
     "data/bundle_respiratory/dist/pneumococcus_comparison.parquet": {
-      "measures": ["missing_info: year", "missing_info: serotype"]
+      "measures": [
+        "missing_info: year",
+        "missing_info: serotype"
+      ]
     },
     "data/bundle_respiratory/dist/pneumococcus_serotype_trends.parquet": {
-      "measures": ["missing_info: serotype", "missing_info: year", "missing_info: age"]
+      "measures": [
+        "missing_info: serotype",
+        "missing_info: year",
+        "missing_info: age"
+      ]
     },
     "data/bundle_respiratory/dist/rsv_ed_visits_by_county.parquet": {
       "measures": "missing_info: fips"
     },
     "data/bundle_respiratory/dist/rsv_google_dma.parquet": {
-      "measures": ["missing_info: fips", "missing_info: date"]
+      "measures": [
+        "missing_info: fips",
+        "missing_info: date"
+      ]
     },
     "data/bundle_respiratory/dist/rsv_overall_trends.parquet": {
       "measures": "missing_info: date"
     },
     "data/bundle_respiratory/dist/rsv_positive_tests.parquet": {
-      "measures": ["missing_info: date", "missing_info: week", "missing_info: year"]
+      "measures": [
+        "missing_info: date",
+        "missing_info: week",
+        "missing_info: year"
+      ]
     },
     "data/bundle_respiratory/dist/rsv_testing_pct.parquet": {
       "data": "geography_nas",
-      "measures": ["missing_info: age", "missing_info: date"]
+      "measures": [
+        "missing_info: age",
+        "missing_info: date"
+      ]
     },
     "data/bundle_respiratory/dist/rsv_trends_by_age.parquet": {
-      "measures": ["missing_info: date", "missing_info: age"]
+      "measures": [
+        "missing_info: date",
+        "missing_info: age"
+      ]
     }
   },
   "source_state": {
@@ -306,6 +238,6 @@
     "./data/abcs/standard/uad.csv.gz": "345f174b35f74d44ab6072bdc5d60ec3",
     "./data/cdc_cfa_rt/standard/data.csv.gz": "60c8f0240b595083ec9e22e8b3b89fa8",
     "./data/nchs_mortality/standard/data_state_21_causes.csv.gz": "937c50dfd23c820aaacaafdd7a2081e8",
-    "./data/nnds/standard/data.csv.gz": "9336515a618c2f39ae61c1a619688dba"
+    "./data/nnds/standard/data.csv.gz": "62324334a5d41b97fa2bbd179480b542"
   }
 }
