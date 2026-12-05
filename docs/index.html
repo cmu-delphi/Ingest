@@ -24,7 +24,7 @@
     <nav class="navbar navbar-dark fixed-top">
       <div class="container-fluid">
         <a class="navbar-brand" href="#">PopHIVE Data Documentation</a>
-        <span class="navbar-text text-light">Last updated: December 04, 2026</span>
+        <span class="navbar-text text-light">Last updated: December 05, 2026</span>
       </div>
     </nav>
     <div class="container-fluid">
@@ -1447,19 +1447,19 @@
                     </tr>
                     <tr>
                       <td>
-                        <code>cdc_rt_rsv</code>
+                        <code>cdc_rt_flu</code>
                       </td>
-                      <td>RSV</td>
-                      <td>Median estimate of the effective reproduction number (Rt) for RSV, indicating whether the epidemic is growing (Rt &gt; 1) or declining (Rt &lt; 1).</td>
+                      <td>Influenza</td>
+                      <td>Median estimate of the effective reproduction number (Rt) for Influenza, indicating whether the epidemic is growing (Rt &gt; 1) or declining (Rt &lt; 1).</td>
                       <td>Rate</td>
                       <td>Reproduction number</td>
                     </tr>
                     <tr>
                       <td>
-                        <code>cdc_rt_flu</code>
+                        <code>cdc_rt_rsv</code>
                       </td>
-                      <td>Influenza</td>
-                      <td>Median estimate of the effective reproduction number (Rt) for Influenza, indicating whether the epidemic is growing (Rt &gt; 1) or declining (Rt &lt; 1).</td>
+                      <td>RSV</td>
+                      <td>Median estimate of the effective reproduction number (Rt) for RSV, indicating whether the epidemic is growing (Rt &gt; 1) or declining (Rt &lt; 1).</td>
                       <td>Rate</td>
                       <td>Reproduction number</td>
                     </tr>
@@ -1474,19 +1474,19 @@
                     </tr>
                     <tr>
                       <td>
-                        <code>cdc_rt_rsv_lower</code>
+                        <code>cdc_rt_flu_lower</code>
                       </td>
-                      <td>RSV</td>
-                      <td>Lower bound of the 95% credible interval for the Rt estimate for RSV.</td>
+                      <td>Influenza</td>
+                      <td>Lower bound of the 95% credible interval for the Rt estimate for Influenza.</td>
                       <td>Rate</td>
                       <td>Reproduction number</td>
                     </tr>
                     <tr>
                       <td>
-                        <code>cdc_rt_flu_lower</code>
+                        <code>cdc_rt_rsv_lower</code>
                       </td>
-                      <td>Influenza</td>
-                      <td>Lower bound of the 95% credible interval for the Rt estimate for Influenza.</td>
+                      <td>RSV</td>
+                      <td>Lower bound of the 95% credible interval for the Rt estimate for RSV.</td>
                       <td>Rate</td>
                       <td>Reproduction number</td>
                     </tr>
@@ -1501,19 +1501,19 @@
                     </tr>
                     <tr>
                       <td>
-                        <code>cdc_rt_rsv_upper</code>
+                        <code>cdc_rt_flu_upper</code>
                       </td>
-                      <td>RSV</td>
-                      <td>Upper bound of the 95% credible interval for the Rt estimate for RSV.</td>
+                      <td>Influenza</td>
+                      <td>Upper bound of the 95% credible interval for the Rt estimate for Influenza.</td>
                       <td>Rate</td>
                       <td>Reproduction number</td>
                     </tr>
                     <tr>
                       <td>
-                        <code>cdc_rt_flu_upper</code>
+                        <code>cdc_rt_rsv_upper</code>
                       </td>
-                      <td>Influenza</td>
-                      <td>Upper bound of the 95% credible interval for the Rt estimate for Influenza.</td>
+                      <td>RSV</td>
+                      <td>Upper bound of the 95% credible interval for the Rt estimate for RSV.</td>
                       <td>Rate</td>
                       <td>Reproduction number</td>
                     </tr>
@@ -1528,19 +1528,19 @@
                     </tr>
                     <tr>
                       <td>
-                        <code>cdc_rt_rsv_p_growing</code>
+                        <code>cdc_rt_flu_p_growing</code>
                       </td>
-                      <td>RSV</td>
-                      <td>Probability that Rt is above 1.0, indicating epidemic growth, for RSV.</td>
+                      <td>Influenza</td>
+                      <td>Probability that Rt is above 1.0, indicating epidemic growth, for Influenza.</td>
                       <td>Percent</td>
                       <td>Probability (0-1)</td>
                     </tr>
                     <tr>
                       <td>
-                        <code>cdc_rt_flu_p_growing</code>
+                        <code>cdc_rt_rsv_p_growing</code>
                       </td>
-                      <td>Influenza</td>
-                      <td>Probability that Rt is above 1.0, indicating epidemic growth, for Influenza.</td>
+                      <td>RSV</td>
+                      <td>Probability that Rt is above 1.0, indicating epidemic growth, for RSV.</td>
                       <td>Percent</td>
                       <td>Probability (0-1)</td>
                     </tr>
@@ -11341,21 +11341,21 @@
                   <tbody>
                     <tr>
                       <td>
-                        <code>time</code>
-                      </td>
-                      <td>Time</td>
-                      <td>Date in MM-DD-YYYY format (Saturday for weekly data)</td>
-                      <td>date</td>
-                      <td>date</td>
-                    </tr>
-                    <tr>
-                      <td>
                         <code>geography</code>
                       </td>
                       <td>Geography</td>
                       <td>FIPS code identifier (00 = national, 2-digit = state, 5-digit = county)</td>
                       <td>identifier</td>
                       <td>FIPS code</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>time</code>
+                      </td>
+                      <td>Time</td>
+                      <td>Date in MM-DD-YYYY format (Saturday for weekly data)</td>
+                      <td>date</td>
+                      <td>date</td>
                     </tr>
                     <tr>
                       <td>
@@ -11368,12 +11368,21 @@
                     </tr>
                     <tr>
                       <td>
-                        <code>epic_pct_rsv_pos_tests</code>
+                        <code>epic_n_ed_j12_j18</code>
                       </td>
-                      <td>Percent positive</td>
-                      <td>Percent of tests among pneumonia admissions (ICD-10: J12-J18) that are positive for RSV.</td>
-                      <td>percent</td>
-                      <td>%</td>
+                      <td>Pneumonia (J12-J18)</td>
+                      <td>Number of Pneumonia (J12-J18) patients.</td>
+                      <td>integer</td>
+                      <td>encounters</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>epic_n_ed_j12_j18_suppressed_flag</code>
+                      </td>
+                      <td>Suppressed flag: pneumonia admissions (J12-J18)</td>
+                      <td>Indicates whether the value was suppressed and imputed.</td>
+                      <td>Binary</td>
+                      <td>0/1</td>
                     </tr>
                     <tr>
                       <td>
@@ -11386,19 +11395,37 @@
                     </tr>
                     <tr>
                       <td>
-                        <code>epic_n_ed_j12_j18</code>
+                        <code>epic_pct_j12_j18_tested_rsv_suppressed_flag</code>
                       </td>
-                      <td>Pneumonia (J12-J18)</td>
-                      <td>Number of Pneumonia (J12-J18) patients.</td>
-                      <td>integer</td>
-                      <td>encounters</td>
+                      <td>Suppressed flag: percent tested for RSV</td>
+                      <td>Indicates whether the value was suppressed (and left missing).</td>
+                      <td>Binary</td>
+                      <td>0/1</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>epic_pct_rsv_pos_tests</code>
+                      </td>
+                      <td>Percent with positive RSV test</td>
+                      <td>Percent of pneumonia admissions (ICD-10: J12-J18) with a positive RSV test.</td>
+                      <td>percent</td>
+                      <td>%</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <code>epic_pct_rsv_pos_tests_suppressed_flag</code>
+                      </td>
+                      <td>Suppressed flag: percent RSV positive</td>
+                      <td>Indicates whether the value was suppressed (and left missing).</td>
+                      <td>Binary</td>
+                      <td>0/1</td>
                     </tr>
                     <tr>
                       <td>
                         <code>suppressed_rsv_test</code>
                       </td>
                       <td>RSV Test Count Suppressed?</td>
-                      <td>Binary indicator: 1 if the RSV test encounter count was suppressed (fewer than 10), 0 otherwise.</td>
+                      <td>Binary indicator: 1 if the J12-J18 admission count was suppressed (10 or fewer), 0 otherwise.</td>
                       <td>binary</td>
                       <td></td>
                     </tr>

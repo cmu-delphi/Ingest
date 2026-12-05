@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 10521,
+      "bytes": 10511,
       "encoding": "windows-1252",
-      "md5": "f3c700277931c32c24676cb819c67307",
+      "md5": "41c3e1087ee52008a96f685ee7108cb2",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "c488c2d3af517d8bf17b4dd9d7447bac545796b5",
           "341313c799cd75b602152e55faa9439dd4f90204",
           "2c9484ca1dd5285775a6b7b0e809c8d951c93219",
           "0b6c47593fcc4ff85ac3b05ad2066059685967e0",
@@ -301,9 +302,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Fri Dec 4 07:10:41 2026 +0000",
           "Thu Dec 3 07:20:44 2026 +0000",
           "Wed Dec 2 07:17:02 2026 +0000",
           "Tue Dec 1 07:17:27 2026 +0000",
@@ -477,6 +480,7 @@
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled daily data update",
@@ -606,8 +610,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-04 07:10:18.240607",
-      "last_modified": "2026-12-04 07:10:18.240607",
+      "created": "2026-12-05 07:09:33.390855",
+      "last_modified": "2026-12-05 07:09:33.390855",
       "vintage": {},
       "row_count": 1058,
       "entity_count": 236,
@@ -982,7 +986,7 @@
           },
           {
             "name": "value",
-            "duplicates": 186,
+            "duplicates": 180,
             "info": {
               "id": "value",
               "short_name": "Health Alert Rate (Cases per 100k)",
@@ -1003,8 +1007,8 @@
             "time_range": [7, 14],
             "type": "float",
             "missing": 0,
-            "mean": 588.873629,
-            "sd": 1171.932382,
+            "mean": 595.951418,
+            "sd": 1183.477367,
             "min": 0,
             "max": 20000
           },
@@ -1036,7 +1040,7 @@
           },
           {
             "name": "date_scraped",
-            "duplicates": 1008,
+            "duplicates": 1007,
             "info": {
               "id": "date_scraped",
               "short_name": "Date Scraped",
@@ -1105,12 +1109,13 @@
               "12-01-2026": 18,
               "12-02-2026": 1,
               "12-03-2026": 1,
-              "12-04-2026": 107
+              "12-04-2026": 1,
+              "12-05-2026": 106
             }
           },
           {
             "name": "date_epic_updated",
-            "duplicates": 1018,
+            "duplicates": 1017,
             "info": {
               "id": "date_epic_updated",
               "short_name": "Date Epic Updated",
@@ -1169,12 +1174,13 @@
               "11-30-2026": 18,
               "12-01-2026": 1,
               "12-02-2026": 1,
-              "12-03-2026": 107
+              "12-03-2026": 1,
+              "12-04-2026": 106
             }
           }
         ]
       },
-      "sha512": "53dc61ed28b6615e70e3dbb993278147139998d7e5e998841ad8cf29d5b5b14e16e15f8a9cd818b2695de76268224218ecc04e163d943bbad5f981dee9b05d13"
+      "sha512": "5a854a50783b0d49fe0731df116c8b49967ea56d61ffd2c0b24ab1d6758fb144b91e49feda27cb1bb12b377e9ddde8e3491c8b7b70893831daa2116a9f1fc74d"
     }
   ],
   "measure_info": {
@@ -1328,13 +1334,13 @@
         "date_scraped": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-04-2026",
+          "added_levels": "12-05-2026",
           "dropped_levels": []
         },
         "date_epic_updated": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-03-2026",
+          "added_levels": "12-04-2026",
           "dropped_levels": []
         }
       }
