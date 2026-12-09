@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 11323,
+      "bytes": 11587,
       "encoding": "windows-1252",
-      "md5": "2224d53741990b22cddc8cbc8f8cbb94",
+      "md5": "06b8a70492df7c9b651082e01299c2cb",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "e1b863d3a672040ad3af84d3cae9ea8c0ce61baf",
           "08df88330d94d12eef0e33163d4855c741d7bb91",
           "8c807c8d328a55b48672eb1bea39ac845c70351b",
           "29c851d02a3521f492e09a9fe4d88c4465e591b9",
@@ -309,9 +310,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Tue Dec 8 07:10:00 2026 +0000",
           "Mon Dec 7 07:12:27 2026 +0000",
           "Sun Dec 6 07:10:11 2026 +0000",
           "Sat Dec 5 07:09:51 2026 +0000",
@@ -493,6 +496,7 @@
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled daily data update",
@@ -622,18 +626,18 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-08 07:09:41.663428",
-      "last_modified": "2026-12-08 07:09:41.663428",
+      "created": "2026-12-09 07:12:03.661628",
+      "last_modified": "2026-12-09 07:12:03.661628",
       "vintage": {},
-      "row_count": 1164,
-      "entity_count": 236,
+      "row_count": 1172,
+      "entity_count": 243,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 928,
+            "duplicates": 929,
             "info": [],
-            "time_range": [7, 15],
+            "time_range": [0, 8],
             "type": "string",
             "missing": 7,
             "table": {
@@ -660,7 +664,7 @@
               "08041": 5,
               "10": 4,
               "10001": 5,
-              "10003": 5,
+              "10003": 6,
               "12": 15,
               "12009": 13,
               "12015": 5,
@@ -743,13 +747,17 @@
               "28111": 4,
               "28121": 5,
               "29": 10,
+              "29001": 1,
               "29047": 14,
+              "29059": 1,
               "29095": 7,
+              "29105": 1,
               "30093": 5,
               "31": 4,
               "31055": 5,
               "31153": 5,
               "32031": 6,
+              "32510": 1,
               "33": 3,
               "34021": 5,
               "34029": 5,
@@ -780,6 +788,7 @@
               "38059": 12,
               "39": 15,
               "39055": 3,
+              "39071": 1,
               "39095": 9,
               "39103": 2,
               "39131": 2,
@@ -871,14 +880,16 @@
               "55063": 2,
               "55071": 5,
               "55089": 4,
-              "55123": 2
+              "55121": 1,
+              "55123": 2,
+              "55135": 1
             }
           },
           {
             "name": "time",
-            "duplicates": 1143,
+            "duplicates": 1151,
             "info": [],
-            "time_range": [7, 15],
+            "time_range": [0, 8],
             "type": "string",
             "missing": 0,
             "table": {
@@ -902,12 +913,12 @@
               "11-21-2026": 132,
               "11-28-2026": 135,
               "12-05-2026": 140,
-              "12-12-2026": 106
+              "12-12-2026": 114
             }
           },
           {
             "name": "condition",
-            "duplicates": 1141,
+            "duplicates": 1148,
             "info": {
               "id": "condition",
               "short_name": "Alerted Condition",
@@ -923,10 +934,11 @@
                 }
               ]
             },
-            "time_range": [7, 15],
+            "time_range": [0, 8],
             "type": "string",
             "missing": 0,
             "table": {
+              "Acute Bronchitis": 1,
               "Acute Pharyngitis": 76,
               "Acute Tonsillitis": 8,
               "Adenovirus": 21,
@@ -941,10 +953,10 @@
               "Heat Illness": 27,
               "Legionellosis": 8,
               "Lyme disease": 4,
-              "Measles": 48,
+              "Measles": 52,
               "Rabies": 4,
               "Salmonellosis": 7,
-              "Seasonal Influenza": 619,
+              "Seasonal Influenza": 622,
               "Strep Throat": 48,
               "Toxic Effect of Smoke": 3,
               "Valley Fever": 12,
@@ -954,7 +966,7 @@
           },
           {
             "name": "estimated_onset",
-            "duplicates": 1143,
+            "duplicates": 1149,
             "info": {
               "id": "estimated_onset",
               "short_name": "Estimated Onset Date",
@@ -970,7 +982,7 @@
                 }
               ]
             },
-            "time_range": [7, 15],
+            "time_range": [0, 8],
             "type": "string",
             "missing": 0,
             "table": {
@@ -994,12 +1006,14 @@
               "10-26-2026": 122,
               "11-02-2026": 81,
               "11-09-2026": 26,
-              "11-16-2026": 40
+              "11-16-2026": 40,
+              "11-23-2026": 6,
+              "11-30-2026": 2
             }
           },
           {
             "name": "value",
-            "duplicates": 286,
+            "duplicates": 224,
             "info": {
               "id": "value",
               "short_name": "Health Alert Rate (Cases per 100k)",
@@ -1017,17 +1031,17 @@
                 }
               ]
             },
-            "time_range": [7, 15],
+            "time_range": [0, 8],
             "type": "float",
             "missing": 0,
-            "mean": 633.808419,
-            "sd": 1172.936484,
+            "mean": 639.604608,
+            "sd": 1176.455236,
             "min": 0,
             "max": 20000
           },
           {
             "name": "partial_week_flag",
-            "duplicates": 1162,
+            "duplicates": 1170,
             "info": {
               "id": "partial_week_flag",
               "short_name": "Partial Week?",
@@ -1043,17 +1057,17 @@
                 }
               ]
             },
-            "time_range": [7, 15],
+            "time_range": [0, 8],
             "type": "integer",
             "missing": 0,
-            "mean": 0.373711,
-            "sd": 0.483996,
+            "mean": 0.383106,
+            "sd": 0.486351,
             "min": 0,
             "max": 1
           },
           {
             "name": "date_scraped",
-            "duplicates": 1112,
+            "duplicates": 1119,
             "info": {
               "id": "date_scraped",
               "short_name": "Date Scraped",
@@ -1069,7 +1083,7 @@
                 }
               ]
             },
-            "time_range": [7, 15],
+            "time_range": [0, 8],
             "type": "string",
             "missing": 0,
             "table": {
@@ -1124,12 +1138,13 @@
               "12-03-2026": 1,
               "12-04-2026": 1,
               "12-05-2026": 106,
-              "12-08-2026": 106
+              "12-08-2026": 37,
+              "12-09-2026": 77
             }
           },
           {
             "name": "date_epic_updated",
-            "duplicates": 1123,
+            "duplicates": 1130,
             "info": {
               "id": "date_epic_updated",
               "short_name": "Date Epic Updated",
@@ -1145,7 +1160,7 @@
                 }
               ]
             },
-            "time_range": [7, 15],
+            "time_range": [0, 8],
             "type": "string",
             "missing": 0,
             "table": {
@@ -1189,12 +1204,13 @@
               "12-01-2026": 1,
               "12-02-2026": 1,
               "12-03-2026": 1,
-              "12-04-2026": 212
+              "12-04-2026": 143,
+              "12-08-2026": 77
             }
           }
         ]
       },
-      "sha512": "22464943d528de5cea17fb1a5292292279016dbfe1ba70a4c8299ecd078aee81e25335befe7ccb93f4538fcde2c0b00b01944a77a70a503126ffd621b120cd13"
+      "sha512": "849d2c126eeea77091d8f182ace77b7435e5ffb6e7800137236298b258938c0f19f708d6201a979c3e9501a096baf61a01a9023b14185813b6d16f749046afa2"
     }
   ],
   "measure_info": {
@@ -1316,7 +1332,7 @@
         "geography": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": ["29001", "29059", "29105", "32510", "39071", "55121", "55135"],
           "dropped_levels": []
         },
         "time": {
@@ -1328,13 +1344,13 @@
         "condition": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "Acute Bronchitis",
           "dropped_levels": []
         },
         "estimated_onset": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": ["11-23-2026", "11-30-2026"],
           "dropped_levels": []
         },
         "value": {
@@ -1348,13 +1364,13 @@
         "date_scraped": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-08-2026",
-          "dropped_levels": "12-07-2026"
+          "added_levels": "12-09-2026",
+          "dropped_levels": []
         },
         "date_epic_updated": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "12-08-2026",
           "dropped_levels": []
         }
       }
