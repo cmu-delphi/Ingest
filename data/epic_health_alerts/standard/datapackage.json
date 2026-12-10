@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 11587,
+      "bytes": 11586,
       "encoding": "windows-1252",
-      "md5": "06b8a70492df7c9b651082e01299c2cb",
+      "md5": "61ac82325f8230830ae569a3e4ccc9f4",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "ea6526fd4d8ee5349903e3edf2e1e9f5ba07cbaa",
           "e1b863d3a672040ad3af84d3cae9ea8c0ce61baf",
           "08df88330d94d12eef0e33163d4855c741d7bb91",
           "8c807c8d328a55b48672eb1bea39ac845c70351b",
@@ -311,9 +312,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Wed Dec 9 07:12:25 2026 +0000",
           "Tue Dec 8 07:10:00 2026 +0000",
           "Mon Dec 7 07:12:27 2026 +0000",
           "Sun Dec 6 07:10:11 2026 +0000",
@@ -497,6 +500,7 @@
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled daily data update",
@@ -626,8 +630,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-09 07:12:03.661628",
-      "last_modified": "2026-12-09 07:12:03.661628",
+      "created": "2026-12-10 07:12:48.667717",
+      "last_modified": "2026-12-10 07:12:48.667717",
       "vintage": {},
       "row_count": 1172,
       "entity_count": 243,
@@ -1139,7 +1143,7 @@
               "12-04-2026": 1,
               "12-05-2026": 106,
               "12-08-2026": 37,
-              "12-09-2026": 77
+              "12-10-2026": 77
             }
           },
           {
@@ -1210,7 +1214,7 @@
           }
         ]
       },
-      "sha512": "849d2c126eeea77091d8f182ace77b7435e5ffb6e7800137236298b258938c0f19f708d6201a979c3e9501a096baf61a01a9023b14185813b6d16f749046afa2"
+      "sha512": "60cdc1e40527b27a5aa79744235e9eba91a01b597373865464b521d36bc7e0e17153d40b7997484b9dc03ec3ce0ec5395fe49cecf109366d2ffb9e111370b9a9"
     }
   ],
   "measure_info": {
@@ -1332,7 +1336,7 @@
         "geography": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["29001", "29059", "29105", "32510", "39071", "55121", "55135"],
+          "added_levels": [],
           "dropped_levels": []
         },
         "time": {
@@ -1344,13 +1348,13 @@
         "condition": {
           "status": "present",
           "same_type": true,
-          "added_levels": "Acute Bronchitis",
+          "added_levels": [],
           "dropped_levels": []
         },
         "estimated_onset": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["11-23-2026", "11-30-2026"],
+          "added_levels": [],
           "dropped_levels": []
         },
         "value": {
@@ -1364,13 +1368,13 @@
         "date_scraped": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-09-2026",
-          "dropped_levels": []
+          "added_levels": "12-10-2026",
+          "dropped_levels": "12-09-2026"
         },
         "date_epic_updated": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-08-2026",
+          "added_levels": [],
           "dropped_levels": []
         }
       }
