@@ -6,12 +6,13 @@
     {
       "bytes": 1772411,
       "encoding": "windows-1252",
-      "md5": "e3f47bbaccb2df04000c628b23277569",
+      "md5": "2b03a4041cc0e1848f9a2f05d1d5f20c",
       "format": "parquet",
       "name": "resistance_by_agent",
       "filename": "resistance_by_agent.parquet",
       "versions": {
         "hash": [
+          "7151908a4214ab9cbfceda208101f5ecbebafb76",
           "7073e651ba19357cc0536d2fd780d662599caeba",
           "2e3bfac1eacf08ea984f741214d216005b5c88fe",
           "febbc4cba45d1dcdc4bf4cdbae03353299e435ae",
@@ -25,9 +26,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Nov 10 23:52:16 2026 +0000",
           "Sat Oct 10 00:08:43 2026 +0000",
           "Tue Sep 8 23:55:17 2026 +0000",
           "Sat Aug 8 00:02:04 2026 +0000",
@@ -36,6 +39,7 @@
           "Tue Jun 9 12:07:10 2026 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
@@ -54,8 +58,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-10 23:49:39.909944",
-      "last_modified": "2026-11-10 23:49:39.909944",
+      "created": "2026-12-11 21:24:35.119667",
+      "last_modified": "2026-12-11 21:24:35.119667",
       "vintage": {},
       "row_count": 1142032,
       "entity_count": 52,
@@ -1227,10 +1231,10 @@
             "time_range": [11, 28],
             "type": "integer",
             "missing": 273730,
-            "mean": 55.043068,
-            "sd": 395.192751,
+            "mean": 55.04303,
+            "sd": 395.189991,
             "min": 0,
-            "max": 54703
+            "max": 54702
           },
           {
             "name": "meat_source",
@@ -1355,17 +1359,18 @@
           }
         ]
       },
-      "sha512": "c6bc4e5e666d82e40c2fb5ccffbed2ce4c8e00501f7c9085dba2dfe7ccce0c5fa7d51dea87100e2abc142b684f28ce309da1348a26bb5bb0f1d19c84aff5426a"
+      "sha512": "cfa2e1374b66e7d80695f3681afe3649833a0b35160f94e1091e3389c16efea83671cfd47eed6d4421f549e6d5a261e560c9fe436b630e478b66fe613509494b"
     },
     {
       "bytes": 1001809,
       "encoding": "windows-1252",
-      "md5": "46b9a5a0b2a1635e78182e185f915c8e",
+      "md5": "ef1843e6e5dd85d2eb30955c7a23bf65",
       "format": "parquet",
       "name": "resistance_by_pattern",
       "filename": "resistance_by_pattern.parquet",
       "versions": {
         "hash": [
+          "7151908a4214ab9cbfceda208101f5ecbebafb76",
           "7073e651ba19357cc0536d2fd780d662599caeba",
           "2e3bfac1eacf08ea984f741214d216005b5c88fe",
           "febbc4cba45d1dcdc4bf4cdbae03353299e435ae",
@@ -1379,9 +1384,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Nov 10 23:52:16 2026 +0000",
           "Sat Oct 10 00:08:43 2026 +0000",
           "Tue Sep 8 23:55:17 2026 +0000",
           "Sat Aug 8 00:02:04 2026 +0000",
@@ -1390,6 +1397,7 @@
           "Tue Jun 9 12:07:10 2026 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
@@ -1408,8 +1416,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-11-10 23:49:41.809982",
-      "last_modified": "2026-11-10 23:49:41.809982",
+      "created": "2026-12-11 21:24:37.256679",
+      "last_modified": "2026-12-11 21:24:37.256679",
       "vintage": {},
       "row_count": 1144329,
       "entity_count": 52,
@@ -1712,8 +1720,8 @@
             "time_range": [0, 26],
             "type": "integer",
             "missing": 281834,
-            "mean": 9.962799,
-            "sd": 207.792107,
+            "mean": 9.962796,
+            "sd": 207.791875,
             "min": 0,
             "max": 41401
           },
@@ -1733,14 +1741,14 @@
             "time_range": [0, 26],
             "type": "integer",
             "missing": 281834,
-            "mean": 95.633164,
-            "sd": 1112.424969,
+            "mean": 95.633117,
+            "sd": 1112.423695,
             "min": 0,
             "max": 54949
           }
         ]
       },
-      "sha512": "81e85cb15e53655b6cdbd8f525996782305988562676bc38b0cadb1dc9c229d88c0a357802efd9b057191d9549ea7399c0aa80277c63e288c8316b6acb450a22"
+      "sha512": "2725da4854ca2a403286c719d539f363310983fee0687d327dfbc398cedb82dabb0c18e4c88e0320915a7d2270aee18e8279dbc23e141a4fa2d1fb1a9b514cd7"
     }
   ],
   "measure_info": {

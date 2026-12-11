@@ -4,14 +4,15 @@
   "license": [],
   "resources": [
     {
-      "bytes": 35768,
+      "bytes": 35337,
       "encoding": "windows-1252",
-      "md5": "2ede1fcd8ab27f523350d85146ec668a",
+      "md5": "47ef34908cec46ebe32f41feef6dc759",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "5a85f41619d558f3911c5b7390f1acab04556f83",
           "f4fcef33b230e9ccc7cea1b7d59bb99eb6d471d7",
           "2bc0fb1b4640189e6cbf43f73d0e31a416a4a23f",
           "9ddae7271c11e63d72454be987a042c2a8cb0917",
@@ -54,6 +55,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -64,6 +66,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Fri Dec 4 18:47:37 2026 +0000",
           "Fri Nov 27 19:52:48 2026 +0000",
           "Fri Nov 20 19:53:26 2026 +0000",
           "Fri Nov 6 20:08:03 2026 +0000",
@@ -106,6 +109,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "updated respiratory bundle and epic_resp_infections; fixed Rt bug",
           "scheduled data build",
           "scheduled data build",
@@ -126,16 +130,16 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-04 18:15:44.813644",
-      "last_modified": "2026-12-04 18:15:44.813644",
+      "created": "2026-12-11 18:12:56.261358",
+      "last_modified": "2026-12-11 18:12:56.261358",
       "vintage": {},
-      "row_count": 1477,
-      "entity_count": 50,
+      "row_count": 1448,
+      "entity_count": 49,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 1427,
+            "duplicates": 1399,
             "info": [],
             "time_range": [0, 84],
             "type": "string",
@@ -180,7 +184,6 @@
               "40": 29,
               "41": 29,
               "42": 29,
-              "44": 29,
               "46": 29,
               "47": 29,
               "48": 29,
@@ -195,7 +198,7 @@
           },
           {
             "name": "time",
-            "duplicates": 1392,
+            "duplicates": 1363,
             "info": [],
             "time_range": [0, 84],
             "type": "string",
@@ -257,40 +260,40 @@
               "2026-05-24": 1,
               "2026-05-25": 1,
               "2026-05-26": 1,
-              "2026-11-03": 49,
-              "2026-11-04": 49,
-              "2026-11-05": 49,
-              "2026-11-06": 49,
-              "2026-11-07": 49,
-              "2026-11-08": 49,
-              "2026-11-09": 49,
-              "2026-11-10": 49,
-              "2026-11-11": 49,
-              "2026-11-12": 49,
-              "2026-11-13": 49,
-              "2026-11-14": 49,
-              "2026-11-15": 49,
-              "2026-11-16": 49,
-              "2026-11-17": 49,
-              "2026-11-18": 49,
-              "2026-11-19": 49,
-              "2026-11-20": 49,
-              "2026-11-21": 49,
-              "2026-11-22": 49,
-              "2026-11-23": 49,
-              "2026-11-24": 49,
-              "2026-11-25": 49,
-              "2026-11-26": 49,
-              "2026-11-27": 49,
-              "2026-11-28": 49,
-              "2026-11-29": 49,
-              "2026-11-30": 49,
-              "2026-12-01": 49
+              "2026-11-10": 48,
+              "2026-11-11": 48,
+              "2026-11-12": 48,
+              "2026-11-13": 48,
+              "2026-11-14": 48,
+              "2026-11-15": 48,
+              "2026-11-16": 48,
+              "2026-11-17": 48,
+              "2026-11-18": 48,
+              "2026-11-19": 48,
+              "2026-11-20": 48,
+              "2026-11-21": 48,
+              "2026-11-22": 48,
+              "2026-11-23": 48,
+              "2026-11-24": 48,
+              "2026-11-25": 48,
+              "2026-11-26": 48,
+              "2026-11-27": 48,
+              "2026-11-28": 48,
+              "2026-11-29": 48,
+              "2026-11-30": 48,
+              "2026-12-01": 48,
+              "2026-12-02": 48,
+              "2026-12-03": 48,
+              "2026-12-04": 48,
+              "2026-12-05": 48,
+              "2026-12-06": 48,
+              "2026-12-07": 48,
+              "2026-12-08": 48
             }
           },
           {
             "name": "cdc_rt_flu",
-            "duplicates": 197,
+            "duplicates": 233,
             "info": {
               "id": "cdc_rt_flu",
               "short_name": "Rt (Influenza)",
@@ -311,14 +314,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.062643,
-            "sd": 0.1301,
-            "min": 0.645,
-            "max": 1.3437
+            "mean": 1.052653,
+            "sd": 0.121955,
+            "min": 0.6911,
+            "max": 1.3595
           },
           {
             "name": "cdc_rt_rsv",
-            "duplicates": 421,
+            "duplicates": 433,
             "info": {
               "id": "cdc_rt_rsv",
               "short_name": "Rt (RSV)",
@@ -339,14 +342,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 116,
-            "mean": 1.299094,
-            "sd": 0.155114,
+            "mean": 1.252959,
+            "sd": 0.179087,
             "min": 0.7308,
-            "max": 1.7593
+            "max": 1.5798
           },
           {
             "name": "cdc_rt_covid",
-            "duplicates": 484,
+            "duplicates": 389,
             "info": {
               "id": "cdc_rt_covid",
               "short_name": "Rt (COVID-19)",
@@ -367,14 +370,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.076896,
-            "sd": 0.054337,
+            "mean": 1.050983,
+            "sd": 0.062183,
             "min": 0.8567,
-            "max": 1.2029
+            "max": 1.2251
           },
           {
             "name": "cdc_rt_flu_lower",
-            "duplicates": 235,
+            "duplicates": 200,
             "info": {
               "id": "cdc_rt_flu_lower",
               "short_name": "Rt lower 95% CI (Influenza)",
@@ -395,14 +398,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.009593,
-            "sd": 0.147691,
-            "min": 0.4829,
-            "max": 1.2997
+            "mean": 1.00133,
+            "sd": 0.132796,
+            "min": 0.5475,
+            "max": 1.3006
           },
           {
             "name": "cdc_rt_rsv_lower",
-            "duplicates": 426,
+            "duplicates": 367,
             "info": {
               "id": "cdc_rt_rsv_lower",
               "short_name": "Rt lower 95% CI (RSV)",
@@ -423,14 +426,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 116,
-            "mean": 1.174468,
-            "sd": 0.153652,
-            "min": 0.6605,
-            "max": 1.4416
+            "mean": 1.132149,
+            "sd": 0.201324,
+            "min": 0.4906,
+            "max": 1.423
           },
           {
             "name": "cdc_rt_covid_lower",
-            "duplicates": 536,
+            "duplicates": 337,
             "info": {
               "id": "cdc_rt_covid_lower",
               "short_name": "Rt lower 95% CI (COVID-19)",
@@ -451,14 +454,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.039649,
-            "sd": 0.056485,
+            "mean": 1.001539,
+            "sd": 0.075916,
             "min": 0.743,
-            "max": 1.1696
+            "max": 1.1857
           },
           {
             "name": "cdc_rt_flu_upper",
-            "duplicates": 248,
+            "duplicates": 218,
             "info": {
               "id": "cdc_rt_flu_upper",
               "short_name": "Rt upper 95% CI (Influenza)",
@@ -479,14 +482,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.118673,
-            "sd": 0.117656,
-            "min": 0.8152,
-            "max": 1.3946
+            "mean": 1.107341,
+            "sd": 0.11886,
+            "min": 0.84,
+            "max": 1.426
           },
           {
             "name": "cdc_rt_rsv_upper",
-            "duplicates": 341,
+            "duplicates": 344,
             "info": {
               "id": "cdc_rt_rsv_upper",
               "short_name": "Rt upper 95% CI (RSV)",
@@ -507,14 +510,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 116,
-            "mean": 1.4432,
-            "sd": 0.202463,
+            "mean": 1.392706,
+            "sd": 0.197348,
             "min": 0.7417,
-            "max": 2.5995
+            "max": 1.8185
           },
           {
             "name": "cdc_rt_covid_upper",
-            "duplicates": 427,
+            "duplicates": 437,
             "info": {
               "id": "cdc_rt_covid_upper",
               "short_name": "Rt upper 95% CI (COVID-19)",
@@ -535,14 +538,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.114925,
-            "sd": 0.061527,
+            "mean": 1.102523,
+            "sd": 0.058268,
             "min": 0.9292,
-            "max": 1.2719
+            "max": 1.3136
           },
           {
             "name": "cdc_rt_flu_p_growing",
-            "duplicates": 1442,
+            "duplicates": 1401,
             "info": {
               "id": "cdc_rt_flu_p_growing",
               "short_name": "Probability growing (Influenza)",
@@ -563,14 +566,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 0.328416,
-            "sd": 0.393555,
+            "mean": 0.420191,
+            "sd": 0.346315,
             "min": 0,
             "max": 1
           },
           {
             "name": "cdc_rt_rsv_p_growing",
-            "duplicates": 1465,
+            "duplicates": 1428,
             "info": {
               "id": "cdc_rt_rsv_p_growing",
               "short_name": "Probability growing (RSV)",
@@ -591,14 +594,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 116,
-            "mean": 0.929108,
-            "sd": 0.206206,
+            "mean": 0.830419,
+            "sd": 0.283814,
             "min": 0,
             "max": 1
           },
           {
             "name": "cdc_rt_covid_p_growing",
-            "duplicates": 1460,
+            "duplicates": 1401,
             "info": {
               "id": "cdc_rt_covid_p_growing",
               "short_name": "Probability growing (COVID-19)",
@@ -619,14 +622,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 0.915964,
-            "sd": 0.224235,
+            "mean": 0.58723,
+            "sd": 0.306149,
             "min": 0.0088,
             "max": 1
           }
         ]
       },
-      "sha512": "71caaf21509c226817d11b5e68eb28680e08ea30e5103035186de0d9afc064404884342102738d618f57859fa2cbfdd4780d6c153b31662ce0450cfabc888e82"
+      "sha512": "3e445389ef10b6ab5cac6f969391d4db2d3d042cdbcebd92eec4fe9cf78a9fbe61530b4bb7cd44c3d454ce2bfbaba19b266a96a7fbcccf825fa88cb2445bc7bd"
     }
   ],
   "measure_info": {
@@ -867,13 +870,13 @@
           "status": "present",
           "same_type": true,
           "added_levels": [],
-          "dropped_levels": ["12", "45"]
+          "dropped_levels": "44"
         },
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"],
-          "dropped_levels": ["2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02"]
+          "added_levels": ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"],
+          "dropped_levels": ["2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09"]
         },
         "cdc_rt_flu": {
           "status": "present",

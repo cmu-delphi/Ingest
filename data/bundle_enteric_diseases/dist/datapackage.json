@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 234133,
+      "bytes": 241860,
       "encoding": "windows-1252",
-      "md5": "3f098a725d287d9e0771fe93b53bf65c",
+      "md5": "b27b35982fabed5b0fed36f67a2d460c",
       "format": "parquet",
       "name": "enteric_diseases",
       "filename": "enteric_diseases.parquet",
       "versions": {
         "hash": [
+          "5a85f41619d558f3911c5b7390f1acab04556f83",
           "f4fcef33b230e9ccc7cea1b7d59bb99eb6d471d7",
           "2bc0fb1b4640189e6cbf43f73d0e31a416a4a23f",
           "d79057661d978fe2f14ba0fe5f9c8123ebcf707c",
@@ -64,6 +65,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -74,6 +76,7 @@
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Fri Dec 4 18:47:37 2026 +0000",
           "Fri Nov 27 19:52:48 2026 +0000",
           "Fri Nov 20 19:53:26 2026 +0000",
           "Tue Nov 17 19:52:17 2026 +0000",
@@ -126,6 +129,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "add epic to enterics bundle",
           "scheduled data build",
           "scheduled data build",
@@ -146,78 +150,78 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-04 18:44:01.297462",
-      "last_modified": "2026-12-04 18:44:01.297462",
+      "created": "2026-12-11 21:25:02.281821",
+      "last_modified": "2026-12-11 21:25:02.281821",
       "vintage": {},
-      "row_count": 215770,
+      "row_count": 216290,
       "entity_count": 52,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 215718,
+            "duplicates": 216238,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "Alabama": 4150,
-              "Alaska": 4135,
-              "Arizona": 4150,
-              "Arkansas": 4150,
-              "California": 4150,
-              "Colorado": 4150,
-              "Connecticut": 4150,
-              "Delaware": 4150,
-              "District of Columbia": 4150,
-              "Florida": 4150,
-              "Georgia": 4150,
-              "Hawaii": 4150,
-              "Idaho": 4150,
-              "Illinois": 4150,
-              "Indiana": 4150,
-              "Iowa": 4150,
-              "Kansas": 4150,
-              "Kentucky": 4150,
-              "Louisiana": 4150,
-              "Maine": 4150,
-              "Maryland": 4150,
-              "Massachusetts": 4150,
-              "Michigan": 4150,
-              "Minnesota": 4150,
-              "Mississippi": 4150,
-              "Missouri": 4150,
-              "Montana": 4150,
-              "Nebraska": 4150,
-              "Nevada": 4150,
-              "New Hampshire": 4150,
-              "New Jersey": 4150,
-              "New Mexico": 4150,
-              "New York": 4150,
-              "North Carolina": 4150,
-              "North Dakota": 4135,
-              "Ohio": 4150,
-              "Oklahoma": 4150,
-              "Oregon": 4150,
-              "Pennsylvania": 4150,
-              "Rhode Island": 4150,
-              "South Carolina": 4150,
-              "South Dakota": 4150,
-              "Tennessee": 4150,
-              "Texas": 4150,
-              "United States": 4150,
-              "Utah": 4150,
-              "Vermont": 4150,
-              "Virginia": 4150,
-              "Washington": 4150,
-              "West Virginia": 4150,
-              "Wisconsin": 4150,
-              "Wyoming": 4150
+              "Alabama": 4160,
+              "Alaska": 4145,
+              "Arizona": 4160,
+              "Arkansas": 4160,
+              "California": 4160,
+              "Colorado": 4160,
+              "Connecticut": 4160,
+              "Delaware": 4160,
+              "District of Columbia": 4160,
+              "Florida": 4160,
+              "Georgia": 4160,
+              "Hawaii": 4160,
+              "Idaho": 4160,
+              "Illinois": 4160,
+              "Indiana": 4160,
+              "Iowa": 4160,
+              "Kansas": 4160,
+              "Kentucky": 4160,
+              "Louisiana": 4160,
+              "Maine": 4160,
+              "Maryland": 4160,
+              "Massachusetts": 4160,
+              "Michigan": 4160,
+              "Minnesota": 4160,
+              "Mississippi": 4160,
+              "Missouri": 4160,
+              "Montana": 4160,
+              "Nebraska": 4160,
+              "Nevada": 4160,
+              "New Hampshire": 4160,
+              "New Jersey": 4160,
+              "New Mexico": 4160,
+              "New York": 4160,
+              "North Carolina": 4160,
+              "North Dakota": 4145,
+              "Ohio": 4160,
+              "Oklahoma": 4160,
+              "Oregon": 4160,
+              "Pennsylvania": 4160,
+              "Rhode Island": 4160,
+              "South Carolina": 4160,
+              "South Dakota": 4160,
+              "Tennessee": 4160,
+              "Texas": 4160,
+              "United States": 4160,
+              "Utah": 4160,
+              "Vermont": 4160,
+              "Virginia": 4160,
+              "Washington": 4160,
+              "West Virginia": 4160,
+              "Wisconsin": 4160,
+              "Wyoming": 4160
             }
           },
           {
             "name": "date",
-            "duplicates": 215417,
+            "duplicates": 215936,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -575,18 +579,19 @@
               "2026-11-07": 520,
               "2026-11-14": 520,
               "2026-11-21": 520,
-              "2026-11-28": 520
+              "2026-11-28": 520,
+              "2026-12-05": 520
             }
           },
           {
             "name": "measure",
-            "duplicates": 215745,
+            "duplicates": 216265,
             "info": {
               "levels": {
                 "campylobacteriosis": {
                   "id": "campylobacteriosis",
                   "name": "campylobacteriosis",
-                  "duplicates": 11840,
+                  "duplicates": 11885,
                   "info": {
                     "id": "campylobacteriosis",
                     "short_name": "Campylobacteriosis cases",
@@ -609,19 +614,19 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 1215.520354,
-                  "sd": 5665.467527,
+                  "mean": 1222.165609,
+                  "sd": 5696.458188,
                   "min": 0,
                   "max": 84966
                 },
                 "cholera": {
                   "id": "cholera",
                   "name": "cholera",
-                  "duplicates": 14583,
+                  "duplicates": 14640,
                   "info": {
                     "id": "cholera",
                     "short_name": "Cholera cases",
@@ -644,19 +649,19 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 0.08114,
-                  "sd": 0.498227,
+                  "mean": 0.081371,
+                  "sd": 0.498702,
                   "min": 0,
                   "max": 8
                 },
                 "giardiasis": {
                   "id": "giardiasis",
                   "name": "giardiasis",
-                  "duplicates": 13360,
+                  "duplicates": 13411,
                   "info": {
                     "id": "giardiasis",
                     "short_name": "Giardiasis cases",
@@ -679,19 +684,19 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 226.812226,
-                  "sd": 1056.06537,
+                  "mean": 227.872688,
+                  "sd": 1060.793424,
                   "min": 0,
                   "max": 15155
                 },
                 "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection": {
                   "id": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
                   "name": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
-                  "duplicates": 12318,
+                  "duplicates": 12358,
                   "info": {
                     "id": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
                     "short_name": "Salmonellosis cases",
@@ -714,19 +719,19 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 830.250959,
-                  "sd": 4025.747514,
+                  "mean": 836.017544,
+                  "sd": 4054.936419,
                   "min": 0,
-                  "max": 64304
+                  "max": 65905
                 },
                 "cyclosporiasis": {
                   "id": "cyclosporiasis",
                   "name": "cyclosporiasis",
-                  "duplicates": 13919,
+                  "duplicates": 13969,
                   "info": {
                     "id": "cyclosporiasis",
                     "short_name": "Cyclosporiasis cases",
@@ -749,19 +754,19 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 119.299616,
-                  "sd": 1236.91367,
+                  "mean": 123.431429,
+                  "sd": 1273.018879,
                   "min": 0,
-                  "max": 33608
+                  "max": 33667
                 },
                 "salmonella_typhi_infection": {
                   "id": "salmonella_typhi_infection",
                   "name": "salmonella_typhi_infection",
-                  "duplicates": 14384,
+                  "duplicates": 14440,
                   "info": {
                     "id": "salmonella_typhi_infection",
                     "short_name": "Typhoid fever cases",
@@ -784,19 +789,19 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 5.449767,
-                  "sd": 26.272436,
+                  "mean": 5.460236,
+                  "sd": 26.294135,
                   "min": 0,
                   "max": 424
                 },
                 "salmonella_paratyphi_infection": {
                   "id": "salmonella_paratyphi_infection",
                   "name": "salmonella_paratyphi_infection",
-                  "duplicates": 14483,
+                  "duplicates": 14540,
                   "info": {
                     "id": "salmonella_paratyphi_infection",
                     "short_name": "Paratyphoid cases",
@@ -819,19 +824,19 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 1.576069,
-                  "sd": 8.603431,
+                  "mean": 1.589324,
+                  "sd": 8.670549,
                   "min": 0,
                   "max": 149
                 },
                 "shiga_toxin_producing_escherichia_coli_stec": {
                   "id": "shiga_toxin_producing_escherichia_coli_stec",
                   "name": "shiga_toxin_producing_escherichia_coli_stec",
-                  "duplicates": 13404,
+                  "duplicates": 13453,
                   "info": {
                     "id": "shiga_toxin_producing_escherichia_coli_stec",
                     "short_name": "STEC cases",
@@ -854,19 +859,19 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 246.224849,
-                  "sd": 1167.438255,
+                  "mean": 247.791453,
+                  "sd": 1175.217333,
                   "min": 0,
-                  "max": 17981
+                  "max": 18494
                 },
                 "shigellosis": {
                   "id": "shigellosis",
                   "name": "shigellosis",
-                  "duplicates": 13253,
+                  "duplicates": 13304,
                   "info": {
                     "id": "shigellosis",
                     "short_name": "Shigellosis cases",
@@ -889,19 +894,19 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 285.975535,
-                  "sd": 1344.396294,
+                  "mean": 287.29531,
+                  "sd": 1350.099123,
                   "min": 0,
                   "max": 20639
                 },
                 "salmonella_paratyphi_infection_2": {
                   "id": "salmonella_paratyphi_infection_2",
                   "name": "salmonella_paratyphi_infection_2",
-                  "duplicates": 14537,
+                  "duplicates": 14594,
                   "info": {
                     "id": "salmonella_paratyphi_infection_2",
                     "short_name": "Paratyphoid cases (alt)",
@@ -924,12 +929,12 @@
                   },
                   "time_range": [
                     0,
-                    255
+                    256
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 0.404674,
-                  "sd": 4.036665,
+                  "mean": 0.403099,
+                  "sd": 4.028882,
                   "min": 0,
                   "max": 107
                 },
@@ -1540,21 +1545,21 @@
               "beam_outbreak_isolates_shigella": 5510,
               "beam_outbreak_isolates_stec": 5510,
               "beam_outbreak_isolates_vibrio": 5510,
-              "campylobacteriosis": 13312,
-              "cholera": 13312,
-              "cyclosporiasis": 13312,
-              "giardiasis": 13312,
-              "salmonella_paratyphi_infection": 13312,
-              "salmonella_paratyphi_infection_2": 13312,
-              "salmonella_typhi_infection": 13312,
-              "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection": 13312,
-              "shiga_toxin_producing_escherichia_coli_stec": 13312,
-              "shigellosis": 13312
+              "campylobacteriosis": 13364,
+              "cholera": 13364,
+              "cyclosporiasis": 13364,
+              "giardiasis": 13364,
+              "salmonella_paratyphi_infection": 13364,
+              "salmonella_paratyphi_infection_2": 13364,
+              "salmonella_typhi_infection": 13364,
+              "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection": 13364,
+              "shiga_toxin_producing_escherichia_coli_stec": 13364,
+              "shigellosis": 13364
             }
           },
           {
             "name": "value",
-            "duplicates": 210924,
+            "duplicates": 211421,
             "info": {
               "measure_column": "measure",
               "short_name": "Value",
@@ -1564,26 +1569,26 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 204.999221,
-            "sd": 1947.418896,
+            "mean": 206.664959,
+            "sd": 1961.704839,
             "min": 0,
             "max": 84966
           },
           {
             "name": "source",
-            "duplicates": 215768,
+            "duplicates": 216288,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
               "CDC BEAM Dashboard": 82650,
-              "CDC NNDSS": 133120
+              "CDC NNDSS": 133640
             }
           }
         ]
       },
-      "sha512": "3efc0226704f19135d2e902b7c4e559bfb3876fb1708d642ea968f4c84803b7d833ca3ee915f0a93491ec6e2788675d3a1365bc431e769af9e254497d5a96335"
+      "sha512": "7a2b63385ff5df808bdc9e4c497d85795369ac752cdb200addde4dd589925489750822ca510d2384df60f2a974883be1b3fa70cf5ed76775301342f26e4a4fab"
     },
     {
       "bytes": 2452883,
@@ -1648,8 +1653,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-04 18:44:10.130343",
-      "last_modified": "2026-12-04 18:44:10.130343",
+      "created": "2026-12-11 21:25:08.635857",
+      "last_modified": "2026-12-11 21:25:08.635857",
       "vintage": {},
       "row_count": 478701,
       "entity_count": 51,
@@ -2265,7 +2270,7 @@
     {
       "bytes": 1772411,
       "encoding": "windows-1252",
-      "md5": "e3f47bbaccb2df04000c628b23277569",
+      "md5": "2b03a4041cc0e1848f9a2f05d1d5f20c",
       "format": "parquet",
       "name": "resistance_by_agent",
       "filename": "resistance_by_agent.parquet",
@@ -2321,8 +2326,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-04 18:44:06.472393",
-      "last_modified": "2026-12-04 18:44:06.472393",
+      "created": "2026-12-11 21:25:05.475839",
+      "last_modified": "2026-12-11 21:25:05.475839",
       "vintage": {},
       "row_count": 1142032,
       "entity_count": 52,
@@ -3452,10 +3457,10 @@
             "time_range": [11, 28],
             "type": "integer",
             "missing": 273730,
-            "mean": 55.043068,
-            "sd": 395.192751,
+            "mean": 55.04303,
+            "sd": 395.189991,
             "min": 0,
-            "max": 54703
+            "max": 54702
           },
           {
             "name": "meat_source",
@@ -3564,12 +3569,12 @@
           }
         ]
       },
-      "sha512": "c6bc4e5e666d82e40c2fb5ccffbed2ce4c8e00501f7c9085dba2dfe7ccce0c5fa7d51dea87100e2abc142b684f28ce309da1348a26bb5bb0f1d19c84aff5426a"
+      "sha512": "cfa2e1374b66e7d80695f3681afe3649833a0b35160f94e1091e3389c16efea83671cfd47eed6d4421f549e6d5a261e560c9fe436b630e478b66fe613509494b"
     },
     {
       "bytes": 1001809,
       "encoding": "windows-1252",
-      "md5": "46b9a5a0b2a1635e78182e185f915c8e",
+      "md5": "ef1843e6e5dd85d2eb30955c7a23bf65",
       "format": "parquet",
       "name": "resistance_by_pattern",
       "filename": "resistance_by_pattern.parquet",
@@ -3625,8 +3630,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-04 18:44:09.060358",
-      "last_modified": "2026-12-04 18:44:09.060358",
+      "created": "2026-12-11 21:25:08.084854",
+      "last_modified": "2026-12-11 21:25:08.084854",
       "vintage": {},
       "row_count": 1144329,
       "entity_count": 52,
@@ -3891,8 +3896,8 @@
             "time_range": [0, 26],
             "type": "integer",
             "missing": 281834,
-            "mean": 9.962799,
-            "sd": 207.792107,
+            "mean": 9.962796,
+            "sd": 207.791875,
             "min": 0,
             "max": 41401
           },
@@ -3912,14 +3917,14 @@
             "time_range": [0, 26],
             "type": "integer",
             "missing": 281834,
-            "mean": 95.633164,
-            "sd": 1112.424969,
+            "mean": 95.633117,
+            "sd": 1112.423695,
             "min": 0,
             "max": 54949
           }
         ]
       },
-      "sha512": "81e85cb15e53655b6cdbd8f525996782305988562676bc38b0cadb1dc9c229d88c0a357802efd9b057191d9549ea7399c0aa80277c63e288c8316b6acb450a22"
+      "sha512": "2725da4854ca2a403286c719d539f363310983fee0687d327dfbc398cedb82dabb0c18e4c88e0320915a7d2270aee18e8279dbc23e141a4fa2d1fb1a9b514cd7"
     }
   ],
   "measure_info": {
@@ -3928,7 +3933,7 @@
         "campylobacteriosis": {
           "id": "campylobacteriosis",
           "name": "campylobacteriosis",
-          "duplicates": 11840,
+          "duplicates": 11885,
           "info": {
             "id": "campylobacteriosis",
             "short_name": "Campylobacteriosis cases",
@@ -3951,19 +3956,19 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 1215.520354,
-          "sd": 5665.467527,
+          "mean": 1222.165609,
+          "sd": 5696.458188,
           "min": 0,
           "max": 84966
         },
         "cholera": {
           "id": "cholera",
           "name": "cholera",
-          "duplicates": 14583,
+          "duplicates": 14640,
           "info": {
             "id": "cholera",
             "short_name": "Cholera cases",
@@ -3986,19 +3991,19 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 0.08114,
-          "sd": 0.498227,
+          "mean": 0.081371,
+          "sd": 0.498702,
           "min": 0,
           "max": 8
         },
         "giardiasis": {
           "id": "giardiasis",
           "name": "giardiasis",
-          "duplicates": 13360,
+          "duplicates": 13411,
           "info": {
             "id": "giardiasis",
             "short_name": "Giardiasis cases",
@@ -4021,19 +4026,19 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 226.812226,
-          "sd": 1056.06537,
+          "mean": 227.872688,
+          "sd": 1060.793424,
           "min": 0,
           "max": 15155
         },
         "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection": {
           "id": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
           "name": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
-          "duplicates": 12318,
+          "duplicates": 12358,
           "info": {
             "id": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
             "short_name": "Salmonellosis cases",
@@ -4056,19 +4061,19 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 830.250959,
-          "sd": 4025.747514,
+          "mean": 836.017544,
+          "sd": 4054.936419,
           "min": 0,
-          "max": 64304
+          "max": 65905
         },
         "cyclosporiasis": {
           "id": "cyclosporiasis",
           "name": "cyclosporiasis",
-          "duplicates": 13919,
+          "duplicates": 13969,
           "info": {
             "id": "cyclosporiasis",
             "short_name": "Cyclosporiasis cases",
@@ -4091,19 +4096,19 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 119.299616,
-          "sd": 1236.91367,
+          "mean": 123.431429,
+          "sd": 1273.018879,
           "min": 0,
-          "max": 33608
+          "max": 33667
         },
         "salmonella_typhi_infection": {
           "id": "salmonella_typhi_infection",
           "name": "salmonella_typhi_infection",
-          "duplicates": 14384,
+          "duplicates": 14440,
           "info": {
             "id": "salmonella_typhi_infection",
             "short_name": "Typhoid fever cases",
@@ -4126,19 +4131,19 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 5.449767,
-          "sd": 26.272436,
+          "mean": 5.460236,
+          "sd": 26.294135,
           "min": 0,
           "max": 424
         },
         "salmonella_paratyphi_infection": {
           "id": "salmonella_paratyphi_infection",
           "name": "salmonella_paratyphi_infection",
-          "duplicates": 14483,
+          "duplicates": 14540,
           "info": {
             "id": "salmonella_paratyphi_infection",
             "short_name": "Paratyphoid cases",
@@ -4161,19 +4166,19 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 1.576069,
-          "sd": 8.603431,
+          "mean": 1.589324,
+          "sd": 8.670549,
           "min": 0,
           "max": 149
         },
         "shiga_toxin_producing_escherichia_coli_stec": {
           "id": "shiga_toxin_producing_escherichia_coli_stec",
           "name": "shiga_toxin_producing_escherichia_coli_stec",
-          "duplicates": 13404,
+          "duplicates": 13453,
           "info": {
             "id": "shiga_toxin_producing_escherichia_coli_stec",
             "short_name": "STEC cases",
@@ -4196,19 +4201,19 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 246.224849,
-          "sd": 1167.438255,
+          "mean": 247.791453,
+          "sd": 1175.217333,
           "min": 0,
-          "max": 17981
+          "max": 18494
         },
         "shigellosis": {
           "id": "shigellosis",
           "name": "shigellosis",
-          "duplicates": 13253,
+          "duplicates": 13304,
           "info": {
             "id": "shigellosis",
             "short_name": "Shigellosis cases",
@@ -4231,19 +4236,19 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 285.975535,
-          "sd": 1344.396294,
+          "mean": 287.29531,
+          "sd": 1350.099123,
           "min": 0,
           "max": 20639
         },
         "salmonella_paratyphi_infection_2": {
           "id": "salmonella_paratyphi_infection_2",
           "name": "salmonella_paratyphi_infection_2",
-          "duplicates": 14537,
+          "duplicates": 14594,
           "info": {
             "id": "salmonella_paratyphi_infection_2",
             "short_name": "Paratyphoid cases (alt)",
@@ -4266,12 +4271,12 @@
           },
           "time_range": [
             0,
-            255
+            256
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 0.404674,
-          "sd": 4.036665,
+          "mean": 0.403099,
+          "sd": 4.028882,
           "min": 0,
           "max": 107
         },
@@ -5340,7 +5345,7 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-11-28",
+          "added_levels": "2026-12-05",
           "dropped_levels": []
         },
         "measure": {
@@ -5365,10 +5370,160 @@
       "state": "unchanged"
     },
     "resistance_by_agent.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "genus": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "species_serotype": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "antimicrobial_class": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "antimicrobial": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "test_method": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "pct_resistant": {
+          "status": "present",
+          "same_type": true
+        },
+        "n_resistant": {
+          "status": "present",
+          "same_type": true
+        },
+        "n_tested": {
+          "status": "present",
+          "same_type": true
+        },
+        "meat_source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "mic50": {
+          "status": "present",
+          "same_type": true
+        },
+        "mic90": {
+          "status": "present",
+          "same_type": true
+        },
+        "host_species": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "collection_source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "source_type": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        }
+      }
     },
     "resistance_by_pattern.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "genus": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "species_serotype": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "pattern": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "test_method": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "pct_resistant": {
+          "status": "present",
+          "same_type": true
+        },
+        "n_resistant": {
+          "status": "present",
+          "same_type": true
+        },
+        "n_tested": {
+          "status": "present",
+          "same_type": true
+        }
+      }
     }
   }
 }
