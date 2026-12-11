@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 11586,
+      "bytes": 11594,
       "encoding": "windows-1252",
-      "md5": "61ac82325f8230830ae569a3e4ccc9f4",
+      "md5": "d7b657ad280e77e741de2911aa27c1ea",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "8c8db64efcc2a827d27eb0f9a9882c3eff873dce",
           "ea6526fd4d8ee5349903e3edf2e1e9f5ba07cbaa",
           "e1b863d3a672040ad3af84d3cae9ea8c0ce61baf",
           "08df88330d94d12eef0e33163d4855c741d7bb91",
@@ -313,9 +314,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Thu Dec 10 07:16:05 2026 +0000",
           "Wed Dec 9 07:12:25 2026 +0000",
           "Tue Dec 8 07:10:00 2026 +0000",
           "Mon Dec 7 07:12:27 2026 +0000",
@@ -501,6 +504,7 @@
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled daily data update",
@@ -630,11 +634,11 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-10 07:12:48.667717",
-      "last_modified": "2026-12-10 07:12:48.667717",
+      "created": "2026-12-11 07:12:39.770084",
+      "last_modified": "2026-12-11 07:12:39.770084",
       "vintage": {},
-      "row_count": 1172,
-      "entity_count": 243,
+      "row_count": 1173,
+      "entity_count": 244,
       "schema": {
         "fields": [
           {
@@ -756,6 +760,7 @@
               "29059": 1,
               "29095": 7,
               "29105": 1,
+              "30031": 1,
               "30093": 5,
               "31": 4,
               "31055": 5,
@@ -891,7 +896,7 @@
           },
           {
             "name": "time",
-            "duplicates": 1151,
+            "duplicates": 1152,
             "info": [],
             "time_range": [0, 8],
             "type": "string",
@@ -917,12 +922,12 @@
               "11-21-2026": 132,
               "11-28-2026": 135,
               "12-05-2026": 140,
-              "12-12-2026": 114
+              "12-12-2026": 115
             }
           },
           {
             "name": "condition",
-            "duplicates": 1148,
+            "duplicates": 1149,
             "info": {
               "id": "condition",
               "short_name": "Alerted Condition",
@@ -960,7 +965,7 @@
               "Measles": 52,
               "Rabies": 4,
               "Salmonellosis": 7,
-              "Seasonal Influenza": 622,
+              "Seasonal Influenza": 623,
               "Strep Throat": 48,
               "Toxic Effect of Smoke": 3,
               "Valley Fever": 12,
@@ -970,7 +975,7 @@
           },
           {
             "name": "estimated_onset",
-            "duplicates": 1149,
+            "duplicates": 1150,
             "info": {
               "id": "estimated_onset",
               "short_name": "Estimated Onset Date",
@@ -1011,13 +1016,13 @@
               "11-02-2026": 81,
               "11-09-2026": 26,
               "11-16-2026": 40,
-              "11-23-2026": 6,
+              "11-23-2026": 7,
               "11-30-2026": 2
             }
           },
           {
             "name": "value",
-            "duplicates": 224,
+            "duplicates": 225,
             "info": {
               "id": "value",
               "short_name": "Health Alert Rate (Cases per 100k)",
@@ -1038,14 +1043,14 @@
             "time_range": [0, 8],
             "type": "float",
             "missing": 0,
-            "mean": 639.604608,
-            "sd": 1176.455236,
+            "mean": 643.881756,
+            "sd": 1177.135154,
             "min": 0,
             "max": 20000
           },
           {
             "name": "partial_week_flag",
-            "duplicates": 1170,
+            "duplicates": 1171,
             "info": {
               "id": "partial_week_flag",
               "short_name": "Partial Week?",
@@ -1064,14 +1069,14 @@
             "time_range": [0, 8],
             "type": "integer",
             "missing": 0,
-            "mean": 0.383106,
-            "sd": 0.486351,
+            "mean": 0.373402,
+            "sd": 0.483914,
             "min": 0,
             "max": 1
           },
           {
             "name": "date_scraped",
-            "duplicates": 1119,
+            "duplicates": 1120,
             "info": {
               "id": "date_scraped",
               "short_name": "Date Scraped",
@@ -1143,12 +1148,12 @@
               "12-04-2026": 1,
               "12-05-2026": 106,
               "12-08-2026": 37,
-              "12-10-2026": 77
+              "12-11-2026": 78
             }
           },
           {
             "name": "date_epic_updated",
-            "duplicates": 1130,
+            "duplicates": 1131,
             "info": {
               "id": "date_epic_updated",
               "short_name": "Date Epic Updated",
@@ -1209,12 +1214,12 @@
               "12-02-2026": 1,
               "12-03-2026": 1,
               "12-04-2026": 143,
-              "12-08-2026": 77
+              "12-10-2026": 78
             }
           }
         ]
       },
-      "sha512": "60cdc1e40527b27a5aa79744235e9eba91a01b597373865464b521d36bc7e0e17153d40b7997484b9dc03ec3ce0ec5395fe49cecf109366d2ffb9e111370b9a9"
+      "sha512": "44242893eccf609d9151e01f589dd04e60c13f6be26dbee0dfcfc87cbdce6ec3ecf11273b206edc90569469596f9f49cdd124e576d5791a9fbfe8e5b13241c0b"
     }
   ],
   "measure_info": {
@@ -1336,7 +1341,7 @@
         "geography": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "30031",
           "dropped_levels": []
         },
         "time": {
@@ -1368,14 +1373,14 @@
         "date_scraped": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-10-2026",
-          "dropped_levels": "12-09-2026"
+          "added_levels": "12-11-2026",
+          "dropped_levels": "12-10-2026"
         },
         "date_epic_updated": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
+          "added_levels": "12-10-2026",
+          "dropped_levels": "12-08-2026"
         }
       }
     }
