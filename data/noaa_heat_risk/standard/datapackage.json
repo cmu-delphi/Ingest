@@ -4,14 +4,15 @@
   "license": [],
   "resources": [
     {
-      "bytes": 10292010,
+      "bytes": 10291909,
       "encoding": "windows-1252",
-      "md5": "29b8da7c18e0456c2d071fd69913858f",
+      "md5": "7aff3c11743f72855b585f4b0d548cea",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
       "versions": {
         "hash": [
+          "8b995b8579294d4020b81b4407c073bbea8c9806",
           "8c8db64efcc2a827d27eb0f9a9882c3eff873dce",
           "ea6526fd4d8ee5349903e3edf2e1e9f5ba07cbaa",
           "e1b863d3a672040ad3af84d3cae9ea8c0ce61baf",
@@ -446,6 +447,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -516,6 +518,7 @@
           "danweinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Fri Dec 11 07:12:58 2026 +0000",
           "Thu Dec 10 07:16:05 2026 +0000",
           "Wed Dec 9 07:12:25 2026 +0000",
           "Tue Dec 8 07:10:00 2026 +0000",
@@ -949,6 +952,7 @@
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
+          "scheduled daily data update",
           "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled daily data update",
@@ -1030,8 +1034,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 07:12:28.367166",
-      "last_modified": "2026-12-11 07:12:28.367166",
+      "created": "2026-12-12 07:10:02.975555",
+      "last_modified": "2026-12-12 07:10:02.975555",
       "vintage": {},
       "row_count": 2695503,
       "entity_count": 3109,
@@ -5026,11 +5030,11 @@
               "2026-12-08": 3109,
               "2026-12-09": 3109,
               "2026-12-10": 3109,
-              "2026-12-12": 3109,
-              "2026-12-13": 3109,
+              "2026-12-11": 3109,
               "2026-12-14": 3109,
               "2026-12-15": 3109,
-              "2026-12-16": 3109
+              "2026-12-16": 3109,
+              "2026-12-17": 3109
             }
           },
           {
@@ -5062,14 +5066,14 @@
             "time_range": [0, 866],
             "type": "float",
             "missing": 0,
-            "mean": 0.558333,
-            "sd": 0.77903,
+            "mean": 0.558338,
+            "sd": 0.779031,
             "min": 0,
             "max": 4
           },
           {
             "name": "forecast_day",
-            "duplicates": 2695497,
+            "duplicates": 2695498,
             "info": {
               "id": "forecast_day",
               "short_name": "Forecast day",
@@ -5089,8 +5093,8 @@
             "time_range": [0, 866],
             "type": "integer",
             "missing": 0,
-            "mean": 0.017301,
-            "sd": 0.251272,
+            "mean": 0.016148,
+            "sd": 0.249044,
             "min": 0,
             "max": 5
           },
@@ -5124,17 +5128,18 @@
           }
         ]
       },
-      "sha512": "3dce69700b635b08faee1f201252cdb53c5e00ae531e9f8a1752a26e69be88040b946f8369226bdf6b0e2cd2e3b7c7372021e5b409601c8822b59ddb72d2bfaa"
+      "sha512": "d225153f867feb2d76615a4f4cfc7f26100d669ae99b10ec50730394f980e3b35a39aeb71078a383825bf84efd532a145777c168c7d831a5dd21b63e935c80ef"
     },
     {
-      "bytes": 178687,
+      "bytes": 178695,
       "encoding": "windows-1252",
-      "md5": "409880bf4e06620641f6eb2dd6c22f7a",
+      "md5": "526bd5f907b526ae1cefde8088c7206e",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
         "hash": [
+          "8b995b8579294d4020b81b4407c073bbea8c9806",
           "8c8db64efcc2a827d27eb0f9a9882c3eff873dce",
           "ea6526fd4d8ee5349903e3edf2e1e9f5ba07cbaa",
           "e1b863d3a672040ad3af84d3cae9ea8c0ce61baf",
@@ -5569,6 +5574,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -5639,6 +5645,7 @@
           "danweinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Fri Dec 11 07:12:58 2026 +0000",
           "Thu Dec 10 07:16:05 2026 +0000",
           "Wed Dec 9 07:12:25 2026 +0000",
           "Tue Dec 8 07:10:00 2026 +0000",
@@ -6072,6 +6079,7 @@
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
+          "scheduled daily data update",
           "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled daily data update",
@@ -6153,8 +6161,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 07:12:28.491165",
-      "last_modified": "2026-12-11 07:12:28.491165",
+      "created": "2026-12-12 07:10:03.118555",
+      "last_modified": "2026-12-12 07:10:03.118555",
       "vintage": {},
       "row_count": 43350,
       "entity_count": 50,
@@ -7090,11 +7098,11 @@
               "2026-12-08": 50,
               "2026-12-09": 50,
               "2026-12-10": 50,
-              "2026-12-12": 50,
-              "2026-12-13": 50,
+              "2026-12-11": 50,
               "2026-12-14": 50,
               "2026-12-15": 50,
-              "2026-12-16": 50
+              "2026-12-16": 50,
+              "2026-12-17": 50
             }
           },
           {
@@ -7126,14 +7134,14 @@
             "time_range": [0, 866],
             "type": "float",
             "missing": 0,
-            "mean": 0.506174,
-            "sd": 0.695466,
+            "mean": 0.506181,
+            "sd": 0.695463,
             "min": 0,
             "max": 4
           },
           {
             "name": "forecast_day",
-            "duplicates": 43344,
+            "duplicates": 43345,
             "info": {
               "id": "forecast_day",
               "short_name": "Forecast day",
@@ -7153,14 +7161,14 @@
             "time_range": [0, 866],
             "type": "integer",
             "missing": 0,
-            "mean": 0.017301,
-            "sd": 0.251275,
+            "mean": 0.016148,
+            "sd": 0.249047,
             "min": 0,
             "max": 5
           }
         ]
       },
-      "sha512": "d70d31d7809f491e79252824679365e03f1ac0e8336520775abb1ea06c8c431c805f311c03edf310134873fb5b35d787c7804928d8f04eb4c077ce5b319d26a0"
+      "sha512": "3ae2038df6440a0eaa09e4c4d3ba2262db8a76f93b07fe10bdc05ce7e0e1149d61b004caeca9ccfd1e47128b0d7951f3417da6444f4b25e2489f7e31f02b0401"
     }
   ],
   "measure_info": {
@@ -7248,8 +7256,8 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["2026-12-10", "2026-12-16"],
-          "dropped_levels": "2026-12-11"
+          "added_levels": ["2026-12-11", "2026-12-17"],
+          "dropped_levels": ["2026-12-12", "2026-12-13"]
         },
         "value": {
           "status": "present",
@@ -7277,8 +7285,8 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["2026-12-10", "2026-12-16"],
-          "dropped_levels": "2026-12-11"
+          "added_levels": ["2026-12-11", "2026-12-17"],
+          "dropped_levels": ["2026-12-12", "2026-12-13"]
         },
         "value": {
           "status": "present",
