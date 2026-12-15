@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 12099,
+      "bytes": 12181,
       "encoding": "windows-1252",
-      "md5": "9924c2ea866adc16395c29d3dab98ea8",
+      "md5": "6f72805fe903f92ad5229313596cb2ec",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "392223c33930869da9520fa96e28be2c49d3a472",
           "1ab8c029e83f98c354de4f2fa39f8bd9e01583c8",
           "74a3cb056b44f5123acfa71435faec31e232ac6a",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -323,9 +324,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Mon Dec 14 07:21:46 2026 +0000",
           "Sun Dec 13 07:10:57 2026 +0000",
           "Sat Dec 12 07:10:38 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -483,6 +486,7 @@
           "Thu Jul 16 12:53:03 2026 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled data build",
@@ -650,11 +654,11 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-14 07:21:30.631299",
-      "last_modified": "2026-12-14 07:21:30.631299",
+      "created": "2026-12-15 07:12:14.162115",
+      "last_modified": "2026-12-15 07:12:14.162115",
       "vintage": {},
-      "row_count": 1230,
-      "entity_count": 247,
+      "row_count": 1231,
+      "entity_count": 248,
       "schema": {
         "fields": [
           {
@@ -822,6 +826,7 @@
               "39131": 2,
               "39141": 8,
               "39149": 5,
+              "39155": 1,
               "40": 5,
               "40017": 8,
               "40027": 6,
@@ -915,7 +920,7 @@
           },
           {
             "name": "time",
-            "duplicates": 1208,
+            "duplicates": 1209,
             "info": [],
             "time_range": [1, 9],
             "type": "string",
@@ -942,12 +947,12 @@
               "11-28-2026": 135,
               "12-05-2026": 140,
               "12-12-2026": 118,
-              "12-19-2026": 54
+              "12-19-2026": 55
             }
           },
           {
             "name": "condition",
-            "duplicates": 1206,
+            "duplicates": 1207,
             "info": {
               "id": "condition",
               "short_name": "Alerted Condition",
@@ -973,7 +978,7 @@
               "Adenovirus": 21,
               "Campylobacteriosis": 8,
               "COVID-19": 18,
-              "Croup": 12,
+              "Croup": 13,
               "Cyclosporiasis": 141,
               "Dengue Fever": 13,
               "Enterovirus": 7,
@@ -995,7 +1000,7 @@
           },
           {
             "name": "estimated_onset",
-            "duplicates": 1206,
+            "duplicates": 1207,
             "info": {
               "id": "estimated_onset",
               "short_name": "Estimated Onset Date",
@@ -1037,13 +1042,13 @@
               "11-09-2026": 30,
               "11-16-2026": 53,
               "11-23-2026": 11,
-              "11-30-2026": 6,
+              "11-30-2026": 7,
               "12-07-2026": 4
             }
           },
           {
             "name": "value",
-            "duplicates": 278,
+            "duplicates": 256,
             "info": {
               "id": "value",
               "short_name": "Health Alert Rate (Cases per 100k)",
@@ -1064,14 +1069,14 @@
             "time_range": [1, 9],
             "type": "float",
             "missing": 0,
-            "mean": 662.611463,
-            "sd": 1176.657849,
+            "mean": 661.910885,
+            "sd": 1175.918213,
             "min": 0,
             "max": 20000
           },
           {
             "name": "partial_week_flag",
-            "duplicates": 1228,
+            "duplicates": 1229,
             "info": {
               "id": "partial_week_flag",
               "short_name": "Partial Week?",
@@ -1090,8 +1095,8 @@
             "time_range": [1, 9],
             "type": "integer",
             "missing": 0,
-            "mean": 0.35935,
-            "sd": 0.480005,
+            "mean": 0.361495,
+            "sd": 0.480629,
             "min": 0,
             "max": 1
           },
@@ -1171,7 +1176,8 @@
               "12-08-2026": 37,
               "12-11-2026": 27,
               "12-12-2026": 54,
-              "12-14-2026": 54
+              "12-14-2026": 22,
+              "12-15-2026": 33
             }
           },
           {
@@ -1238,12 +1244,13 @@
               "12-03-2026": 1,
               "12-04-2026": 143,
               "12-10-2026": 27,
-              "12-11-2026": 108
+              "12-11-2026": 76,
+              "12-14-2026": 33
             }
           }
         ]
       },
-      "sha512": "dfc8f5410dacf1a17b3e001279bda2bdb8742d70f1c5856714246a976f4303a1b99aa95ac46b7023310cc2767c773404d4b85891305199d8234ea5aa4555a6e1"
+      "sha512": "f69f83da07e55b454bb2a15a314a3bf55f7238d139896410da9255063bba17bfb5545f98aec7f2adc7a1988fb435a706d9add3d5be7512d6ecafa175d1c359f1"
     }
   ],
   "measure_info": {
@@ -1365,7 +1372,7 @@
         "geography": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "39155",
           "dropped_levels": []
         },
         "time": {
@@ -1397,13 +1404,13 @@
         "date_scraped": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-14-2026",
-          "dropped_levels": "12-13-2026"
+          "added_levels": "12-15-2026",
+          "dropped_levels": []
         },
         "date_epic_updated": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "12-14-2026",
           "dropped_levels": []
         }
       }
