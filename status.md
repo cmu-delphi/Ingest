@@ -647,7 +647,7 @@ flowchart LR
     s34(("<strong><a href="https://www.cdc.gov/nndss/" target="_blank" rel="noreferrer">National Notifiable Diseases Surveillance System (NNDSS)</a></strong>"))
     subgraph epic_resp_infections["`<strong><a href="https://github.com/PopHIVE/Ingest/tree/main/data/epic_resp_infections" target="_blank" rel="noreferrer">epic_resp_infections</a></strong>`"]
         direction LR
-        n1["`monthly_tests.csv.gz<br/><br/><ul><li><code>geography_dropped</code></li><li><code>levels_changed: time</code></li></ul>`"]:::warn
+        n1["`monthly_tests.csv.gz`"]:::pass
         n2["`no_geo.csv.gz`"]:::pass
         n3["`quarterly_gas.csv.gz`"]:::pass
         n4["`weekly.csv.gz`"]:::pass

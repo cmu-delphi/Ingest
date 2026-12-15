@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 241860,
+      "bytes": 241709,
       "encoding": "windows-1252",
-      "md5": "b27b35982fabed5b0fed36f67a2d460c",
+      "md5": "efe59a1a6e51ae5864f38547bd4f71a4",
       "format": "parquet",
       "name": "enteric_diseases",
       "filename": "enteric_diseases.parquet",
       "versions": {
         "hash": [
+          "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
           "5a85f41619d558f3911c5b7390f1acab04556f83",
           "f4fcef33b230e9ccc7cea1b7d59bb99eb6d471d7",
           "2bc0fb1b4640189e6cbf43f73d0e31a416a4a23f",
@@ -66,6 +67,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -76,6 +78,7 @@
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Fri Dec 11 21:28:40 2026 +0000",
           "Fri Dec 4 18:47:37 2026 +0000",
           "Fri Nov 27 19:52:48 2026 +0000",
           "Fri Nov 20 19:53:26 2026 +0000",
@@ -130,6 +133,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "add epic to enterics bundle",
           "scheduled data build",
           "scheduled data build",
@@ -150,78 +154,78 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 21:25:02.281821",
-      "last_modified": "2026-12-11 21:25:02.281821",
+      "created": "2026-12-15 18:50:17.154495",
+      "last_modified": "2026-12-15 18:50:17.154495",
       "vintage": {},
-      "row_count": 216290,
+      "row_count": 217085,
       "entity_count": 52,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 216238,
+            "duplicates": 217033,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "Alabama": 4160,
-              "Alaska": 4145,
-              "Arizona": 4160,
-              "Arkansas": 4160,
-              "California": 4160,
-              "Colorado": 4160,
-              "Connecticut": 4160,
-              "Delaware": 4160,
-              "District of Columbia": 4160,
-              "Florida": 4160,
-              "Georgia": 4160,
-              "Hawaii": 4160,
-              "Idaho": 4160,
-              "Illinois": 4160,
-              "Indiana": 4160,
-              "Iowa": 4160,
-              "Kansas": 4160,
-              "Kentucky": 4160,
-              "Louisiana": 4160,
-              "Maine": 4160,
-              "Maryland": 4160,
-              "Massachusetts": 4160,
-              "Michigan": 4160,
-              "Minnesota": 4160,
-              "Mississippi": 4160,
-              "Missouri": 4160,
-              "Montana": 4160,
-              "Nebraska": 4160,
-              "Nevada": 4160,
-              "New Hampshire": 4160,
-              "New Jersey": 4160,
-              "New Mexico": 4160,
-              "New York": 4160,
-              "North Carolina": 4160,
-              "North Dakota": 4145,
-              "Ohio": 4160,
-              "Oklahoma": 4160,
-              "Oregon": 4160,
-              "Pennsylvania": 4160,
-              "Rhode Island": 4160,
-              "South Carolina": 4160,
-              "South Dakota": 4160,
-              "Tennessee": 4160,
-              "Texas": 4160,
-              "United States": 4160,
-              "Utah": 4160,
-              "Vermont": 4160,
-              "Virginia": 4160,
-              "Washington": 4160,
-              "West Virginia": 4160,
-              "Wisconsin": 4160,
-              "Wyoming": 4160
+              "Alabama": 4175,
+              "Alaska": 4160,
+              "Arizona": 4175,
+              "Arkansas": 4175,
+              "California": 4175,
+              "Colorado": 4175,
+              "Connecticut": 4175,
+              "Delaware": 4175,
+              "District of Columbia": 4175,
+              "Florida": 4175,
+              "Georgia": 4175,
+              "Hawaii": 4175,
+              "Idaho": 4175,
+              "Illinois": 4175,
+              "Indiana": 4175,
+              "Iowa": 4175,
+              "Kansas": 4175,
+              "Kentucky": 4175,
+              "Louisiana": 4175,
+              "Maine": 4175,
+              "Maryland": 4175,
+              "Massachusetts": 4175,
+              "Michigan": 4175,
+              "Minnesota": 4175,
+              "Mississippi": 4175,
+              "Missouri": 4175,
+              "Montana": 4175,
+              "Nebraska": 4175,
+              "Nevada": 4175,
+              "New Hampshire": 4175,
+              "New Jersey": 4175,
+              "New Mexico": 4175,
+              "New York": 4175,
+              "North Carolina": 4175,
+              "North Dakota": 4175,
+              "Ohio": 4175,
+              "Oklahoma": 4175,
+              "Oregon": 4175,
+              "Pennsylvania": 4175,
+              "Rhode Island": 4175,
+              "South Carolina": 4175,
+              "South Dakota": 4175,
+              "Tennessee": 4175,
+              "Texas": 4175,
+              "United States": 4175,
+              "Utah": 4175,
+              "Vermont": 4175,
+              "Virginia": 4175,
+              "Washington": 4175,
+              "West Virginia": 4175,
+              "Wisconsin": 4175,
+              "Wyoming": 4175
             }
           },
           {
             "name": "date",
-            "duplicates": 215936,
+            "duplicates": 216730,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -575,17 +579,18 @@
               "2026-10-10": 520,
               "2026-10-17": 520,
               "2026-10-24": 520,
-              "2026-10-31": 1285,
+              "2026-10-31": 1300,
               "2026-11-07": 520,
               "2026-11-14": 520,
               "2026-11-21": 520,
               "2026-11-28": 520,
+              "2026-11-30": 780,
               "2026-12-05": 520
             }
           },
           {
             "name": "measure",
-            "duplicates": 216265,
+            "duplicates": 217060,
             "info": {
               "levels": {
                 "campylobacteriosis": {
@@ -941,7 +946,7 @@
                 "beam_isolates_campylobacter": {
                   "id": "beam_isolates_campylobacter",
                   "name": "beam_isolates_campylobacter",
-                  "duplicates": 5402,
+                  "duplicates": 5454,
                   "info": {
                     "full_name": "beam_isolates_campylobacter",
                     "measure": "beam_isolates_campylobacter",
@@ -968,19 +973,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 29.720938,
-                  "sd": 109.892492,
+                  "mean": 29.734554,
+                  "sd": 109.938201,
                   "min": 0,
-                  "max": 1231
+                  "max": 1232
                 },
                 "beam_isolates_salmonella": {
                   "id": "beam_isolates_salmonella",
                   "name": "beam_isolates_salmonella",
-                  "duplicates": 5002,
+                  "duplicates": 5055,
                   "info": {
                     "full_name": "beam_isolates_salmonella",
                     "measure": "beam_isolates_salmonella",
@@ -1007,19 +1012,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 179.441166,
-                  "sd": 691.466302,
+                  "mean": 180.216863,
+                  "sd": 695.153118,
                   "min": 0,
-                  "max": 10614
+                  "max": 10620
                 },
                 "beam_isolates_shigella": {
                   "id": "beam_isolates_shigella",
                   "name": "beam_isolates_shigella",
-                  "duplicates": 5406,
+                  "duplicates": 5464,
                   "info": {
                     "full_name": "beam_isolates_shigella",
                     "measure": "beam_isolates_shigella",
@@ -1046,19 +1051,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 12.634554,
-                  "sd": 52.718578,
+                  "mean": 12.673825,
+                  "sd": 52.832429,
                   "min": 0,
                   "max": 739
                 },
                 "beam_isolates_stec": {
                   "id": "beam_isolates_stec",
                   "name": "beam_isolates_stec",
-                  "duplicates": 5394,
+                  "duplicates": 5448,
                   "info": {
                     "full_name": "beam_isolates_stec",
                     "measure": "beam_isolates_stec",
@@ -1085,19 +1090,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 27.687522,
-                  "sd": 106.355955,
+                  "mean": 27.760606,
+                  "sd": 106.63367,
                   "min": 0,
-                  "max": 1502
+                  "max": 1517
                 },
                 "beam_isolates_vibrio": {
                   "id": "beam_isolates_vibrio",
                   "name": "beam_isolates_vibrio",
-                  "duplicates": 5545,
+                  "duplicates": 5599,
                   "info": {
                     "full_name": "beam_isolates_vibrio",
                     "measure": "beam_isolates_vibrio",
@@ -1124,19 +1129,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 1.889442,
-                  "sd": 10.082727,
+                  "mean": 1.90389,
+                  "sd": 10.109101,
                   "min": 0,
                   "max": 192
                 },
                 "beam_outbreak_isolates_campylobacter": {
                   "id": "beam_outbreak_isolates_campylobacter",
                   "name": "beam_outbreak_isolates_campylobacter",
-                  "duplicates": 5601,
+                  "duplicates": 5656,
                   "info": {
                     "full_name": "beam_outbreak_isolates_campylobacter",
                     "measure": "beam_outbreak_isolates_campylobacter",
@@ -1163,19 +1168,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 0.238535,
-                  "sd": 1.50282,
+                  "mean": 0.23693,
+                  "sd": 1.499242,
                   "min": 0,
                   "max": 42
                 },
                 "beam_outbreak_isolates_salmonella": {
                   "id": "beam_outbreak_isolates_salmonella",
                   "name": "beam_outbreak_isolates_salmonella",
-                  "duplicates": 5444,
+                  "duplicates": 5500,
                   "info": {
                     "full_name": "beam_outbreak_isolates_salmonella",
                     "measure": "beam_outbreak_isolates_salmonella",
@@ -1202,19 +1207,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 13.939211,
-                  "sd": 61.467334,
+                  "mean": 13.8884,
+                  "sd": 61.295112,
                   "min": 0,
                   "max": 1484
                 },
                 "beam_outbreak_isolates_shigella": {
                   "id": "beam_outbreak_isolates_shigella",
                   "name": "beam_outbreak_isolates_shigella",
-                  "duplicates": 5534,
+                  "duplicates": 5589,
                   "info": {
                     "full_name": "beam_outbreak_isolates_shigella",
                     "measure": "beam_outbreak_isolates_shigella",
@@ -1241,19 +1246,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 2.133665,
-                  "sd": 11.936525,
+                  "mean": 2.113008,
+                  "sd": 11.88043,
                   "min": 0,
                   "max": 282
                 },
                 "beam_outbreak_isolates_stec": {
                   "id": "beam_outbreak_isolates_stec",
                   "name": "beam_outbreak_isolates_stec",
-                  "duplicates": 5550,
+                  "duplicates": 5604,
                   "info": {
                     "full_name": "beam_outbreak_isolates_stec",
                     "measure": "beam_outbreak_isolates_stec",
@@ -1280,19 +1285,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 1.661216,
-                  "sd": 8.834622,
+                  "mean": 1.685619,
+                  "sd": 8.892517,
                   "min": 0,
                   "max": 239
                 },
                 "beam_outbreak_isolates_vibrio": {
                   "id": "beam_outbreak_isolates_vibrio",
                   "name": "beam_outbreak_isolates_vibrio",
-                  "duplicates": 5610,
+                  "duplicates": 5665,
                   "info": {
                     "full_name": "beam_outbreak_isolates_vibrio",
                     "measure": "beam_outbreak_isolates_vibrio",
@@ -1319,19 +1324,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 0.079986,
-                  "sd": 1.209298,
+                  "mean": 0.079211,
+                  "sd": 1.203454,
                   "min": 0,
                   "max": 61
                 },
                 "beam_isolates_rate_campylobacter": {
                   "id": "beam_isolates_rate_campylobacter",
                   "name": "beam_isolates_rate_campylobacter",
-                  "duplicates": 5375,
+                  "duplicates": 5430,
                   "info": {
                     "full_name": "beam_isolates_rate_campylobacter",
                     "measure": "beam_isolates_rate_campylobacter",
@@ -1358,19 +1363,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "float",
-                  "missing": 10,
-                  "mean": 0.388702,
-                  "sd": 0.559242,
+                  "missing": 11,
+                  "mean": 0.388607,
+                  "sd": 0.558693,
                   "min": 0,
                   "max": 5.72
                 },
                 "beam_isolates_rate_salmonella": {
                   "id": "beam_isolates_rate_salmonella",
                   "name": "beam_isolates_rate_salmonella",
-                  "duplicates": 5167,
+                  "duplicates": 5225,
                   "info": {
                     "full_name": "beam_isolates_rate_salmonella",
                     "measure": "beam_isolates_rate_salmonella",
@@ -1397,19 +1402,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "float",
-                  "missing": 10,
-                  "mean": 1.423999,
-                  "sd": 0.918323,
+                  "missing": 11,
+                  "mean": 1.429691,
+                  "sd": 0.921102,
                   "min": 0,
                   "max": 10.08
                 },
                 "beam_isolates_rate_shigella": {
                   "id": "beam_isolates_rate_shigella",
                   "name": "beam_isolates_rate_shigella",
-                  "duplicates": 5522,
+                  "duplicates": 5577,
                   "info": {
                     "full_name": "beam_isolates_rate_shigella",
                     "measure": "beam_isolates_rate_shigella",
@@ -1436,19 +1441,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "float",
-                  "missing": 10,
-                  "mean": 0.100142,
-                  "sd": 0.163111,
+                  "missing": 11,
+                  "mean": 0.100205,
+                  "sd": 0.162652,
                   "min": 0,
                   "max": 3.58
                 },
                 "beam_isolates_rate_stec": {
                   "id": "beam_isolates_rate_stec",
                   "name": "beam_isolates_rate_stec",
-                  "duplicates": 5440,
+                  "duplicates": 5496,
                   "info": {
                     "full_name": "beam_isolates_rate_stec",
                     "measure": "beam_isolates_rate_stec",
@@ -1475,19 +1480,19 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "float",
-                  "missing": 10,
-                  "mean": 0.259891,
-                  "sd": 0.308353,
+                  "missing": 11,
+                  "mean": 0.260282,
+                  "sd": 0.307953,
                   "min": 0,
                   "max": 4.05
                 },
                 "beam_isolates_rate_vibrio": {
                   "id": "beam_isolates_rate_vibrio",
                   "name": "beam_isolates_rate_vibrio",
-                  "duplicates": 5575,
+                  "duplicates": 5630,
                   "info": {
                     "full_name": "beam_isolates_rate_vibrio",
                     "measure": "beam_isolates_rate_vibrio",
@@ -1514,12 +1519,12 @@
                   },
                   "time_range": [
                     0,
-                    105
+                    106
                   ],
                   "type": "float",
-                  "missing": 10,
-                  "mean": 0.017267,
-                  "sd": 0.055003,
+                  "missing": 11,
+                  "mean": 0.017383,
+                  "sd": 0.054935,
                   "min": 0,
                   "max": 1.09
                 }
@@ -1530,21 +1535,21 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "beam_isolates_campylobacter": 5510,
-              "beam_isolates_rate_campylobacter": 5510,
-              "beam_isolates_rate_salmonella": 5510,
-              "beam_isolates_rate_shigella": 5510,
-              "beam_isolates_rate_stec": 5510,
-              "beam_isolates_rate_vibrio": 5510,
-              "beam_isolates_salmonella": 5510,
-              "beam_isolates_shigella": 5510,
-              "beam_isolates_stec": 5510,
-              "beam_isolates_vibrio": 5510,
-              "beam_outbreak_isolates_campylobacter": 5510,
-              "beam_outbreak_isolates_salmonella": 5510,
-              "beam_outbreak_isolates_shigella": 5510,
-              "beam_outbreak_isolates_stec": 5510,
-              "beam_outbreak_isolates_vibrio": 5510,
+              "beam_isolates_campylobacter": 5563,
+              "beam_isolates_rate_campylobacter": 5563,
+              "beam_isolates_rate_salmonella": 5563,
+              "beam_isolates_rate_shigella": 5563,
+              "beam_isolates_rate_stec": 5563,
+              "beam_isolates_rate_vibrio": 5563,
+              "beam_isolates_salmonella": 5563,
+              "beam_isolates_shigella": 5563,
+              "beam_isolates_stec": 5563,
+              "beam_isolates_vibrio": 5563,
+              "beam_outbreak_isolates_campylobacter": 5563,
+              "beam_outbreak_isolates_salmonella": 5563,
+              "beam_outbreak_isolates_shigella": 5563,
+              "beam_outbreak_isolates_stec": 5563,
+              "beam_outbreak_isolates_vibrio": 5563,
               "campylobacteriosis": 13364,
               "cholera": 13364,
               "cyclosporiasis": 13364,
@@ -1559,7 +1564,7 @@
           },
           {
             "name": "value",
-            "duplicates": 211421,
+            "duplicates": 212216,
             "info": {
               "measure_column": "measure",
               "short_name": "Value",
@@ -1569,31 +1574,31 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 206.664959,
-            "sd": 1961.704839,
+            "mean": 205.999305,
+            "sd": 1958.211239,
             "min": 0,
             "max": 84966
           },
           {
             "name": "source",
-            "duplicates": 216288,
+            "duplicates": 217083,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "CDC BEAM Dashboard": 82650,
+              "CDC BEAM Dashboard": 83445,
               "CDC NNDSS": 133640
             }
           }
         ]
       },
-      "sha512": "7a2b63385ff5df808bdc9e4c497d85795369ac752cdb200addde4dd589925489750822ca510d2384df60f2a974883be1b3fa70cf5ed76775301342f26e4a4fab"
+      "sha512": "94e8d2d1a1e12780bb6a27cf49cee1c3b9c370b2f12a73cce7746b9c59dad7ddf747d55b3e61a5bff4559b8c4668f1e91197252b393b5286149f3c21dab35115"
     },
     {
-      "bytes": 2452883,
+      "bytes": 2477104,
       "encoding": "windows-1252",
-      "md5": "2eb66a736fe16dec683d345f2dbeb88c",
+      "md5": "c3ab8a3cb95630812e1fe7d16aff1a3d",
       "format": "parquet",
       "name": "epic_diarrhea",
       "filename": "epic_diarrhea.parquet",
@@ -1653,77 +1658,77 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 21:25:08.635857",
-      "last_modified": "2026-12-11 21:25:08.635857",
+      "created": "2026-12-15 18:50:23.871519",
+      "last_modified": "2026-12-15 18:50:23.871519",
       "vintage": {},
-      "row_count": 478701,
+      "row_count": 481899,
       "entity_count": 51,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 478650,
+            "duplicates": 481848,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "Alabama": 9375,
-              "Alaska": 9387,
-              "Arizona": 9387,
-              "Arkansas": 9387,
-              "California": 9387,
-              "Colorado": 9387,
-              "Connecticut": 9387,
-              "Delaware": 9387,
-              "Florida": 9387,
-              "Georgia": 9387,
-              "Hawaii": 9387,
-              "Idaho": 9387,
-              "Illinois": 9381,
-              "Indiana": 9387,
-              "Iowa": 9387,
-              "Kansas": 9387,
-              "Kentucky": 9387,
-              "Louisiana": 9387,
-              "Maine": 9387,
-              "Maryland": 9387,
-              "Massachusetts": 9387,
-              "Michigan": 9387,
-              "Minnesota": 9387,
-              "Mississippi": 9387,
-              "Missouri": 9387,
-              "Montana": 9387,
-              "Nebraska": 9387,
-              "Nevada": 9387,
-              "New Hampshire": 9387,
-              "New Jersey": 9384,
-              "New Mexico": 9387,
-              "New York": 9387,
-              "North Carolina": 9387,
-              "North Dakota": 9387,
-              "Ohio": 9384,
-              "Oklahoma": 9387,
-              "Oregon": 9387,
-              "Pennsylvania": 9387,
-              "Rhode Island": 9387,
-              "South Carolina": 9387,
-              "South Dakota": 9387,
-              "Tennessee": 9387,
-              "Texas": 9387,
-              "United States": 9387,
-              "Utah": 9387,
-              "Vermont": 9387,
-              "Virginia": 9387,
-              "Washington": 9387,
-              "West Virginia": 9387,
-              "Wisconsin": 9375,
-              "Wyoming": 9387
+              "Alabama": 9450,
+              "Alaska": 9450,
+              "Arizona": 9450,
+              "Arkansas": 9444,
+              "California": 9450,
+              "Colorado": 9450,
+              "Connecticut": 9450,
+              "Delaware": 9450,
+              "Florida": 9447,
+              "Georgia": 9450,
+              "Hawaii": 9450,
+              "Idaho": 9450,
+              "Illinois": 9447,
+              "Indiana": 9450,
+              "Iowa": 9450,
+              "Kansas": 9450,
+              "Kentucky": 9450,
+              "Louisiana": 9450,
+              "Maine": 9450,
+              "Maryland": 9450,
+              "Massachusetts": 9450,
+              "Michigan": 9450,
+              "Minnesota": 9450,
+              "Mississippi": 9450,
+              "Missouri": 9432,
+              "Montana": 9450,
+              "Nebraska": 9450,
+              "Nevada": 9450,
+              "New Hampshire": 9450,
+              "New Jersey": 9447,
+              "New Mexico": 9450,
+              "New York": 9450,
+              "North Carolina": 9450,
+              "North Dakota": 9450,
+              "Ohio": 9450,
+              "Oklahoma": 9435,
+              "Oregon": 9450,
+              "Pennsylvania": 9450,
+              "Rhode Island": 9450,
+              "South Carolina": 9450,
+              "South Dakota": 9450,
+              "Tennessee": 9450,
+              "Texas": 9450,
+              "United States": 9450,
+              "Utah": 9450,
+              "Vermont": 9450,
+              "Virginia": 9450,
+              "Washington": 9450,
+              "West Virginia": 9447,
+              "Wisconsin": 9450,
+              "Wyoming": 9450
             }
           },
           {
             "name": "date",
-            "duplicates": 478473,
+            "duplicates": 481668,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -1956,12 +1961,15 @@
               "2026-10-17": 1071,
               "2026-10-24": 1071,
               "2026-10-31": 1071,
-              "2026-11-07": 1035
+              "2026-11-07": 1071,
+              "2026-11-14": 1071,
+              "2026-11-21": 1071,
+              "2026-11-28": 1020
             }
           },
           {
             "name": "age",
-            "duplicates": 478694,
+            "duplicates": 481892,
             "info": {
               "short_name": "Age",
               "long_name": "Age group",
@@ -1976,24 +1984,24 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "<1 Years": 68391,
-              "1-4 Years": 68391,
-              "18-49 Years": 68385,
-              "5-17 Years": 68391,
-              "50-64 Years": 68382,
-              "65+ Years": 68376,
-              "Total": 68385
+              "<1 Years": 68850,
+              "1-4 Years": 68847,
+              "18-49 Years": 68844,
+              "5-17 Years": 68838,
+              "50-64 Years": 68841,
+              "65+ Years": 68835,
+              "Total": 68844
             }
           },
           {
             "name": "measure",
-            "duplicates": 478695,
+            "duplicates": 481893,
             "info": {
               "levels": {
                 "epic_n_ed_diarrhea": {
                   "id": "epic_n_ed_diarrhea",
                   "name": "epic_n_ed_diarrhea",
-                  "duplicates": 78288,
+                  "duplicates": 79313,
                   "info": {
                     "id": "epic_n_ed_diarrhea",
                     "short_name": "Diarrhea ED Encounters (Weekly)",
@@ -2016,19 +2024,19 @@
                   },
                   "time_range": [
                     0,
-                    227
+                    230
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 278.209574,
-                  "sd": 1496.503897,
+                  "mean": 279.215233,
+                  "sd": 1501.445697,
                   "min": 5,
-                  "max": 38134
+                  "max": 38243
                 },
                 "epic_pct_ed_diarrhea": {
                   "id": "epic_pct_ed_diarrhea",
                   "name": "epic_pct_ed_diarrhea",
-                  "duplicates": 28213,
+                  "duplicates": 28643,
                   "info": {
                     "id": "epic_pct_ed_diarrhea",
                     "short_name": "Diarrhea ED Encounters (%, Weekly)",
@@ -2051,19 +2059,19 @@
                   },
                   "time_range": [
                     0,
-                    227
+                    230
                   ],
                   "type": "float",
                   "missing": 0,
-                  "mean": 2.822211,
-                  "sd": 4.181319,
-                  "min": 0.16072,
+                  "mean": 2.810923,
+                  "sd": 4.132017,
+                  "min": 0.160979,
                   "max": 100
                 },
                 "epic_n_ed_encounters_weekly": {
                   "id": "epic_n_ed_encounters_weekly",
                   "name": "epic_n_ed_encounters_weekly",
-                  "duplicates": 58450,
+                  "duplicates": 59205,
                   "info": {
                     "id": "epic_n_ed_encounters_weekly",
                     "short_name": "All-Cause ED Encounters (Weekly)",
@@ -2086,14 +2094,14 @@
                   },
                   "time_range": [
                     0,
-                    227
+                    230
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 14250.629006,
-                  "sd": 76373.613678,
+                  "mean": 14346.40883,
+                  "sd": 76902.041773,
                   "min": 5,
-                  "max": 1527128
+                  "max": 1586973
                 },
                 "epic_n_all_diarrhea": {
                   "id": "epic_n_all_diarrhea",
@@ -2208,16 +2216,16 @@
             "missing": 0,
             "table": {
               "epic_n_all_diarrhea": 78183,
-              "epic_n_ed_diarrhea": 81384,
-              "epic_n_ed_encounters_weekly": 81384,
+              "epic_n_ed_diarrhea": 82450,
+              "epic_n_ed_encounters_weekly": 82450,
               "epic_n_encounters_total_weekly": 78183,
               "epic_pct_all_diarrhea": 78183,
-              "epic_pct_ed_diarrhea": 81384
+              "epic_pct_ed_diarrhea": 82450
             }
           },
           {
             "name": "value",
-            "duplicates": 272226,
+            "duplicates": 274526,
             "info": {
               "measure_column": "measure",
               "short_name": "Value",
@@ -2227,14 +2235,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 93340.627823,
-            "sd": 1233343.812724,
+            "mean": 92769.899216,
+            "sd": 1229275.554198,
             "min": 0.060372,
             "max": 61262123
           },
           {
             "name": "suppressed_flag",
-            "duplicates": 478699,
+            "duplicates": 481897,
             "info": {
               "short_name": "Suppressed?",
               "long_name": "Suppression flag for the value in this row",
@@ -2247,25 +2255,25 @@
             "time_range": [-1, -1],
             "type": "integer",
             "missing": 0,
-            "mean": 0.065151,
-            "sd": 0.246793,
+            "mean": 0.065113,
+            "sd": 0.246726,
             "min": 0,
             "max": 1
           },
           {
             "name": "source",
-            "duplicates": 478700,
+            "duplicates": 481898,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "Epic Cosmos": 478701
+              "Epic Cosmos": 481899
             }
           }
         ]
       },
-      "sha512": "32902da5d6257ad0e46bc3c409333797d8b1e5b97ecb112f8e9a6831d6a04077e2eb272c3ddb81f3c49a1ebd94a5ca5a916bf5398e58e7ad08753e5c0b873c9d"
+      "sha512": "51c9a6a591c592e7d5a39fb6f6bf5f37e72c447d11043d0f67e9030a5385d03ad48f9f08730c99cb19a598944d173bea2cdc529200f9c483c0f05cca27d56aec"
     },
     {
       "bytes": 1772411,
@@ -2276,6 +2284,7 @@
       "filename": "resistance_by_agent.parquet",
       "versions": {
         "hash": [
+          "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
           "7151908a4214ab9cbfceda208101f5ecbebafb76",
           "7073e651ba19357cc0536d2fd780d662599caeba",
           "2e3bfac1eacf08ea984f741214d216005b5c88fe",
@@ -2291,11 +2300,13 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Fri Dec 11 21:28:40 2026 +0000",
           "Tue Nov 10 23:52:16 2026 +0000",
           "Sat Oct 10 00:08:43 2026 +0000",
           "Tue Sep 8 23:55:17 2026 +0000",
@@ -2306,6 +2317,7 @@
           "Tue Jul 7 11:42:05 2026 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
@@ -2326,8 +2338,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 21:25:05.475839",
-      "last_modified": "2026-12-11 21:25:05.475839",
+      "created": "2026-12-15 18:50:20.452507",
+      "last_modified": "2026-12-15 18:50:20.452507",
       "vintage": {},
       "row_count": 1142032,
       "entity_count": 52,
@@ -3580,6 +3592,7 @@
       "filename": "resistance_by_pattern.parquet",
       "versions": {
         "hash": [
+          "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
           "7151908a4214ab9cbfceda208101f5ecbebafb76",
           "7073e651ba19357cc0536d2fd780d662599caeba",
           "2e3bfac1eacf08ea984f741214d216005b5c88fe",
@@ -3595,11 +3608,13 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Fri Dec 11 21:28:40 2026 +0000",
           "Tue Nov 10 23:52:16 2026 +0000",
           "Sat Oct 10 00:08:43 2026 +0000",
           "Tue Sep 8 23:55:17 2026 +0000",
@@ -3610,6 +3625,7 @@
           "Tue Jul 7 11:42:05 2026 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
@@ -3630,8 +3646,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 21:25:08.084854",
-      "last_modified": "2026-12-11 21:25:08.084854",
+      "created": "2026-12-15 18:50:22.752515",
+      "last_modified": "2026-12-15 18:50:22.752515",
       "vintage": {},
       "row_count": 1144329,
       "entity_count": 52,
@@ -4283,7 +4299,7 @@
         "beam_isolates_campylobacter": {
           "id": "beam_isolates_campylobacter",
           "name": "beam_isolates_campylobacter",
-          "duplicates": 5402,
+          "duplicates": 5454,
           "info": {
             "full_name": "beam_isolates_campylobacter",
             "measure": "beam_isolates_campylobacter",
@@ -4310,19 +4326,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 29.720938,
-          "sd": 109.892492,
+          "mean": 29.734554,
+          "sd": 109.938201,
           "min": 0,
-          "max": 1231
+          "max": 1232
         },
         "beam_isolates_salmonella": {
           "id": "beam_isolates_salmonella",
           "name": "beam_isolates_salmonella",
-          "duplicates": 5002,
+          "duplicates": 5055,
           "info": {
             "full_name": "beam_isolates_salmonella",
             "measure": "beam_isolates_salmonella",
@@ -4349,19 +4365,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 179.441166,
-          "sd": 691.466302,
+          "mean": 180.216863,
+          "sd": 695.153118,
           "min": 0,
-          "max": 10614
+          "max": 10620
         },
         "beam_isolates_shigella": {
           "id": "beam_isolates_shigella",
           "name": "beam_isolates_shigella",
-          "duplicates": 5406,
+          "duplicates": 5464,
           "info": {
             "full_name": "beam_isolates_shigella",
             "measure": "beam_isolates_shigella",
@@ -4388,19 +4404,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 12.634554,
-          "sd": 52.718578,
+          "mean": 12.673825,
+          "sd": 52.832429,
           "min": 0,
           "max": 739
         },
         "beam_isolates_stec": {
           "id": "beam_isolates_stec",
           "name": "beam_isolates_stec",
-          "duplicates": 5394,
+          "duplicates": 5448,
           "info": {
             "full_name": "beam_isolates_stec",
             "measure": "beam_isolates_stec",
@@ -4427,19 +4443,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 27.687522,
-          "sd": 106.355955,
+          "mean": 27.760606,
+          "sd": 106.63367,
           "min": 0,
-          "max": 1502
+          "max": 1517
         },
         "beam_isolates_vibrio": {
           "id": "beam_isolates_vibrio",
           "name": "beam_isolates_vibrio",
-          "duplicates": 5545,
+          "duplicates": 5599,
           "info": {
             "full_name": "beam_isolates_vibrio",
             "measure": "beam_isolates_vibrio",
@@ -4466,19 +4482,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 1.889442,
-          "sd": 10.082727,
+          "mean": 1.90389,
+          "sd": 10.109101,
           "min": 0,
           "max": 192
         },
         "beam_outbreak_isolates_campylobacter": {
           "id": "beam_outbreak_isolates_campylobacter",
           "name": "beam_outbreak_isolates_campylobacter",
-          "duplicates": 5601,
+          "duplicates": 5656,
           "info": {
             "full_name": "beam_outbreak_isolates_campylobacter",
             "measure": "beam_outbreak_isolates_campylobacter",
@@ -4505,19 +4521,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 0.238535,
-          "sd": 1.50282,
+          "mean": 0.23693,
+          "sd": 1.499242,
           "min": 0,
           "max": 42
         },
         "beam_outbreak_isolates_salmonella": {
           "id": "beam_outbreak_isolates_salmonella",
           "name": "beam_outbreak_isolates_salmonella",
-          "duplicates": 5444,
+          "duplicates": 5500,
           "info": {
             "full_name": "beam_outbreak_isolates_salmonella",
             "measure": "beam_outbreak_isolates_salmonella",
@@ -4544,19 +4560,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 13.939211,
-          "sd": 61.467334,
+          "mean": 13.8884,
+          "sd": 61.295112,
           "min": 0,
           "max": 1484
         },
         "beam_outbreak_isolates_shigella": {
           "id": "beam_outbreak_isolates_shigella",
           "name": "beam_outbreak_isolates_shigella",
-          "duplicates": 5534,
+          "duplicates": 5589,
           "info": {
             "full_name": "beam_outbreak_isolates_shigella",
             "measure": "beam_outbreak_isolates_shigella",
@@ -4583,19 +4599,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 2.133665,
-          "sd": 11.936525,
+          "mean": 2.113008,
+          "sd": 11.88043,
           "min": 0,
           "max": 282
         },
         "beam_outbreak_isolates_stec": {
           "id": "beam_outbreak_isolates_stec",
           "name": "beam_outbreak_isolates_stec",
-          "duplicates": 5550,
+          "duplicates": 5604,
           "info": {
             "full_name": "beam_outbreak_isolates_stec",
             "measure": "beam_outbreak_isolates_stec",
@@ -4622,19 +4638,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 1.661216,
-          "sd": 8.834622,
+          "mean": 1.685619,
+          "sd": 8.892517,
           "min": 0,
           "max": 239
         },
         "beam_outbreak_isolates_vibrio": {
           "id": "beam_outbreak_isolates_vibrio",
           "name": "beam_outbreak_isolates_vibrio",
-          "duplicates": 5610,
+          "duplicates": 5665,
           "info": {
             "full_name": "beam_outbreak_isolates_vibrio",
             "measure": "beam_outbreak_isolates_vibrio",
@@ -4661,19 +4677,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 0.079986,
-          "sd": 1.209298,
+          "mean": 0.079211,
+          "sd": 1.203454,
           "min": 0,
           "max": 61
         },
         "beam_isolates_rate_campylobacter": {
           "id": "beam_isolates_rate_campylobacter",
           "name": "beam_isolates_rate_campylobacter",
-          "duplicates": 5375,
+          "duplicates": 5430,
           "info": {
             "full_name": "beam_isolates_rate_campylobacter",
             "measure": "beam_isolates_rate_campylobacter",
@@ -4700,19 +4716,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "float",
-          "missing": 10,
-          "mean": 0.388702,
-          "sd": 0.559242,
+          "missing": 11,
+          "mean": 0.388607,
+          "sd": 0.558693,
           "min": 0,
           "max": 5.72
         },
         "beam_isolates_rate_salmonella": {
           "id": "beam_isolates_rate_salmonella",
           "name": "beam_isolates_rate_salmonella",
-          "duplicates": 5167,
+          "duplicates": 5225,
           "info": {
             "full_name": "beam_isolates_rate_salmonella",
             "measure": "beam_isolates_rate_salmonella",
@@ -4739,19 +4755,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "float",
-          "missing": 10,
-          "mean": 1.423999,
-          "sd": 0.918323,
+          "missing": 11,
+          "mean": 1.429691,
+          "sd": 0.921102,
           "min": 0,
           "max": 10.08
         },
         "beam_isolates_rate_shigella": {
           "id": "beam_isolates_rate_shigella",
           "name": "beam_isolates_rate_shigella",
-          "duplicates": 5522,
+          "duplicates": 5577,
           "info": {
             "full_name": "beam_isolates_rate_shigella",
             "measure": "beam_isolates_rate_shigella",
@@ -4778,19 +4794,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "float",
-          "missing": 10,
-          "mean": 0.100142,
-          "sd": 0.163111,
+          "missing": 11,
+          "mean": 0.100205,
+          "sd": 0.162652,
           "min": 0,
           "max": 3.58
         },
         "beam_isolates_rate_stec": {
           "id": "beam_isolates_rate_stec",
           "name": "beam_isolates_rate_stec",
-          "duplicates": 5440,
+          "duplicates": 5496,
           "info": {
             "full_name": "beam_isolates_rate_stec",
             "measure": "beam_isolates_rate_stec",
@@ -4817,19 +4833,19 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "float",
-          "missing": 10,
-          "mean": 0.259891,
-          "sd": 0.308353,
+          "missing": 11,
+          "mean": 0.260282,
+          "sd": 0.307953,
           "min": 0,
           "max": 4.05
         },
         "beam_isolates_rate_vibrio": {
           "id": "beam_isolates_rate_vibrio",
           "name": "beam_isolates_rate_vibrio",
-          "duplicates": 5575,
+          "duplicates": 5630,
           "info": {
             "full_name": "beam_isolates_rate_vibrio",
             "measure": "beam_isolates_rate_vibrio",
@@ -4856,12 +4872,12 @@
           },
           "time_range": [
             0,
-            105
+            106
           ],
           "type": "float",
-          "missing": 10,
-          "mean": 0.017267,
-          "sd": 0.055003,
+          "missing": 11,
+          "mean": 0.017383,
+          "sd": 0.054935,
           "min": 0,
           "max": 1.09
         }
@@ -4879,7 +4895,7 @@
         "epic_n_ed_diarrhea": {
           "id": "epic_n_ed_diarrhea",
           "name": "epic_n_ed_diarrhea",
-          "duplicates": 78288,
+          "duplicates": 79313,
           "info": {
             "id": "epic_n_ed_diarrhea",
             "short_name": "Diarrhea ED Encounters (Weekly)",
@@ -4902,19 +4918,19 @@
           },
           "time_range": [
             0,
-            227
+            230
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 278.209574,
-          "sd": 1496.503897,
+          "mean": 279.215233,
+          "sd": 1501.445697,
           "min": 5,
-          "max": 38134
+          "max": 38243
         },
         "epic_pct_ed_diarrhea": {
           "id": "epic_pct_ed_diarrhea",
           "name": "epic_pct_ed_diarrhea",
-          "duplicates": 28213,
+          "duplicates": 28643,
           "info": {
             "id": "epic_pct_ed_diarrhea",
             "short_name": "Diarrhea ED Encounters (%, Weekly)",
@@ -4937,19 +4953,19 @@
           },
           "time_range": [
             0,
-            227
+            230
           ],
           "type": "float",
           "missing": 0,
-          "mean": 2.822211,
-          "sd": 4.181319,
-          "min": 0.16072,
+          "mean": 2.810923,
+          "sd": 4.132017,
+          "min": 0.160979,
           "max": 100
         },
         "epic_n_ed_encounters_weekly": {
           "id": "epic_n_ed_encounters_weekly",
           "name": "epic_n_ed_encounters_weekly",
-          "duplicates": 58450,
+          "duplicates": 59205,
           "info": {
             "id": "epic_n_ed_encounters_weekly",
             "short_name": "All-Cause ED Encounters (Weekly)",
@@ -4972,14 +4988,14 @@
           },
           "time_range": [
             0,
-            227
+            230
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 14250.629006,
-          "sd": 76373.613678,
+          "mean": 14346.40883,
+          "sd": 76902.041773,
           "min": 5,
-          "max": 1527128
+          "max": 1586973
         },
         "epic_n_all_diarrhea": {
           "id": "epic_n_all_diarrhea",
@@ -5345,7 +5361,7 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-05",
+          "added_levels": "2026-11-30",
           "dropped_levels": []
         },
         "measure": {
@@ -5367,163 +5383,53 @@
       }
     },
     "epic_diarrhea.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": ["2026-11-14", "2026-11-21", "2026-11-28"],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "measure": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_flag": {
+          "status": "present",
+          "same_type": true
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        }
+      }
     },
     "resistance_by_agent.parquet": {
-      "state": "changed",
-      "variables": {
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "time": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "genus": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "species_serotype": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "antimicrobial_class": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "antimicrobial": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "test_method": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "pct_resistant": {
-          "status": "present",
-          "same_type": true
-        },
-        "n_resistant": {
-          "status": "present",
-          "same_type": true
-        },
-        "n_tested": {
-          "status": "present",
-          "same_type": true
-        },
-        "meat_source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "mic50": {
-          "status": "present",
-          "same_type": true
-        },
-        "mic90": {
-          "status": "present",
-          "same_type": true
-        },
-        "host_species": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "collection_source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "source_type": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        }
-      }
+      "state": "unchanged"
     },
     "resistance_by_pattern.parquet": {
-      "state": "changed",
-      "variables": {
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "time": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "genus": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "species_serotype": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "pattern": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "test_method": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "pct_resistant": {
-          "status": "present",
-          "same_type": true
-        },
-        "n_resistant": {
-          "status": "present",
-          "same_type": true
-        },
-        "n_tested": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     }
   }
 }

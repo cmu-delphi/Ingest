@@ -217,8 +217,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:12.987453",
-      "last_modified": "2026-12-11 18:10:12.987453",
+      "created": "2026-12-15 18:50:53.40556",
+      "last_modified": "2026-12-15 18:50:53.40556",
       "vintage": {},
       "row_count": 9848,
       "entity_count": 3298,
@@ -3808,8 +3808,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.005454",
-      "last_modified": "2026-12-11 18:10:13.005454",
+      "created": "2026-12-15 18:50:53.005558",
+      "last_modified": "2026-12-15 18:50:53.005558",
       "vintage": {},
       "row_count": 2437734,
       "entity_count": 52,
@@ -4877,8 +4877,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:12.995454",
-      "last_modified": "2026-12-11 18:10:12.995454",
+      "created": "2026-12-15 18:50:46.212558",
+      "last_modified": "2026-12-15 18:50:46.212558",
       "vintage": {},
       "row_count": 112320,
       "entity_count": 52,
@@ -5789,8 +5789,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.007454",
-      "last_modified": "2026-12-11 18:10:13.007454",
+      "created": "2026-12-15 18:50:56.613568",
+      "last_modified": "2026-12-15 18:50:56.613568",
       "vintage": {},
       "row_count": 468795,
       "entity_count": 52,
@@ -6216,7 +6216,7 @@
     {
       "bytes": 91075,
       "encoding": "windows-1252",
-      "md5": "0353fd071957c4028de4675add50974f",
+      "md5": "bf788afd8b8b3d9bc0e5e2e14f49112e",
       "format": "parquet",
       "name": "firearms_by_geography_and_source_state_year",
       "filename": "firearms_by_geography_and_source_state_year.parquet",
@@ -6520,8 +6520,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.008454",
-      "last_modified": "2026-12-11 18:10:13.008454",
+      "created": "2026-12-15 18:50:57.176569",
+      "last_modified": "2026-12-15 18:50:57.176569",
       "vintage": {},
       "row_count": 41288,
       "entity_count": 52,
@@ -6886,8 +6886,8 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 19585,
-            "mean": 21.56036,
-            "sd": 50.683436,
+            "mean": 21.559819,
+            "sd": 50.683342,
             "min": 0.05,
             "max": 1033.958231
           },
@@ -6937,12 +6937,12 @@
           }
         ]
       },
-      "sha512": "14650af0fd9bf430dc7b08c6cc19086038e935894303efe2fb42a6ce918293d62ccfa9e48556797506910eaae86fee2a1f4dadb0b5edf48ce5e6e2f36003e749"
+      "sha512": "88b5ceb7849d854eb8da16b67fe2f41d345c0793792b26f5a18ac0472cf73499837867d893fbacad83b76c7593bf4b62e140ba3d994fb3040ca94b3ebfe37593"
     },
     {
       "bytes": 314662,
       "encoding": "UTF-16BE",
-      "md5": "b2603efbd38b2759dad7b991d60fa98c",
+      "md5": "9b4af2f36d19fd589f5c1b8c60e4c1de",
       "format": "parquet",
       "name": "firearms_geography_source",
       "filename": "firearms_geography_source.parquet",
@@ -7282,8 +7282,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.009454",
-      "last_modified": "2026-12-11 18:10:13.009454",
+      "created": "2026-12-15 18:50:56.691568",
+      "last_modified": "2026-12-15 18:50:56.691568",
       "vintage": {},
       "row_count": 67808,
       "entity_count": 52,
@@ -7432,7 +7432,7 @@
                   "source_id": "gtrends_9mm",
                   "id": "gtrends_9mm",
                   "name": "gtrends_9mm",
-                  "duplicates": 1499,
+                  "duplicates": 1510,
                   "info": {
                     "full_name": "gtrends_9mm",
                     "measure": "gtrends_9mm",
@@ -7465,7 +7465,7 @@
                     673
                   ],
                   "type": "float",
-                  "missing": 0,
+                  "missing": 12,
                   "mean": 20.512021,
                   "sd": 10.091418,
                   "min": 0,
@@ -7475,7 +7475,7 @@
                   "source_id": "gtrends_shotgun",
                   "id": "gtrends_shotgun",
                   "name": "gtrends_shotgun",
-                  "duplicates": 444,
+                  "duplicates": 455,
                   "info": {
                     "full_name": "gtrends_shotgun",
                     "measure": "gtrends_shotgun",
@@ -7508,7 +7508,7 @@
                     673
                   ],
                   "type": "float",
-                  "missing": 0,
+                  "missing": 12,
                   "mean": 29.402227,
                   "sd": 11.602161,
                   "min": 0,
@@ -7795,8 +7795,8 @@
             "time_range": [12, 106],
             "type": "float",
             "missing": 20095,
-            "mean": 139.492921,
-            "sd": 439.292202,
+            "mean": 139.492674,
+            "sd": 439.292263,
             "min": 0.05,
             "max": 19230.769231
           },
@@ -7992,12 +7992,12 @@
           }
         ]
       },
-      "sha512": "b073b74f64dfec2b40466decde7bd5a01955f9be807d81e7940736b04232f2fa8f1fc65b9c09aac3b279a124caf6b2f474217272553d8d67d5dfdc8c6b0b3202"
+      "sha512": "287dd68c81d7c2b5c79233db2b3ee08acfc97fa03f1cb2f229ddecf9e7ba7dd71c038aa87a7aa664a8c58187f12870752c934f37368db004f3a161ad8155ae59"
     },
     {
       "bytes": 212452,
       "encoding": "windows-1252",
-      "md5": "02ab05c3a59bfc303ffd658dca1b4067",
+      "md5": "60188b4484adf2ee211b5f0bdb8dd51d",
       "format": "parquet",
       "name": "google_dma",
       "filename": "google_dma.parquet",
@@ -8305,8 +8305,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.011454",
-      "last_modified": "2026-12-11 18:10:13.011454",
+      "created": "2026-12-15 18:50:57.34957",
+      "last_modified": "2026-12-15 18:50:57.34957",
       "vintage": {},
       "row_count": 24560,
       "entity_count": 0,
@@ -8375,10 +8375,10 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 19.482866,
-            "sd": 6.657666,
+            "mean": 19.487846,
+            "sd": 6.655388,
             "min": 0,
-            "max": 55.463436
+            "max": 55.450371
           },
           {
             "name": "gtrends_9mm",
@@ -8413,10 +8413,10 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 39.851019,
-            "sd": 13.351821,
-            "min": 1.825861,
-            "max": 90.057851
+            "mean": 39.837603,
+            "sd": 13.345703,
+            "min": 1.790748,
+            "max": 89.824848
           },
           {
             "name": "gtrends_shotgun",
@@ -8451,10 +8451,10 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 42.705045,
-            "sd": 11.227868,
-            "min": 15.314665,
-            "max": 98.439427
+            "mean": 42.690944,
+            "sd": 11.221836,
+            "min": 15.31366,
+            "max": 98.370244
           },
           {
             "name": "gtrends_heat_exhaustion",
@@ -8489,19 +8489,19 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 11.574151,
-            "sd": 4.257539,
+            "mean": 11.589149,
+            "sd": 4.248706,
             "min": 0,
-            "max": 32.858128
+            "max": 32.829922
           }
         ]
       },
-      "sha512": "0baaf6528a0cef542761dd18c73b71b7305980047edb0fa712a34d53449f02e33a94599a2300d5c084420521191fb86502fca0d83961aad9f81ef87eeea3a4b4"
+      "sha512": "e00012968709bb1c443e02eeaa0918b2ab97c0120792170d27c4b90425334d17398eb652280c2257ece23cb4234479afac434d5f2e8e21cde182081b409ae8ce"
     },
     {
       "bytes": 40530,
       "encoding": "windows-1252",
-      "md5": "9380f052df0674540561c855d80494f5",
+      "md5": "1abbfe76f41c24a3c88e1cf8ace1eb73",
       "format": "parquet",
       "name": "heat_by_geography_and_source_state_year",
       "filename": "heat_by_geography_and_source_state_year.parquet",
@@ -8801,8 +8801,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.011454",
-      "last_modified": "2026-12-11 18:10:13.011454",
+      "created": "2026-12-15 18:50:57.27457",
+      "last_modified": "2026-12-15 18:50:57.27457",
       "vintage": {},
       "row_count": 3848,
       "entity_count": 52,
@@ -8830,7 +8830,7 @@
                   "source_id": "gtrends_heat+stroke",
                   "id": "Google Health Trends: Heat Stroke",
                   "name": "gtrends_heat+stroke",
-                  "duplicates": 22519,
+                  "duplicates": 22530,
                   "info": {
                     "full_name": "gtrends_heat+stroke",
                     "measure": "gtrends_heat+stroke",
@@ -8863,7 +8863,7 @@
                     673
                   ],
                   "type": "float",
-                  "missing": 0,
+                  "missing": 12,
                   "mean": 1.928173,
                   "sd": 4.359226,
                   "min": 0,
@@ -8873,7 +8873,7 @@
                   "source_id": "gtrends_heat+exhaustion",
                   "id": "Google Health Trends: Heat Exhaustion",
                   "name": "gtrends_heat+exhaustion",
-                  "duplicates": 25379,
+                  "duplicates": 25390,
                   "info": {
                     "full_name": "gtrends_heat+exhaustion",
                     "measure": "gtrends_heat+exhaustion",
@@ -8906,7 +8906,7 @@
                     673
                   ],
                   "type": "float",
-                  "missing": 0,
+                  "missing": 12,
                   "mean": 1.854112,
                   "sd": 4.992899,
                   "min": 0,
@@ -9063,9 +9063,9 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 48,
-            "mean": 76.762027,
-            "sd": 86.826442,
-            "min": 0.72742,
+            "mean": 76.762659,
+            "sd": 86.825905,
+            "min": 0.726144,
             "max": 892.857143
           },
           {
@@ -9088,17 +9088,22 @@
           }
         ]
       },
-      "sha512": "a55ac6555d46991b0f6ab0898ad7993e09ab0c0da0f7b78a7649e6a61088b370ca75ac22260e209a54b5d38562e76f10ea312dbb4f36f45c130c527eb1a6d8e4"
+      "sha512": "e23a3a8f6cf4469ea2136558512b7226184f8171354e26ee8aa8ca1f52aff6c8661a58b893df06086e48ea7f6bb13478a1584e51e5acebe1644a8fdb3aa4a311"
     },
     {
-      "bytes": 40557,
+      "bytes": 40175,
       "encoding": "IBM420_rtl",
-      "md5": "e94d36c0f611ec17e8892903dc97f6f3",
+      "md5": "ca8d0b255f388ba134bff2782628f4fd",
       "format": "parquet",
       "name": "heat_risk",
       "filename": "heat_risk.parquet",
       "versions": {
         "hash": [
+          "52c0436494b7fa64cbe227a84697c89723bb699f",
+          "392223c33930869da9520fa96e28be2c49d3a472",
+          "1ab8c029e83f98c354de4f2fa39f8bd9e01583c8",
+          "74a3cb056b44f5123acfa71435faec31e232ac6a",
+          "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
           "8b995b8579294d4020b81b4407c073bbea8c9806",
           "8c8db64efcc2a827d27eb0f9a9882c3eff873dce",
           "ea6526fd4d8ee5349903e3edf2e1e9f5ba07cbaa",
@@ -9622,6 +9627,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -9741,6 +9751,11 @@
           "danweinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 15 07:12:32 2026 +0000",
+          "Mon Dec 14 07:21:46 2026 +0000",
+          "Sun Dec 13 07:10:57 2026 +0000",
+          "Sat Dec 12 07:10:38 2026 +0000",
+          "Fri Dec 11 21:28:40 2026 +0000",
           "Fri Dec 11 07:12:58 2026 +0000",
           "Thu Dec 10 07:16:05 2026 +0000",
           "Wed Dec 9 07:12:25 2026 +0000",
@@ -10062,6 +10077,11 @@
           "Thu Mar 26 23:19:59 2026 -0400"
         ],
         "message": [
+          "scheduled daily data update",
+          "scheduled daily data update",
+          "scheduled daily data update",
+          "scheduled daily data update",
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
@@ -10393,8 +10413,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 21:03:59.08875",
-      "last_modified": "2026-12-11 21:03:59.08875",
+      "created": "2026-12-15 18:18:49.60812",
+      "last_modified": "2026-12-15 18:18:49.60812",
       "vintage": {},
       "row_count": 15545,
       "entity_count": 3109,
@@ -13527,16 +13547,16 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "2026-12-12": 3109,
-              "2026-12-13": 3109,
-              "2026-12-14": 3109,
-              "2026-12-15": 3109,
-              "2026-12-16": 3109
+              "2026-12-16": 3109,
+              "2026-12-17": 3109,
+              "2026-12-18": 3109,
+              "2026-12-19": 3109,
+              "2026-12-20": 3109
             }
           },
           {
             "name": "value",
-            "duplicates": 15460,
+            "duplicates": 15480,
             "info": {
               "id": "value",
               "short_name": "Heat risk score",
@@ -13556,10 +13576,10 @@
             "time_range": [0, 4],
             "type": "float",
             "missing": 0,
-            "mean": 0.00303,
-            "sd": 0.050825,
+            "mean": 0.001036,
+            "sd": 0.023739,
             "min": 0,
-            "max": 1.231
+            "max": 1
           },
           {
             "name": "forecast_day",
@@ -13590,7 +13610,7 @@
           }
         ]
       },
-      "sha512": "03bdb28937dd70a49c514c679c2ab6f1d5e77ec3df6872212555351663e1c23bb72bcd836bd4c4bfb5d547b96a1dae8a8d13abc2167756cfc16f076d247cd9a7"
+      "sha512": "1722f8e96c89f0efb438dbfd3b221a284c9b0e27c461520e5c7c5b7453216f5344ab587f2de79b28c2c8e1aad31b8679fb14c90b9604731e9581f7bcb9897298"
     },
     {
       "bytes": 7010,
@@ -13647,8 +13667,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.011454",
-      "last_modified": "2026-12-11 18:10:13.011454",
+      "created": "2026-12-15 18:50:57.15957",
+      "last_modified": "2026-12-15 18:50:57.15957",
       "vintage": {},
       "row_count": 745,
       "entity_count": 50,
@@ -14000,8 +14020,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.012454",
-      "last_modified": "2026-12-11 18:10:13.012454",
+      "created": "2026-12-15 18:50:53.48456",
+      "last_modified": "2026-12-15 18:50:53.48456",
       "vintage": {},
       "row_count": 93759,
       "entity_count": 52,
@@ -14415,8 +14435,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.015454",
-      "last_modified": "2026-12-11 18:10:13.015454",
+      "created": "2026-12-15 18:50:56.156567",
+      "last_modified": "2026-12-15 18:50:56.156567",
       "vintage": {},
       "row_count": 73426,
       "entity_count": 1955,
@@ -19750,7 +19770,7 @@
                   "source_id": "gtrends_narcan",
                   "id": "Google Health Trends",
                   "name": "gtrends_narcan",
-                  "duplicates": 17336,
+                  "duplicates": 17347,
                   "info": {
                     "full_name": "gtrends_narcan",
                     "measure": "gtrends_narcan",
@@ -19783,7 +19803,7 @@
                     673
                   ],
                   "type": "float",
-                  "missing": 0,
+                  "missing": 12,
                   "mean": 3.656291,
                   "sd": 4.795301,
                   "min": 0,
@@ -19949,9 +19969,9 @@
       "sha512": "64be88ecc58672872202029af3ffe8727b10680e9ce63c8dcb82579381c4cc4b8ee92ab734e6fa1357a499e7c295bfe28d98cfc0540f7b313c96774c07a4d313"
     },
     {
-      "bytes": 66316,
+      "bytes": 66334,
       "encoding": "windows-1252",
-      "md5": "c34023b11a6c8da7b79119dfd542c687",
+      "md5": "04dd058347c7b395b5615ad2a05d5cd8",
       "format": "parquet",
       "name": "overdose_by_geography_and_source_state_year",
       "filename": "overdose_by_geography_and_source_state_year.parquet",
@@ -20267,8 +20287,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.015454",
-      "last_modified": "2026-12-11 18:10:13.015454",
+      "created": "2026-12-15 18:50:56.321567",
+      "last_modified": "2026-12-15 18:50:56.321567",
       "vintage": {},
       "row_count": 10225,
       "entity_count": 52,
@@ -20418,7 +20438,7 @@
                   "source_id": "gtrends_narcan",
                   "id": "Google Health Trends",
                   "name": "gtrends_narcan",
-                  "duplicates": 17336,
+                  "duplicates": 17347,
                   "info": {
                     "full_name": "gtrends_narcan",
                     "measure": "gtrends_narcan",
@@ -20451,7 +20471,7 @@
                     673
                   ],
                   "type": "float",
-                  "missing": 0,
+                  "missing": 12,
                   "mean": 3.656291,
                   "sd": 4.795301,
                   "min": 0,
@@ -20610,19 +20630,19 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 47.263714,
-            "sd": 92.124297,
+            "mean": 47.263711,
+            "sd": 92.124298,
             "min": 0,
             "max": 1258.713151
           }
         ]
       },
-      "sha512": "519259fdef42a2c661c548da2671f27ebfa2b7ea6f2708103caeebd737a4b31c1618e6c16a46c3358ae263b054c294bfe5a624bfbbbb941718e9e6a9c21710c1"
+      "sha512": "07b66648f6fb77611648c4ca4fccd7df8b8286233802af4927569078c4ab2e6efa4f02172691f209c2bf296dbf6332062fcc80e9d14462a4afd03cd175ac69df"
     },
     {
       "bytes": 152963,
       "encoding": "windows-1252",
-      "md5": "7a599d79741b2b38a8126447e251ad91",
+      "md5": "5a9dc4a00821ae4c5e8694dea862df1b",
       "format": "parquet",
       "name": "overdose_by_geography_and_source",
       "filename": "overdose_by_geography_and_source.parquet",
@@ -21014,8 +21034,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.013454",
-      "last_modified": "2026-12-11 18:10:13.013454",
+      "created": "2026-12-15 18:50:56.106567",
+      "last_modified": "2026-12-15 18:50:56.106567",
       "vintage": {},
       "row_count": 10248,
       "entity_count": 52,
@@ -21209,7 +21229,7 @@
                   "source_id": "gtrends_narcan",
                   "id": "Google Health Trends",
                   "name": "gtrends_narcan",
-                  "duplicates": 17336,
+                  "duplicates": 17347,
                   "info": {
                     "full_name": "gtrends_narcan",
                     "measure": "gtrends_narcan",
@@ -21242,7 +21262,7 @@
                     673
                   ],
                   "type": "float",
-                  "missing": 0,
+                  "missing": 12,
                   "mean": 3.656291,
                   "sd": 4.795301,
                   "min": 0,
@@ -21425,8 +21445,8 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 47.196446,
-            "sd": 92.041672,
+            "mean": 47.196442,
+            "sd": 92.041673,
             "min": 0,
             "max": 1258.713151
           },
@@ -21464,8 +21484,8 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 0.584694,
-            "sd": 0.290038,
+            "mean": 0.584707,
+            "sd": 0.290039,
             "min": 0,
             "max": 1
           },
@@ -21489,7 +21509,7 @@
           }
         ]
       },
-      "sha512": "cd134b458dc0f6dc84d9f39cb18dc0482c6eb96fce4ebba5f445a571d2f94176675034b2bcf136f0a78f3a5df676cbb4aed1c7865d7dff50dcf2f435f308adf8"
+      "sha512": "30e7af15cf84bd4ad99f7fc2f456275c3d5e2d056b861044f6f70227dfc6d3c48dd2012aac9e21766c9bf667b6d94239d39efdd0bd5b2480dbc5cdfcdb9b4cfd"
     },
     {
       "bytes": 134741,
@@ -21718,8 +21738,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.016454",
-      "last_modified": "2026-12-11 18:10:13.016454",
+      "created": "2026-12-15 18:50:55.027564",
+      "last_modified": "2026-12-15 18:50:55.027564",
       "vintage": {},
       "row_count": 15710,
       "entity_count": 3142,
@@ -25185,8 +25205,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.016454",
-      "last_modified": "2026-12-11 18:10:13.016454",
+      "created": "2026-12-15 18:50:53.53856",
+      "last_modified": "2026-12-15 18:50:53.53856",
       "vintage": {},
       "row_count": 583,
       "entity_count": 53,
@@ -25528,8 +25548,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:10:13.016454",
-      "last_modified": "2026-12-11 18:10:13.016454",
+      "created": "2026-12-15 18:50:53.42056",
+      "last_modified": "2026-12-15 18:50:53.42056",
       "vintage": {},
       "row_count": 156,
       "entity_count": 52,
@@ -27002,7 +27022,7 @@
           "source_id": "gtrends_narcan",
           "id": "Google Health Trends",
           "name": "gtrends_narcan",
-          "duplicates": 17336,
+          "duplicates": 17347,
           "info": {
             "full_name": "gtrends_narcan",
             "measure": "gtrends_narcan",
@@ -27035,7 +27055,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 3.656291,
           "sd": 4.795301,
           "min": 0,
@@ -27283,7 +27303,7 @@
           "source_id": "gtrends_narcan",
           "id": "Google Health Trends",
           "name": "gtrends_narcan",
-          "duplicates": 17336,
+          "duplicates": 17347,
           "info": {
             "full_name": "gtrends_narcan",
             "measure": "gtrends_narcan",
@@ -27316,7 +27336,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 3.656291,
           "sd": 4.795301,
           "min": 0,
@@ -27512,7 +27532,7 @@
           "source_id": "gtrends_narcan",
           "id": "Google Health Trends",
           "name": "gtrends_narcan",
-          "duplicates": 17336,
+          "duplicates": 17347,
           "info": {
             "full_name": "gtrends_narcan",
             "measure": "gtrends_narcan",
@@ -27545,7 +27565,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 3.656291,
           "sd": 4.795301,
           "min": 0,
@@ -28181,7 +28201,7 @@
           "source_id": "gtrends_9mm",
           "id": "gtrends_9mm",
           "name": "gtrends_9mm",
-          "duplicates": 1499,
+          "duplicates": 1510,
           "info": {
             "full_name": "gtrends_9mm",
             "measure": "gtrends_9mm",
@@ -28214,7 +28234,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 20.512021,
           "sd": 10.091418,
           "min": 0,
@@ -28224,7 +28244,7 @@
           "source_id": "gtrends_shotgun",
           "id": "gtrends_shotgun",
           "name": "gtrends_shotgun",
-          "duplicates": 444,
+          "duplicates": 455,
           "info": {
             "full_name": "gtrends_shotgun",
             "measure": "gtrends_shotgun",
@@ -28257,7 +28277,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 29.402227,
           "sd": 11.602161,
           "min": 0,
@@ -28828,7 +28848,7 @@
           "source_id": "gtrends_heat+stroke",
           "id": "Google Health Trends: Heat Stroke",
           "name": "gtrends_heat+stroke",
-          "duplicates": 22519,
+          "duplicates": 22530,
           "info": {
             "full_name": "gtrends_heat+stroke",
             "measure": "gtrends_heat+stroke",
@@ -28861,7 +28881,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 1.928173,
           "sd": 4.359226,
           "min": 0,
@@ -28871,7 +28891,7 @@
           "source_id": "gtrends_heat+exhaustion",
           "id": "Google Health Trends: Heat Exhaustion",
           "name": "gtrends_heat+exhaustion",
-          "duplicates": 25379,
+          "duplicates": 25390,
           "info": {
             "full_name": "gtrends_heat+exhaustion",
             "measure": "gtrends_heat+exhaustion",
@@ -28904,7 +28924,7 @@
             673
           ],
           "type": "float",
-          "missing": 0,
+          "missing": 12,
           "mean": 1.854112,
           "sd": 4.992899,
           "min": 0,
@@ -29011,7 +29031,7 @@
       "source_id": "gtrends_narcan",
       "id": "bundle_injury_overdose/dist/google_dma.parquet|gtrends_narcan",
       "name": "gtrends_narcan",
-      "duplicates": 17336,
+      "duplicates": 17347,
       "info": {
         "full_name": "gtrends_narcan",
         "measure": "gtrends_narcan",
@@ -29044,7 +29064,7 @@
         673
       ],
       "type": "float",
-      "missing": 0,
+      "missing": 12,
       "mean": 3.656291,
       "sd": 4.795301,
       "min": 0,
@@ -29054,7 +29074,7 @@
       "source_id": "gtrends_9mm",
       "id": "bundle_injury_overdose/dist/google_dma.parquet|gtrends_9mm",
       "name": "gtrends_9mm",
-      "duplicates": 1499,
+      "duplicates": 1510,
       "info": {
         "full_name": "gtrends_9mm",
         "measure": "gtrends_9mm",
@@ -29087,7 +29107,7 @@
         673
       ],
       "type": "float",
-      "missing": 0,
+      "missing": 12,
       "mean": 20.512021,
       "sd": 10.091418,
       "min": 0,
@@ -29097,7 +29117,7 @@
       "source_id": "gtrends_shotgun",
       "id": "bundle_injury_overdose/dist/google_dma.parquet|gtrends_shotgun",
       "name": "gtrends_shotgun",
-      "duplicates": 444,
+      "duplicates": 455,
       "info": {
         "full_name": "gtrends_shotgun",
         "measure": "gtrends_shotgun",
@@ -29130,7 +29150,7 @@
         673
       ],
       "type": "float",
-      "missing": 0,
+      "missing": 12,
       "mean": 29.402227,
       "sd": 11.602161,
       "min": 0,
@@ -29140,7 +29160,7 @@
       "source_id": "gtrends_heat+exhaustion",
       "id": "bundle_injury_overdose/dist/google_dma.parquet|gtrends_heat_exhaustion",
       "name": "gtrends_heat+exhaustion",
-      "duplicates": 25379,
+      "duplicates": 25390,
       "info": {
         "full_name": "gtrends_heat+exhaustion",
         "measure": "gtrends_heat+exhaustion",
@@ -29173,7 +29193,7 @@
         673
       ],
       "type": "float",
-      "missing": 0,
+      "missing": 12,
       "mean": 1.854112,
       "sd": 4.992899,
       "min": 0,
@@ -29470,16 +29490,156 @@
       "state": "unchanged"
     },
     "firearms_by_geography_and_source_state_year.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "year": {
+          "status": "present",
+          "same_type": true
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "epic_n_ed_firearm": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_firearm": {
+          "status": "present",
+          "same_type": true
+        }
+      }
     },
     "firearms_geography_source.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "epic_n_ed_firearm": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_firearm": {
+          "status": "present",
+          "same_type": true
+        },
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "state": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        }
+      }
     },
     "google_dma.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "fips": {
+          "status": "present",
+          "same_type": true
+        },
+        "date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "gtrends_narcan": {
+          "status": "present",
+          "same_type": true
+        },
+        "gtrends_9mm": {
+          "status": "present",
+          "same_type": true
+        },
+        "gtrends_shotgun": {
+          "status": "present",
+          "same_type": true
+        },
+        "gtrends_heat_exhaustion": {
+          "status": "present",
+          "same_type": true
+        }
+      }
     },
     "heat_by_geography_and_source_state_year.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "year": {
+          "status": "present",
+          "same_type": true
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed_heat": {
+          "status": "present",
+          "same_type": true
+        }
+      }
     },
     "heat_risk.parquet": {
       "state": "changed",
@@ -29493,8 +29653,8 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["2026-12-14", "2026-12-15", "2026-12-16"],
-          "dropped_levels": ["2026-12-09", "2026-12-10", "2026-12-11"]
+          "added_levels": ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"],
+          "dropped_levels": ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
         },
         "value": {
           "status": "present",
@@ -29516,10 +29676,76 @@
       "state": "unchanged"
     },
     "overdose_by_geography_and_source_state_year.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "year": {
+          "status": "present",
+          "same_type": true
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        }
+      }
     },
     "overdose_by_geography_and_source.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "value_scale": {
+          "status": "present",
+          "same_type": true
+        },
+        "suppressed": {
+          "status": "present",
+          "same_type": true
+        }
+      }
     },
     "overdose_deaths_county.parquet": {
       "state": "unchanged"

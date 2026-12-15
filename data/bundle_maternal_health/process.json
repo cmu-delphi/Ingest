@@ -9,7 +9,14 @@
       "frequency": 0,
       "run_time": 5.755,
       "last_status": {
-        "log": ["bundle_maternal_health:", "  maternal_state.parquet     : 4851 rows, 12 measures, 53 geographies", "  maternal_county.parquet    : 157603 rows, 5 measures, 3237 geographies", "  maternal_mortality.parquet : 687 rows, 4 age groups, 7 race/ethnicity groups", "  state measures: birth_rate, child_mortality, infant_mortality, low_birth_weight, medicaid_contraceptive_postpartum_adult, medicaid_contraceptive_postpartum_child, medicaid_first_prenatal_visit, medicaid_low_birthweight, medicaid_low_birthweight_risk_adjusted, medicaid_prenatal_postpartum_care_adult, medicaid_prenatal_postpartum_care_child, teen_birth_rate", "  county measures: birth_rate, child_mortality, infant_mortality, low_birth_weight, teen_birth_rate"],
+        "log": [
+          "bundle_maternal_health:",
+          "  maternal_state.parquet     : 4851 rows, 12 measures, 53 geographies",
+          "  maternal_county.parquet    : 157603 rows, 5 measures, 3237 geographies",
+          "  maternal_mortality.parquet : 687 rows, 4 age groups, 7 race/ethnicity groups",
+          "  state measures: birth_rate, child_mortality, infant_mortality, low_birth_weight, medicaid_contraceptive_postpartum_adult, medicaid_contraceptive_postpartum_child, medicaid_first_prenatal_visit, medicaid_low_birthweight, medicaid_low_birthweight_risk_adjusted, medicaid_prenatal_postpartum_care_adult, medicaid_prenatal_postpartum_care_child, teen_birth_rate",
+          "  county measures: birth_rate, child_mortality, infant_mortality, low_birth_weight, teen_birth_rate"
+        ],
         "success": true
       }
     }
@@ -41,7 +48,7 @@
     "./data/census/standard/datapackage.json": "dab220c7b8eb00d39a9393d5b33f08cf",
     "./data/county_health_rankings/standard/datapackage.json": "2fa35b1bc5b104728ed91616d8a2c946",
     "./data/medicaid_quality/standard/datapackage.json": "b794f3fbfcbe4790e2dd0f898664fd7f",
-    "./data/cdc_vssr/standard/datapackage.json": "c10eeba9f541f6c9938b80a648893a92"
+    "./data/cdc_vssr/standard/datapackage.json": "14be0aa6f4a980f3ec307d29e7b7dc42"
   },
   "checked": "2026-07-06 13:14:33",
   "check_results": {
