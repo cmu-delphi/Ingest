@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T07:12:29Z",
+  "generated": "2026-12-16T07:09:38Z",
   "repository": "PopHIVE/Ingest",
   "github_raw_base": "https://raw.githubusercontent.com/PopHIVE/Ingest/main",
   "bundles": {
@@ -16751,6 +16751,13 @@
               "unit": "encounters"
             },
             {
+              "name": "epic_n_ed_rotavirus",
+              "short_name": "Rotavirus ED Encounters (Weekly)",
+              "description": "Number of ED encounters with a rotaviral enteritis diagnosis, weekly.",
+              "measure_type": "Count",
+              "unit": "encounters"
+            },
+            {
               "name": "epic_n_ed_encounters_weekly",
               "short_name": "All-Cause ED Encounters (Weekly)",
               "description": "Total number of weekly emergency department encounters for any cause.",
@@ -16772,6 +16779,13 @@
               "unit": "%"
             },
             {
+              "name": "epic_pct_ed_rotavirus",
+              "short_name": "Rotavirus ED Encounters (%, Weekly)",
+              "description": "Percentage of ED encounters with a rotaviral enteritis diagnosis, weekly.",
+              "measure_type": "Percent",
+              "unit": "%"
+            },
+            {
               "name": "epic_suppressed_flag_ed_diarrhea",
               "short_name": "Diarrhea Count Suppressed? (Weekly)",
               "description": "Binary indicator: 1 if the weekly diarrhea ED encounter count was suppressed, 0 otherwise.",
@@ -16782,6 +16796,13 @@
               "name": "epic_suppressed_flag_ed_vomiting",
               "short_name": "Nausea and Vomiting Count Suppressed? (Weekly)",
               "description": "Binary indicator: 1 if the weekly nausea and vomiting ED encounter count was suppressed, 0 otherwise.",
+              "measure_type": "binary",
+              "unit": ""
+            },
+            {
+              "name": "epic_suppressed_flag_ed_rotavirus",
+              "short_name": "Rotavirus Count Suppressed? (Weekly)",
+              "description": "Binary indicator: 1 if the weekly rotavirus ED encounter count was suppressed, 0 otherwise.",
               "measure_type": "binary",
               "unit": ""
             },

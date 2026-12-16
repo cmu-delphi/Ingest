@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 12191,
+      "bytes": 12190,
       "encoding": "windows-1252",
-      "md5": "6ca6de37646119702d492942dd0fe7e0",
+      "md5": "b55e4d76ea80698773f61617d4904409",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "52c0436494b7fa64cbe227a84697c89723bb699f",
           "392223c33930869da9520fa96e28be2c49d3a472",
           "1ab8c029e83f98c354de4f2fa39f8bd9e01583c8",
@@ -327,9 +328,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 15 07:12:32 2026 +0000",
           "Mon Dec 14 07:21:46 2026 +0000",
           "Sun Dec 13 07:10:57 2026 +0000",
@@ -489,6 +492,7 @@
           "Thu Jul 16 12:53:03 2026 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
@@ -658,8 +662,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:14:06.582785",
-      "last_modified": "2026-12-15 18:14:06.582785",
+      "created": "2026-12-16 07:09:25.381636",
+      "last_modified": "2026-12-16 07:09:25.381636",
       "vintage": {},
       "row_count": 1233,
       "entity_count": 250,
@@ -1183,7 +1187,7 @@
               "12-11-2026": 27,
               "12-12-2026": 54,
               "12-14-2026": 22,
-              "12-15-2026": 35
+              "12-16-2026": 35
             }
           },
           {
@@ -1256,7 +1260,7 @@
           }
         ]
       },
-      "sha512": "3942cd9b254fbe1fead19cec829b65f80a5085595fd0b6ad6fd1fbbf7965168fa2704c0f4693893ea1d0a3fdfce3728592991abce73147f2b6f0677e146c5cdd"
+      "sha512": "1ceabd39113d13d5e5efc9f247d57fe43996e6d3625fc7607694ee689b42d16664ce392ca2cd7996773743115b4a4bf0a81f60c3ea47be244de5273e42d50e89"
     }
   ],
   "measure_info": {
@@ -1378,7 +1382,7 @@
         "geography": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["30111", "55013"],
+          "added_levels": [],
           "dropped_levels": []
         },
         "time": {
@@ -1410,14 +1414,14 @@
         "date_scraped": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
+          "added_levels": "12-16-2026",
+          "dropped_levels": "12-15-2026"
         },
         "date_epic_updated": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-15-2026",
-          "dropped_levels": "12-14-2026"
+          "added_levels": [],
+          "dropped_levels": []
         }
       }
     }
