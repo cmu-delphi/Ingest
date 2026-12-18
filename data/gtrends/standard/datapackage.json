@@ -3,14 +3,15 @@
   "title": "Data Csv Gz",
   "resources": [
     {
-      "bytes": 319209,
+      "bytes": 319352,
       "encoding": "windows-1252",
-      "md5": "924141d20389452d8c9a23bce3f018f6",
+      "md5": "514ef2b89a2db8b46865cb8085f24035",
       "format": "csv",
       "name": "data_dma_year.csv",
       "filename": "data_dma_year.csv.gz",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "be6efb424eac9f485ba7fa3cd620dadc1d7f270c",
           "ba1eb7efac8d24b2b605f6352a352a4bff4300d8",
@@ -96,6 +97,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -129,6 +131,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Dec 1 20:04:02 2026 +0000",
           "Tue Nov 24 20:13:51 2026 +0000",
@@ -214,6 +217,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -264,8 +268,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:17:39.385804",
-      "last_modified": "2026-12-15 18:17:39.385804",
+      "created": "2026-12-18 18:20:05.412822",
+      "last_modified": "2026-12-18 18:20:05.412822",
       "vintage": {},
       "row_count": 24560,
       "entity_count": 3070,
@@ -3397,14 +3401,14 @@
             "time_range": [0, 7],
             "type": "float",
             "missing": 0,
-            "mean": 37.569381,
-            "sd": 12.009453,
+            "mean": 37.587344,
+            "sd": 11.969117,
             "min": 0,
             "max": 100
           },
           {
             "name": "gtrends_naloxone",
-            "duplicates": 22914,
+            "duplicates": 22913,
             "info": {
               "full_name": "gtrends_naloxone",
               "measure": "gtrends_naloxone",
@@ -3430,8 +3434,8 @@
             "time_range": [0, 7],
             "type": "float",
             "missing": 0,
-            "mean": 41.943292,
-            "sd": 14.162734,
+            "mean": 41.966743,
+            "sd": 14.164295,
             "min": 0,
             "max": 100
           },
@@ -3463,10 +3467,10 @@
             "time_range": [0, 7],
             "type": "float",
             "missing": 0,
-            "mean": 19.487846,
-            "sd": 6.655388,
+            "mean": 19.499902,
+            "sd": 6.648727,
             "min": 0,
-            "max": 55.450371
+            "max": 55.430811
           },
           {
             "name": "gtrends_overdose",
@@ -3496,8 +3500,8 @@
             "time_range": [0, 7],
             "type": "float",
             "missing": 0,
-            "mean": 42.659721,
-            "sd": 6.220802,
+            "mean": 42.64399,
+            "sd": 6.219863,
             "min": 0,
             "max": 100
           },
@@ -3587,10 +3591,10 @@
             "time_range": [0, 7],
             "type": "float",
             "missing": 0,
-            "mean": 11.589149,
-            "sd": 4.248706,
+            "mean": 11.616143,
+            "sd": 4.232045,
             "min": 0,
-            "max": 32.829922
+            "max": 33.045379
           },
           {
             "name": "gtrends_heat+stroke",
@@ -3620,10 +3624,10 @@
             "time_range": [0, 7],
             "type": "float",
             "missing": 0,
-            "mean": 13.702201,
-            "sd": 3.753134,
+            "mean": 13.729545,
+            "sd": 3.737038,
             "min": 0,
-            "max": 39.324301
+            "max": 39.811615
           },
           {
             "name": "gtrends_9mm",
@@ -3653,10 +3657,10 @@
             "time_range": [0, 7],
             "type": "float",
             "missing": 0,
-            "mean": 39.837603,
-            "sd": 13.345703,
-            "min": 1.790748,
-            "max": 89.824848
+            "mean": 39.811645,
+            "sd": 13.334003,
+            "min": 1.724424,
+            "max": 89.689761
           },
           {
             "name": "gtrends_shotgun",
@@ -3686,14 +3690,14 @@
             "time_range": [0, 7],
             "type": "float",
             "missing": 0,
-            "mean": 42.690944,
-            "sd": 11.221836,
-            "min": 15.31366,
-            "max": 98.370244
+            "mean": 42.665686,
+            "sd": 11.212402,
+            "min": 15.312479,
+            "max": 98.297232
           }
         ]
       },
-      "sha512": "0bccb0facb4c949c82bc3233c45df626e0edd61acba448c24d51024f68778a6c669723440ce60b9c9868a2b7ec7bfa100206d42c3e72ed8e2703229813dd4ce4"
+      "sha512": "5ca9adae79df11682a7efc09080b5a866bf8b62a38cc32a3828b20f42210ddd09b2cc6d1991087b5c6586985703efccd810942b02e3192ec8c35e33bdf12d0ea"
     },
     {
       "bytes": 11944615,
@@ -3704,6 +3708,7 @@
       "filename": "data_dma.csv.gz",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "be6efb424eac9f485ba7fa3cd620dadc1d7f270c",
           "ba1eb7efac8d24b2b605f6352a352a4bff4300d8",
@@ -3812,6 +3817,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -3868,6 +3874,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Dec 1 20:04:02 2026 +0000",
           "Tue Nov 24 20:13:51 2026 +0000",
@@ -3976,6 +3983,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -4049,8 +4057,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:17:39.234803",
-      "last_modified": "2026-12-15 18:17:39.234803",
+      "created": "2026-12-18 18:20:05.289821",
+      "last_modified": "2026-12-18 18:20:05.289821",
       "vintage": {},
       "row_count": 1351396,
       "entity_count": 3070,
@@ -7922,14 +7930,15 @@
       "sha512": "3557ac1bf1e214dbe3bcb4f4ce679c0d5fbb2166446d5638ef64204ba6356530d288fe72fc884a76b3b04eb4b8533f13e69399daf95003f23391f7ecdaa966ff"
     },
     {
-      "bytes": 53180,
+      "bytes": 53234,
       "encoding": "windows-1252",
-      "md5": "7b4b68244062a93771cbb90c58cad67a",
+      "md5": "b3b4ff39985cffba8747cf32456960ee",
       "format": "csv",
       "name": "data_year.csv",
       "filename": "data_year.csv.gz",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "d79057661d978fe2f14ba0fe5f9c8123ebcf707c",
           "7151908a4214ab9cbfceda208101f5ecbebafb76",
@@ -8008,6 +8017,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -8042,6 +8052,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Nov 17 19:52:17 2026 +0000",
           "Tue Nov 10 23:52:16 2026 +0000",
@@ -8120,6 +8131,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -8171,8 +8183,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:14:34.064886",
-      "last_modified": "2026-12-15 18:14:34.064886",
+      "created": "2026-12-18 18:16:46.20334",
+      "last_modified": "2026-12-18 18:16:46.20334",
       "vintage": {},
       "row_count": 676,
       "entity_count": 52,
@@ -8320,10 +8332,10 @@
             "time_range": [0, 12],
             "type": "float",
             "missing": 0,
-            "mean": 21.002637,
-            "sd": 7.9033,
-            "min": 5.576557,
-            "max": 48.845058
+            "mean": 20.988209,
+            "sd": 7.896966,
+            "min": 5.57563,
+            "max": 48.815777
           },
           {
             "name": "gtrends_naloxone",
@@ -8353,10 +8365,10 @@
             "time_range": [0, 12],
             "type": "float",
             "missing": 0,
-            "mean": 4.071174,
-            "sd": 2.095876,
-            "min": 0.106743,
-            "max": 40.814561
+            "mean": 4.071474,
+            "sd": 2.101828,
+            "min": 0.10279,
+            "max": 41.039518
           },
           {
             "name": "gtrends_drug+overdose",
@@ -8386,10 +8398,10 @@
             "time_range": [0, 12],
             "type": "float",
             "missing": 0,
-            "mean": 2.055134,
-            "sd": 0.602353,
-            "min": 0.930367,
-            "max": 8.757219
+            "mean": 2.054776,
+            "sd": 0.603038,
+            "min": 0.923263,
+            "max": 8.81613
           },
           {
             "name": "gtrends_heat+exhaustion",
@@ -8419,10 +8431,10 @@
             "time_range": [0, 12],
             "type": "float",
             "missing": 0,
-            "mean": 2.765765,
-            "sd": 1.04061,
-            "min": 0.726144,
-            "max": 9.076518
+            "mean": 2.769245,
+            "sd": 1.04113,
+            "min": 0.727659,
+            "max": 9.162423
           },
           {
             "name": "gtrends_heat+stroke",
@@ -8452,10 +8464,10 @@
             "time_range": [0, 12],
             "type": "float",
             "missing": 0,
-            "mean": 2.810776,
-            "sd": 0.809664,
-            "min": 1.052963,
-            "max": 10.054818
+            "mean": 2.813573,
+            "sd": 0.810731,
+            "min": 1.052613,
+            "max": 10.142261
           },
           {
             "name": "gtrends_narcan",
@@ -8485,10 +8497,10 @@
             "time_range": [0, 12],
             "type": "float",
             "missing": 0,
-            "mean": 5.647586,
-            "sd": 2.587825,
-            "min": 0.114346,
-            "max": 14.195572
+            "mean": 5.647242,
+            "sd": 2.587006,
+            "min": 0.110111,
+            "max": 14.196532
           },
           {
             "name": "gtrends_overdose",
@@ -8518,9 +8530,9 @@
             "time_range": [0, 12],
             "type": "float",
             "missing": 0,
-            "mean": 14.60453,
-            "sd": 3.940023,
-            "min": 8.548739,
+            "mean": 14.516139,
+            "sd": 3.935769,
+            "min": 8.499403,
             "max": 100
           },
           {
@@ -8580,10 +8592,10 @@
             "time_range": [0, 12],
             "type": "float",
             "missing": 0,
-            "mean": 29.632266,
-            "sd": 9.012968,
-            "min": 9.560731,
-            "max": 62.177793
+            "mean": 29.616642,
+            "sd": 9.00432,
+            "min": 9.559311,
+            "max": 62.178533
           },
           {
             "name": "gtrends_rsv_adjusted",
@@ -8616,17 +8628,18 @@
           }
         ]
       },
-      "sha512": "44c374587dabc8fcac9a1dedce4b0709487c2cc55f46c48d8c568410629bfbc1ee46bb30d673c50ea993cc8dbaecaed930907d5d415aabdf68278fd5db645c58"
+      "sha512": "30387668f35ae1bd62f591453e8379387dd4734a6997a4e59edc04effddbb99f527f59409b91f7827537f8f2a745e8db2a41db336ae3db86aa8064e5cf3c654e"
     },
     {
-      "bytes": 2137951,
+      "bytes": 2137755,
       "encoding": "windows-1252",
-      "md5": "4d20f1bfa1a4209122c190e9a4b14361",
+      "md5": "18e7143e94d056fdf02c847b5539b490",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "be6efb424eac9f485ba7fa3cd620dadc1d7f270c",
           "ba1eb7efac8d24b2b605f6352a352a4bff4300d8",
@@ -8738,6 +8751,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -8797,6 +8811,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Dec 1 20:04:02 2026 +0000",
           "Tue Nov 24 20:13:51 2026 +0000",
@@ -8908,6 +8923,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -8984,8 +9000,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:14:33.774884",
-      "last_modified": "2026-12-15 18:14:33.774884",
+      "created": "2026-12-18 18:16:45.902339",
+      "last_modified": "2026-12-18 18:16:45.902339",
       "vintage": {},
       "row_count": 35060,
       "entity_count": 52,
@@ -9997,10 +10013,10 @@
             "time_range": [0, 673],
             "type": "float",
             "missing": 12,
-            "mean": 13.441279,
-            "sd": 5.873237,
+            "mean": 13.369163,
+            "sd": 5.841726,
             "min": 0,
-            "max": 97.608254
+            "max": 97.084565
           },
           {
             "name": "gtrends_rsv",
@@ -10103,7 +10119,7 @@
           }
         ]
       },
-      "sha512": "4115946ecff28632e51c9836d5071b4c42c70665b856b87e4348282ffe4fcb68e10cc4d6aa4d7228b551acb968f64765c906267c887b5a361fb119a764542c5f"
+      "sha512": "d9d01b41774634bdc72ac16cd7dab43841a0466db02cb89ebbff51c1c23c356872fd784656fe5f134cb4758ab7a9871577fb6fc24462efce87c72ea34608ea52"
     }
   ],
   "measure_info": {
@@ -10519,61 +10535,7 @@
       }
     },
     "data_dma.csv.gz": {
-      "state": "changed",
-      "variables": {
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "time": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": "2026-12-12",
-          "dropped_levels": []
-        },
-        "gtrends_drug+overdose": {
-          "status": "present",
-          "same_type": true
-        },
-        "gtrends_naloxone": {
-          "status": "present",
-          "same_type": true
-        },
-        "gtrends_narcan": {
-          "status": "present",
-          "same_type": true
-        },
-        "gtrends_overdose": {
-          "status": "present",
-          "same_type": true
-        },
-        "gtrends_rsv_vaccine": {
-          "status": "present",
-          "same_type": true
-        },
-        "gtrends_rsv": {
-          "status": "present",
-          "same_type": true
-        },
-        "gtrends_heat+exhaustion": {
-          "status": "present",
-          "same_type": true
-        },
-        "gtrends_heat+stroke": {
-          "status": "present",
-          "same_type": true
-        },
-        "gtrends_9mm": {
-          "status": "present",
-          "same_type": true
-        },
-        "gtrends_shotgun": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "data_year.csv.gz": {
       "state": "changed",
@@ -10648,7 +10610,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-12",
+          "added_levels": [],
           "dropped_levels": []
         },
         "gtrends_rsv_vaccine": {

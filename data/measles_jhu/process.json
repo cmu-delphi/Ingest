@@ -5,34 +5,30 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-15 18:17:50",
+      "last_run": "2026-12-18 18:20:16",
       "frequency": 0,
-      "run_time": 0.914,
+      "run_time": 1.059,
       "last_status": {
         "log": [],
         "success": true
       }
     }
   ],
-  "checked": "2026-12-04 18:47:06",
+  "checked": "2026-12-18 19:00:37",
   "check_results": {
-    "data/measles_jhu/standard/data_county.csv.gz": {
-      "data": "geography_dropped"
-    },
+    "data/measles_jhu/standard/data_county.csv.gz": [],
     "data/measles_jhu/standard/data_state.csv.gz": [],
-    "data/measles_jhu/standard/data.csv.gz": {
-      "data": "geography_dropped"
-    }
+    "data/measles_jhu/standard/data.csv.gz": []
   },
   "standard_state": {
     "./data/measles_jhu/measure_info.json": "4516a00fbe7ede189c6a2f4287deb71a",
-    "./data/measles_jhu/standard/data_county.csv.gz": "17cd76316610a4b24d5a9e06b397c0ed",
-    "./data/measles_jhu/standard/data_state.csv.gz": "f8775addcbcd40dc430a8244e68d2261",
-    "./data/measles_jhu/standard/data.csv.gz": "087c7dfeeb16da0a9a9c06ac2cbc274c"
+    "./data/measles_jhu/standard/data_county.csv.gz": "a3c044cbc68f904eb27c54153673fd00",
+    "./data/measles_jhu/standard/data_state.csv.gz": "16491ec20b476c94f7163b83ea2f432b",
+    "./data/measles_jhu/standard/data.csv.gz": "90af3622c5d7c34f40b0e0d2d8162dab"
   },
   "raw_state": {
-    "raw/data_sources_by_state.csv.xz": "b0bd9505e2b06582e56b2dbd3a65dffa",
-    "raw/measles_county_all_updates_detailed.csv.xz": "03ba646e0a94c439a572286b62da79f7",
-    "raw/Top_states_time_series.csv.xz": "c57f900b05977ca4b4305ca8a614c667"
+    "raw/data_sources_by_state.csv.xz": "dfe01490d82a80d50c7c8cf4413bacbf",
+    "raw/measles_county_all_updates_detailed.csv.xz": "86151dc72a6285b24693d4f508d4f85a",
+    "raw/Top_states_time_series.csv.xz": "d41106589a339c6ecd90a1577778ae8a"
   }
 }

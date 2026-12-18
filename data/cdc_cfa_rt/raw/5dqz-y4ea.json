@@ -8,7 +8,7 @@
   "description" : "An archive of estimated trend categories, probabilities of epidemic growth, and Rt, updated weekly for COVID-19, flu (seasonally), and RSV (seasonally).\n\nThis dataset only includes state-level estimates. For sub-state estimates see: https://data.cdc.gov/Center-for-Forecasting-and-Outbreak-Analytics/Epidemic-Trends-and-Rt-COVID-19-Influenza-and-RSV-/ahfs-x44r/about_data\n\nEstimates are based on emergency department visits reported to the National Syndromic Surveillance Program (NSSP), and generated using a model that includes nowcasting to adjust for incomplete reports on the most recent dates. See the visuals supported by these data, and more information about the data, models and methods at https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html, and https://www.cdc.gov/respiratory-viruses/data/activity-levels.html.\n\nFor a semi-technical overview of the modeling methods used to generate these estimates see https://www.cdc.gov/cfa-behind-the-model/php/data-research/rt-estimates/index.html.\n\nNote: On June 1, 2026 the modeling methods used to generate these estimates changed.\n\nFor `as_of` dates prior to 2026-06-01, estimates were generated using a semi-mechanistic Bayesian model run using the R package EpiNow2. Models were run independently in each state. Source code is available at https://github.com/CDCgov/cfa-epinow2-pipeline.\n\nFor `as_of` dates after 2026-06-01, estimates were generated using a hierarchical generalized additive model (HGAM) in which data were spatially partially pooled. Methods details are available at https://www.cdc.gov/cfa-behind-the-model/php/data-research/rt-estimates/index.html",
   "diciBackend" : false,
   "displayType" : "table",
-  "downloadCount" : 3024,
+  "downloadCount" : 3059,
   "hideFromCatalog" : false,
   "hideFromDataJson" : false,
   "locked" : false,
@@ -20,12 +20,12 @@
   "publicationDate" : 1733523253,
   "publicationGroup" : 19710281,
   "publicationStage" : "published",
-  "rowsUpdatedAt" : 1797009251,
+  "rowsUpdatedAt" : 1797613380,
   "rowsUpdatedBy" : "w58h-w6da",
   "tableId" : 19710281,
   "totalTimesRated" : 0,
-  "viewCount" : 125573,
-  "viewLastModified" : 1797008667,
+  "viewCount" : 126083,
+  "viewLastModified" : 1797613324,
   "viewType" : "tabular",
   "approvals" : [ {
     "reviewedAt" : 1733523253,
@@ -65,8 +65,8 @@
     "renderTypeName" : "calendar_date",
     "tableColumnId" : 155815074,
     "cachedContents" : {
-      "non_null" : "585719",
-      "largest" : "2026-12-01T00:00:00.000",
+      "non_null" : "590156",
+      "largest" : "2026-12-08T00:00:00.000",
       "null" : "0",
       "top" : [ {
         "item" : "2026-02-03T00:00:00.000",
@@ -130,8 +130,8 @@
         "count" : "8736"
       } ],
       "smallest" : "2024-11-12T00:00:00.000",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : { }
   }, {
@@ -144,22 +144,22 @@
     "renderTypeName" : "text",
     "tableColumnId" : 155815073,
     "cachedContents" : {
-      "non_null" : "585719",
+      "non_null" : "590156",
       "largest" : "RSV",
       "null" : "0",
       "top" : [ {
         "item" : "COVID-19",
-        "count" : "258333"
+        "count" : "259812"
       }, {
         "item" : "Influenza",
-        "count" : "205917"
+        "count" : "207396"
       }, {
         "item" : "RSV",
-        "count" : "121469"
+        "count" : "122948"
       } ],
       "smallest" : "COVID-19",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : { }
   }, {
@@ -172,73 +172,73 @@
     "renderTypeName" : "text",
     "tableColumnId" : 155815072,
     "cachedContents" : {
-      "non_null" : "585719",
+      "non_null" : "590156",
       "largest" : "Wyoming",
       "null" : "0",
       "top" : [ {
         "item" : "Alaska",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Arizona",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Arkansas",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "California",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Colorado",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Connecticut",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Delaware",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "District of Columbia",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Florida",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Georgia",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Hawaii",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Idaho",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Illinois",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Indiana",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Iowa",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Kansas",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Kentucky",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Louisiana",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Maine",
-        "count" : "11309"
+        "count" : "11396"
       }, {
         "item" : "Alabama",
-        "count" : "11309"
+        "count" : "11396"
       } ],
       "smallest" : "Alabama",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : { }
   }, {
@@ -251,8 +251,8 @@
     "renderTypeName" : "calendar_date",
     "tableColumnId" : 155815071,
     "cachedContents" : {
-      "non_null" : "585719",
-      "largest" : "2026-12-01T00:00:00.000",
+      "non_null" : "590156",
+      "largest" : "2026-12-08T00:00:00.000",
       "null" : "0",
       "top" : [ {
         "item" : "2025-12-25T00:00:00.000",
@@ -316,8 +316,8 @@
         "count" : "1248"
       } ],
       "smallest" : "2024-09-18T00:00:00.000",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : { }
   }, {
@@ -330,9 +330,9 @@
     "renderTypeName" : "number",
     "tableColumnId" : 155815070,
     "cachedContents" : {
-      "non_null" : "478821",
+      "non_null" : "482881",
       "largest" : "2.8120",
-      "null" : "106898",
+      "null" : "107275",
       "top" : [ {
         "item" : "0.9562",
         "count" : "221"
@@ -341,25 +341,31 @@
         "count" : "217"
       }, {
         "item" : "0.9494",
-        "count" : "212"
+        "count" : "214"
       }, {
         "item" : "0.9492",
-        "count" : "211"
+        "count" : "213"
       }, {
         "item" : "0.9455",
-        "count" : "208"
+        "count" : "209"
       }, {
         "item" : "0.9600",
         "count" : "205"
       }, {
         "item" : "0.9619",
-        "count" : "200"
+        "count" : "201"
       }, {
         "item" : "0.9975",
-        "count" : "199"
+        "count" : "200"
       }, {
         "item" : "0.9707",
-        "count" : "198"
+        "count" : "199"
+      }, {
+        "item" : "0.9816",
+        "count" : "196"
+      }, {
+        "item" : "0.9652",
+        "count" : "196"
       }, {
         "item" : "0.9820",
         "count" : "196"
@@ -367,36 +373,30 @@
         "item" : "0.9394",
         "count" : "196"
       }, {
-        "item" : "0.9652",
+        "item" : "0.9573",
         "count" : "195"
+      }, {
+        "item" : "0.9509",
+        "count" : "195"
+      }, {
+        "item" : "0.9626",
+        "count" : "195"
+      }, {
+        "item" : "0.9551",
+        "count" : "194"
       }, {
         "item" : "0.9389",
         "count" : "194"
       }, {
-        "item" : "0.9626",
-        "count" : "194"
-      }, {
-        "item" : "0.9573",
-        "count" : "194"
-      }, {
-        "item" : "0.9551",
+        "item" : "0.9371",
         "count" : "193"
       }, {
-        "item" : "0.9509",
+        "item" : "0.9445",
         "count" : "193"
-      }, {
-        "item" : "0.9816",
-        "count" : "193"
-      }, {
-        "item" : "0.9993",
-        "count" : "193"
-      }, {
-        "item" : "0.9598",
-        "count" : "192"
       } ],
       "smallest" : "0.4219",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : {
       "decimalSeparator" : ".",
@@ -412,73 +412,73 @@
     "renderTypeName" : "number",
     "tableColumnId" : 155815069,
     "cachedContents" : {
-      "non_null" : "478821",
+      "non_null" : "482881",
       "largest" : "2.2594",
-      "null" : "106898",
+      "null" : "107275",
       "top" : [ {
         "item" : "0.9262",
-        "count" : "207"
+        "count" : "209"
       }, {
         "item" : "0.9231",
         "count" : "204"
       }, {
-        "item" : "0.9438",
-        "count" : "202"
-      }, {
         "item" : "0.9176",
-        "count" : "199"
+        "count" : "203"
+      }, {
+        "item" : "0.9438",
+        "count" : "203"
       }, {
         "item" : "0.9209",
         "count" : "196"
       }, {
-        "item" : "0.9432",
-        "count" : "193"
-      }, {
         "item" : "0.9211",
-        "count" : "193"
-      }, {
-        "item" : "0.9239",
-        "count" : "191"
-      }, {
-        "item" : "0.9143",
-        "count" : "191"
+        "count" : "195"
       }, {
         "item" : "0.9242",
-        "count" : "191"
+        "count" : "194"
+      }, {
+        "item" : "0.9239",
+        "count" : "193"
+      }, {
+        "item" : "0.9143",
+        "count" : "193"
+      }, {
+        "item" : "0.9432",
+        "count" : "193"
       }, {
         "item" : "0.9149",
         "count" : "190"
       }, {
         "item" : "0.9097",
-        "count" : "188"
+        "count" : "189"
       }, {
         "item" : "0.9166",
         "count" : "188"
       }, {
+        "item" : "0.9174",
+        "count" : "188"
+      }, {
         "item" : "0.9203",
-        "count" : "187"
+        "count" : "188"
       }, {
         "item" : "0.9275",
         "count" : "187"
       }, {
-        "item" : "0.9174",
+        "item" : "0.9219",
+        "count" : "187"
+      }, {
+        "item" : "0.9364",
         "count" : "186"
       }, {
-        "item" : "0.9340",
-        "count" : "185"
-      }, {
-        "item" : "0.924",
-        "count" : "185"
+        "item" : "0.9240",
+        "count" : "186"
       }, {
         "item" : "0.9110",
-        "count" : "185"
-      }, {
-        "item" : "0.9219",
-        "count" : "185"
+        "count" : "186"
       } ],
       "smallest" : "0.2341",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : {
       "decimalSeparator" : ".",
@@ -494,15 +494,15 @@
     "renderTypeName" : "number",
     "tableColumnId" : 155815068,
     "cachedContents" : {
-      "non_null" : "478821",
+      "non_null" : "482881",
       "largest" : "3.5303",
-      "null" : "106898",
+      "null" : "107275",
       "top" : [ {
         "item" : "0.9956",
         "count" : "186"
       }, {
         "item" : "1.0103",
-        "count" : "184"
+        "count" : "185"
       }, {
         "item" : "1.0841",
         "count" : "182"
@@ -517,50 +517,50 @@
         "count" : "177"
       }, {
         "item" : "0.9694",
-        "count" : "175"
+        "count" : "177"
       }, {
         "item" : "1.0128",
-        "count" : "174"
+        "count" : "175"
       }, {
         "item" : "1.0503",
-        "count" : "172"
+        "count" : "173"
       }, {
         "item" : "1.0404",
+        "count" : "172"
+      }, {
+        "item" : "1.0328",
+        "count" : "172"
+      }, {
+        "item" : "1.0264",
         "count" : "171"
       }, {
         "item" : "1.0046",
         "count" : "171"
       }, {
-        "item" : "0.9802",
-        "count" : "170"
-      }, {
-        "item" : "1.0264",
-        "count" : "170"
-      }, {
-        "item" : "1.0328",
-        "count" : "170"
-      }, {
         "item" : "0.9866",
         "count" : "170"
       }, {
-        "item" : "0.9822",
+        "item" : "0.9802",
+        "count" : "170"
+      }, {
+        "item" : "0.9753",
+        "count" : "170"
+      }, {
+        "item" : "1.0091",
         "count" : "170"
       }, {
         "item" : "0.9940",
         "count" : "170"
       }, {
-        "item" : "0.9787",
-        "count" : "169"
+        "item" : "1.0037",
+        "count" : "170"
       }, {
-        "item" : "0.9753",
-        "count" : "169"
-      }, {
-        "item" : "1.0093",
-        "count" : "169"
+        "item" : "0.9822",
+        "count" : "170"
       } ],
       "smallest" : "0.6430",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : {
       "decimalSeparator" : ".",
@@ -576,16 +576,16 @@
     "renderTypeName" : "number",
     "tableColumnId" : 155815067,
     "cachedContents" : {
-      "non_null" : "478821",
-      "largest" : "0.9500",
-      "null" : "106898",
+      "non_null" : "482881",
+      "largest" : "0.95",
+      "null" : "107275",
       "top" : [ {
         "item" : "0.95",
-        "count" : "478821"
+        "count" : "482881"
       } ],
-      "smallest" : "0.9500",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "smallest" : "0.95",
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : {
       "decimalSeparator" : ".",
@@ -601,15 +601,15 @@
     "renderTypeName" : "number",
     "tableColumnId" : 155815066,
     "cachedContents" : {
-      "non_null" : "478872",
+      "non_null" : "482932",
       "largest" : "1.0000",
-      "null" : "106847",
+      "null" : "107224",
       "top" : [ {
         "item" : "1.0",
-        "count" : "30853"
+        "count" : "31694"
       }, {
         "item" : "0.0",
-        "count" : "5191"
+        "count" : "5220"
       }, {
         "item" : "0.998",
         "count" : "3946"
@@ -632,10 +632,10 @@
         "item" : "0.002",
         "count" : "1978"
       }, {
-        "item" : "0.9990",
+        "item" : "0.0015",
         "count" : "1960"
       }, {
-        "item" : "0.0015",
+        "item" : "0.9990",
         "count" : "1960"
       }, {
         "item" : "0.996",
@@ -644,14 +644,14 @@
         "item" : "0.992",
         "count" : "1623"
       }, {
+        "item" : "0.004",
+        "count" : "1580"
+      }, {
         "item" : "0.0008",
         "count" : "1568"
       }, {
         "item" : "0.0018",
         "count" : "1568"
-      }, {
-        "item" : "0.004",
-        "count" : "1551"
       }, {
         "item" : "0.9992",
         "count" : "1512"
@@ -663,11 +663,11 @@
         "count" : "1400"
       }, {
         "item" : "0.994",
-        "count" : "1341"
+        "count" : "1370"
       } ],
       "smallest" : "0.0000",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : {
       "decimalSeparator" : ".",
@@ -683,31 +683,31 @@
     "renderTypeName" : "text",
     "tableColumnId" : 155815065,
     "cachedContents" : {
-      "non_null" : "585719",
+      "non_null" : "590156",
       "largest" : "Not Estimated",
       "null" : "0",
       "top" : [ {
         "item" : "Declining",
-        "count" : "133929"
+        "count" : "134393"
       }, {
         "item" : "Growing",
-        "count" : "123024"
+        "count" : "124416"
       }, {
         "item" : "Not Changing",
-        "count" : "117160"
+        "count" : "118465"
       }, {
         "item" : "Not Estimated",
-        "count" : "106847"
+        "count" : "107224"
       }, {
         "item" : "Likely Declining",
-        "count" : "58176"
+        "count" : "58524"
       }, {
         "item" : "Likely Growing",
-        "count" : "46583"
+        "count" : "47134"
       } ],
       "smallest" : "Declining",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : { }
   }, {
@@ -720,16 +720,16 @@
     "renderTypeName" : "calendar_date",
     "tableColumnId" : 155815064,
     "cachedContents" : {
-      "non_null" : "585719",
-      "largest" : "2026-12-04T17:01:20.200",
+      "non_null" : "590156",
+      "largest" : "2026-12-11T17:01:41.850",
       "null" : "0",
       "top" : [ {
-        "item" : "2026-12-04T17:01:20.200",
-        "count" : "585719"
+        "item" : "2026-12-11T17:01:41.850",
+        "count" : "590156"
       } ],
-      "smallest" : "2026-12-04T17:01:20.200",
-      "count" : "585719",
-      "cardinality" : "585719"
+      "smallest" : "2026-12-11T17:01:41.850",
+      "count" : "590156",
+      "cardinality" : "590156"
     },
     "format" : { }
   } ],
@@ -756,6 +756,7 @@
       "Common Core 3" : {
         "Contact Email" : "cfa@cdc.gov",
         "Contact Name" : "Center for Forecasting and Outbreak Analytics",
+        "Access Rights" : "public",
         "Update Frequency" : "Weekly",
         "Temporal Applicability" : "2027-07-23",
         "Program Code" : "009:026",

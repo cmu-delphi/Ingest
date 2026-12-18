@@ -5,24 +5,24 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-11 21:06:55",
+      "last_run": "2026-12-18 18:24:11",
       "frequency": 0,
-      "run_time": 28.581,
+      "run_time": 26.379,
       "last_status": {
-        "log": ["", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\r── downloading resource <https://data.cdc.gov/resource/akvg-8vrb> ──────────────", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\rℹ metadata: <https://data.cdc.gov/api/views/akvg-8vrb>", "✔ metadata: <https://data.cdc.gov/api/views/akvg-8vrb> [1.2s]", "", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\rℹ data: <https://data.cdc.gov/api/v3/views/akvg-8vrb/export.csv>", "✔ data: <https://data.cdc.gov/api/v3/views/akvg-8vrb/export.csv> [8.8s]", "", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\rℹ compressing data", "✔ compressing data [12.2s]", "", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\r"],
+        "log": ["", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\r── downloading resource <https://data.cdc.gov/resource/akvg-8vrb> ──────────────", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\rℹ metadata: <https://data.cdc.gov/api/views/akvg-8vrb>", "✔ metadata: <https://data.cdc.gov/api/views/akvg-8vrb> [746ms]", "", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\rℹ data: <https://data.cdc.gov/api/v3/views/akvg-8vrb/export.csv>", "✔ data: <https://data.cdc.gov/api/v3/views/akvg-8vrb/export.csv> [4.8s]", "", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\rℹ compressing data", "✔ compressing data [14.8s]", "", "⠙ processing source wastewater_measles (./data/wastewater_measles/ingest.R)\r"],
         "success": true
       }
     }
   ],
   "standard_state": {
     "./data/wastewater_measles/measure_info.json": "1840be3a614ab12b9ea370ffc5ad2b53",
-    "./data/wastewater_measles/standard/data_county.csv.gz": "097157cd60a28b3a665aec3922a2c43d",
-    "./data/wastewater_measles/standard/data.csv.gz": "1292b5ef595cbd0e69e5bfd320cac773"
+    "./data/wastewater_measles/standard/data_county.csv.gz": "8b0dbfce859a8dabe781d61319f7f6e3",
+    "./data/wastewater_measles/standard/data.csv.gz": "ec7cb2f1600fb001c7d0480be08654a5"
   },
   "checked": "2026-12-04 18:47:11",
   "check_results": {
     "data/wastewater_measles/standard/data_county.csv.gz": [],
     "data/wastewater_measles/standard/data.csv.gz": []
   },
-  "raw_state": "1797004935:89470"
+  "raw_state": "1797609687:90907"
 }

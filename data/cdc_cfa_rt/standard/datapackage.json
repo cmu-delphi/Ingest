@@ -4,14 +4,15 @@
   "license": [],
   "resources": [
     {
-      "bytes": 35337,
+      "bytes": 36156,
       "encoding": "windows-1252",
-      "md5": "47ef34908cec46ebe32f41feef6dc759",
+      "md5": "b9313636980a0dd4329a355c5bf8aef6",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
           "5a85f41619d558f3911c5b7390f1acab04556f83",
           "f4fcef33b230e9ccc7cea1b7d59bb99eb6d471d7",
           "2bc0fb1b4640189e6cbf43f73d0e31a416a4a23f",
@@ -56,6 +57,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -66,6 +68,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Fri Dec 11 21:28:40 2026 +0000",
           "Fri Dec 4 18:47:37 2026 +0000",
           "Fri Nov 27 19:52:48 2026 +0000",
           "Fri Nov 20 19:53:26 2026 +0000",
@@ -110,6 +113,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "updated respiratory bundle and epic_resp_infections; fixed Rt bug",
           "scheduled data build",
           "scheduled data build",
@@ -130,16 +134,16 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 18:12:56.261358",
-      "last_modified": "2026-12-11 18:12:56.261358",
+      "created": "2026-12-18 18:15:57.545068",
+      "last_modified": "2026-12-18 18:15:57.545068",
       "vintage": {},
-      "row_count": 1448,
-      "entity_count": 49,
+      "row_count": 1477,
+      "entity_count": 50,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 1399,
+            "duplicates": 1427,
             "info": [],
             "time_range": [0, 84],
             "type": "string",
@@ -184,6 +188,7 @@
               "40": 29,
               "41": 29,
               "42": 29,
+              "44": 29,
               "46": 29,
               "47": 29,
               "48": 29,
@@ -198,7 +203,7 @@
           },
           {
             "name": "time",
-            "duplicates": 1363,
+            "duplicates": 1392,
             "info": [],
             "time_range": [0, 84],
             "type": "string",
@@ -260,40 +265,68 @@
               "2026-05-24": 1,
               "2026-05-25": 1,
               "2026-05-26": 1,
-              "2026-11-10": 48,
-              "2026-11-11": 48,
-              "2026-11-12": 48,
-              "2026-11-13": 48,
-              "2026-11-14": 48,
-              "2026-11-15": 48,
-              "2026-11-16": 48,
-              "2026-11-17": 48,
-              "2026-11-18": 48,
-              "2026-11-19": 48,
-              "2026-11-20": 48,
-              "2026-11-21": 48,
-              "2026-11-22": 48,
-              "2026-11-23": 48,
-              "2026-11-24": 48,
-              "2026-11-25": 48,
-              "2026-11-26": 48,
-              "2026-11-27": 48,
-              "2026-11-28": 48,
-              "2026-11-29": 48,
-              "2026-11-30": 48,
-              "2026-12-01": 48,
-              "2026-12-02": 48,
-              "2026-12-03": 48,
-              "2026-12-04": 48,
-              "2026-12-05": 48,
-              "2026-12-06": 48,
-              "2026-12-07": 48,
-              "2026-12-08": 48
+              "2026-11-17": 49,
+              "2026-11-18": 49,
+              "2026-11-19": 49,
+              "2026-11-20": 49,
+              "2026-11-21": 49,
+              "2026-11-22": 49,
+              "2026-11-23": 49,
+              "2026-11-24": 49,
+              "2026-11-25": 49,
+              "2026-11-26": 49,
+              "2026-11-27": 49,
+              "2026-11-28": 49,
+              "2026-11-29": 49,
+              "2026-11-30": 49,
+              "2026-12-01": 49,
+              "2026-12-02": 49,
+              "2026-12-03": 49,
+              "2026-12-04": 49,
+              "2026-12-05": 49,
+              "2026-12-06": 49,
+              "2026-12-07": 49,
+              "2026-12-08": 49,
+              "2026-12-09": 49,
+              "2026-12-10": 49,
+              "2026-12-11": 49,
+              "2026-12-12": 49,
+              "2026-12-13": 49,
+              "2026-12-14": 49,
+              "2026-12-15": 49
             }
           },
           {
+            "name": "cdc_rt_rsv",
+            "duplicates": 371,
+            "info": {
+              "id": "cdc_rt_rsv",
+              "short_name": "Rt (RSV)",
+              "long_name": "Effective Reproduction Number (Rt) for RSV",
+              "category": "respiratory",
+              "short_description": "Median estimate of the effective reproduction number (Rt) for RSV, indicating whether the epidemic is growing (Rt > 1) or declining (Rt < 1).",
+              "long_description": "The effective reproduction number (Rt) estimates the average number of secondary infections caused by one infectious person at a given time, accounting for population immunity and interventions. Values above 1.0 indicate epidemic growth; values below 1.0 indicate decline. Produced by CDC's Center for Forecasting and Outbreak Analytics (CFA) using EpiNow2 (through May 2026) and hierarchical generalized additive models (HGAM) with spatial partial pooling (June 2026 onward). Estimates are available at the state and national level.",
+              "statement": "In {location}, the estimated Rt for RSV was {value}.",
+              "measure_type": "Rate",
+              "unit": "Reproduction number",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdc_cfa_rt"
+                }
+              ]
+            },
+            "time_range": [0, 84],
+            "type": "float",
+            "missing": 58,
+            "mean": 1.261887,
+            "sd": 0.157759,
+            "min": 0.7308,
+            "max": 1.6454
+          },
+          {
             "name": "cdc_rt_flu",
-            "duplicates": 233,
+            "duplicates": 249,
             "info": {
               "id": "cdc_rt_flu",
               "short_name": "Rt (Influenza)",
@@ -314,42 +347,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.052653,
-            "sd": 0.121955,
-            "min": 0.6911,
-            "max": 1.3595
-          },
-          {
-            "name": "cdc_rt_rsv",
-            "duplicates": 433,
-            "info": {
-              "id": "cdc_rt_rsv",
-              "short_name": "Rt (RSV)",
-              "long_name": "Effective Reproduction Number (Rt) for RSV",
-              "category": "respiratory",
-              "short_description": "Median estimate of the effective reproduction number (Rt) for RSV, indicating whether the epidemic is growing (Rt > 1) or declining (Rt < 1).",
-              "long_description": "The effective reproduction number (Rt) estimates the average number of secondary infections caused by one infectious person at a given time, accounting for population immunity and interventions. Values above 1.0 indicate epidemic growth; values below 1.0 indicate decline. Produced by CDC's Center for Forecasting and Outbreak Analytics (CFA) using EpiNow2 (through May 2026) and hierarchical generalized additive models (HGAM) with spatial partial pooling (June 2026 onward). Estimates are available at the state and national level.",
-              "statement": "In {location}, the estimated Rt for RSV was {value}.",
-              "measure_type": "Rate",
-              "unit": "Reproduction number",
-              "time_resolution": "Day",
-              "sources": [
-                {
-                  "id": "cdc_cfa_rt"
-                }
-              ]
-            },
-            "time_range": [0, 84],
-            "type": "float",
-            "missing": 116,
-            "mean": 1.252959,
-            "sd": 0.179087,
-            "min": 0.7308,
-            "max": 1.5798
+            "mean": 1.059648,
+            "sd": 0.106144,
+            "min": 0.771,
+            "max": 1.3356
           },
           {
             "name": "cdc_rt_covid",
-            "duplicates": 389,
+            "duplicates": 481,
             "info": {
               "id": "cdc_rt_covid",
               "short_name": "Rt (COVID-19)",
@@ -370,14 +375,42 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.050983,
-            "sd": 0.062183,
+            "mean": 1.052103,
+            "sd": 0.05232,
             "min": 0.8567,
-            "max": 1.2251
+            "max": 1.2362
+          },
+          {
+            "name": "cdc_rt_rsv_lower",
+            "duplicates": 300,
+            "info": {
+              "id": "cdc_rt_rsv_lower",
+              "short_name": "Rt lower 95% CI (RSV)",
+              "long_name": "Effective Reproduction Number (Rt) Lower 95% Credible Interval for RSV",
+              "category": "respiratory",
+              "short_description": "Lower bound of the 95% credible interval for the Rt estimate for RSV.",
+              "long_description": "Lower bound of the 95% credible interval for the effective reproduction number (Rt) for RSV. Used together with the upper bound to convey uncertainty in the Rt estimate.",
+              "statement": "In {location}, the lower 95% credible interval bound for the RSV Rt was {value}.",
+              "measure_type": "Rate",
+              "unit": "Reproduction number",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdc_cfa_rt"
+                }
+              ]
+            },
+            "time_range": [0, 84],
+            "type": "float",
+            "missing": 58,
+            "mean": 1.13495,
+            "sd": 0.164117,
+            "min": 0.6194,
+            "max": 1.3783
           },
           {
             "name": "cdc_rt_flu_lower",
-            "duplicates": 200,
+            "duplicates": 263,
             "info": {
               "id": "cdc_rt_flu_lower",
               "short_name": "Rt lower 95% CI (Influenza)",
@@ -398,42 +431,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.00133,
-            "sd": 0.132796,
-            "min": 0.5475,
-            "max": 1.3006
-          },
-          {
-            "name": "cdc_rt_rsv_lower",
-            "duplicates": 367,
-            "info": {
-              "id": "cdc_rt_rsv_lower",
-              "short_name": "Rt lower 95% CI (RSV)",
-              "long_name": "Effective Reproduction Number (Rt) Lower 95% Credible Interval for RSV",
-              "category": "respiratory",
-              "short_description": "Lower bound of the 95% credible interval for the Rt estimate for RSV.",
-              "long_description": "Lower bound of the 95% credible interval for the effective reproduction number (Rt) for RSV. Used together with the upper bound to convey uncertainty in the Rt estimate.",
-              "statement": "In {location}, the lower 95% credible interval bound for the RSV Rt was {value}.",
-              "measure_type": "Rate",
-              "unit": "Reproduction number",
-              "time_resolution": "Day",
-              "sources": [
-                {
-                  "id": "cdc_cfa_rt"
-                }
-              ]
-            },
-            "time_range": [0, 84],
-            "type": "float",
-            "missing": 116,
-            "mean": 1.132149,
-            "sd": 0.201324,
-            "min": 0.4906,
-            "max": 1.423
+            "mean": 1.006,
+            "sd": 0.101192,
+            "min": 0.7306,
+            "max": 1.2968
           },
           {
             "name": "cdc_rt_covid_lower",
-            "duplicates": 337,
+            "duplicates": 486,
             "info": {
               "id": "cdc_rt_covid_lower",
               "short_name": "Rt lower 95% CI (COVID-19)",
@@ -454,14 +459,42 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.001539,
-            "sd": 0.075916,
+            "mean": 1.006769,
+            "sd": 0.055919,
             "min": 0.743,
-            "max": 1.1857
+            "max": 1.1679
+          },
+          {
+            "name": "cdc_rt_rsv_upper",
+            "duplicates": 278,
+            "info": {
+              "id": "cdc_rt_rsv_upper",
+              "short_name": "Rt upper 95% CI (RSV)",
+              "long_name": "Effective Reproduction Number (Rt) Upper 95% Credible Interval for RSV",
+              "category": "respiratory",
+              "short_description": "Upper bound of the 95% credible interval for the Rt estimate for RSV.",
+              "long_description": "Upper bound of the 95% credible interval for the effective reproduction number (Rt) for RSV. Used together with the lower bound to convey uncertainty in the Rt estimate.",
+              "statement": "In {location}, the upper 95% credible interval bound for the RSV Rt was {value}.",
+              "measure_type": "Rate",
+              "unit": "Reproduction number",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdc_cfa_rt"
+                }
+              ]
+            },
+            "time_range": [0, 84],
+            "type": "float",
+            "missing": 58,
+            "mean": 1.411135,
+            "sd": 0.22905,
+            "min": 0.7417,
+            "max": 2.5906
           },
           {
             "name": "cdc_rt_flu_upper",
-            "duplicates": 218,
+            "duplicates": 211,
             "info": {
               "id": "cdc_rt_flu_upper",
               "short_name": "Rt upper 95% CI (Influenza)",
@@ -482,42 +515,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.107341,
-            "sd": 0.11886,
-            "min": 0.84,
-            "max": 1.426
-          },
-          {
-            "name": "cdc_rt_rsv_upper",
-            "duplicates": 344,
-            "info": {
-              "id": "cdc_rt_rsv_upper",
-              "short_name": "Rt upper 95% CI (RSV)",
-              "long_name": "Effective Reproduction Number (Rt) Upper 95% Credible Interval for RSV",
-              "category": "respiratory",
-              "short_description": "Upper bound of the 95% credible interval for the Rt estimate for RSV.",
-              "long_description": "Upper bound of the 95% credible interval for the effective reproduction number (Rt) for RSV. Used together with the lower bound to convey uncertainty in the Rt estimate.",
-              "statement": "In {location}, the upper 95% credible interval bound for the RSV Rt was {value}.",
-              "measure_type": "Rate",
-              "unit": "Reproduction number",
-              "time_resolution": "Day",
-              "sources": [
-                {
-                  "id": "cdc_cfa_rt"
-                }
-              ]
-            },
-            "time_range": [0, 84],
-            "type": "float",
-            "missing": 116,
-            "mean": 1.392706,
-            "sd": 0.197348,
-            "min": 0.7417,
-            "max": 1.8185
+            "mean": 1.115883,
+            "sd": 0.124198,
+            "min": 0.8183,
+            "max": 1.4409
           },
           {
             "name": "cdc_rt_covid_upper",
-            "duplicates": 437,
+            "duplicates": 417,
             "info": {
               "id": "cdc_rt_covid_upper",
               "short_name": "Rt upper 95% CI (COVID-19)",
@@ -538,14 +543,42 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 1.102523,
-            "sd": 0.058268,
+            "mean": 1.099069,
+            "sd": 0.058622,
             "min": 0.9292,
-            "max": 1.3136
+            "max": 1.3392
+          },
+          {
+            "name": "cdc_rt_rsv_p_growing",
+            "duplicates": 1456,
+            "info": {
+              "id": "cdc_rt_rsv_p_growing",
+              "short_name": "Probability growing (RSV)",
+              "long_name": "Probability of Epidemic Growth (Rt > 1) for RSV",
+              "category": "respiratory",
+              "short_description": "Probability that Rt is above 1.0, indicating epidemic growth, for RSV.",
+              "long_description": "The probability that the effective reproduction number (Rt) is above 1.0 for RSV, derived from the posterior credible interval of the Rt estimate. Values near 1.0 indicate high confidence the epidemic is growing; values near 0.0 indicate high confidence it is declining.",
+              "statement": "In {location}, the probability that RSV was growing was {value}.",
+              "measure_type": "Percent",
+              "unit": "Probability (0-1)",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdc_cfa_rt"
+                }
+              ]
+            },
+            "time_range": [0, 84],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.935643,
+            "sd": 0.199479,
+            "min": 0,
+            "max": 1
           },
           {
             "name": "cdc_rt_flu_p_growing",
-            "duplicates": 1401,
+            "duplicates": 1447,
             "info": {
               "id": "cdc_rt_flu_p_growing",
               "short_name": "Probability growing (Influenza)",
@@ -566,42 +599,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 0.420191,
-            "sd": 0.346315,
-            "min": 0,
-            "max": 1
-          },
-          {
-            "name": "cdc_rt_rsv_p_growing",
-            "duplicates": 1428,
-            "info": {
-              "id": "cdc_rt_rsv_p_growing",
-              "short_name": "Probability growing (RSV)",
-              "long_name": "Probability of Epidemic Growth (Rt > 1) for RSV",
-              "category": "respiratory",
-              "short_description": "Probability that Rt is above 1.0, indicating epidemic growth, for RSV.",
-              "long_description": "The probability that the effective reproduction number (Rt) is above 1.0 for RSV, derived from the posterior credible interval of the Rt estimate. Values near 1.0 indicate high confidence the epidemic is growing; values near 0.0 indicate high confidence it is declining.",
-              "statement": "In {location}, the probability that RSV was growing was {value}.",
-              "measure_type": "Percent",
-              "unit": "Probability (0-1)",
-              "time_resolution": "Day",
-              "sources": [
-                {
-                  "id": "cdc_cfa_rt"
-                }
-              ]
-            },
-            "time_range": [0, 84],
-            "type": "float",
-            "missing": 116,
-            "mean": 0.830419,
-            "sd": 0.283814,
-            "min": 0,
+            "mean": 0.841699,
+            "sd": 0.26205,
+            "min": 0.0003,
             "max": 1
           },
           {
             "name": "cdc_rt_covid_p_growing",
-            "duplicates": 1401,
+            "duplicates": 1439,
             "info": {
               "id": "cdc_rt_covid_p_growing",
               "short_name": "Probability growing (COVID-19)",
@@ -622,14 +627,14 @@
             "time_range": [0, 84],
             "type": "float",
             "missing": 0,
-            "mean": 0.58723,
-            "sd": 0.306149,
+            "mean": 0.844652,
+            "sd": 0.243691,
             "min": 0.0088,
             "max": 1
           }
         ]
       },
-      "sha512": "3e445389ef10b6ab5cac6f969391d4db2d3d042cdbcebd92eec4fe9cf78a9fbe61530b4bb7cd44c3d454ce2bfbaba19b266a96a7fbcccf825fa88cb2445bc7bd"
+      "sha512": "7db763124e84afb1c11d6887ab560f4cd42d14665f6ebb96e32365948cce7510b428b8bf0abe31b461db6735b38ebc683e443136fffef9a1b00dcfd1a54f2d1d"
     }
   ],
   "measure_info": {
@@ -869,20 +874,20 @@
         "geography": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
-          "dropped_levels": "44"
+          "added_levels": "44",
+          "dropped_levels": []
         },
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"],
-          "dropped_levels": ["2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09"]
+          "added_levels": ["2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"],
+          "dropped_levels": ["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16"]
         },
-        "cdc_rt_flu": {
+        "cdc_rt_rsv": {
           "status": "present",
           "same_type": true
         },
-        "cdc_rt_rsv": {
+        "cdc_rt_flu": {
           "status": "present",
           "same_type": true
         },
@@ -890,11 +895,11 @@
           "status": "present",
           "same_type": true
         },
-        "cdc_rt_flu_lower": {
+        "cdc_rt_rsv_lower": {
           "status": "present",
           "same_type": true
         },
-        "cdc_rt_rsv_lower": {
+        "cdc_rt_flu_lower": {
           "status": "present",
           "same_type": true
         },
@@ -902,11 +907,11 @@
           "status": "present",
           "same_type": true
         },
-        "cdc_rt_flu_upper": {
+        "cdc_rt_rsv_upper": {
           "status": "present",
           "same_type": true
         },
-        "cdc_rt_rsv_upper": {
+        "cdc_rt_flu_upper": {
           "status": "present",
           "same_type": true
         },
@@ -914,11 +919,11 @@
           "status": "present",
           "same_type": true
         },
-        "cdc_rt_flu_p_growing": {
+        "cdc_rt_rsv_p_growing": {
           "status": "present",
           "same_type": true
         },
-        "cdc_rt_rsv_p_growing": {
+        "cdc_rt_flu_p_growing": {
           "status": "present",
           "same_type": true
         },

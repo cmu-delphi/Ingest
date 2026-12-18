@@ -217,8 +217,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:53.40556",
-      "last_modified": "2026-12-15 18:50:53.40556",
+      "created": "2026-12-18 18:57:52.175064",
+      "last_modified": "2026-12-18 18:57:52.175064",
       "vintage": {},
       "row_count": 9848,
       "entity_count": 3298,
@@ -3808,8 +3808,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:53.005558",
-      "last_modified": "2026-12-15 18:50:53.005558",
+      "created": "2026-12-18 18:57:51.725062",
+      "last_modified": "2026-12-18 18:57:51.725062",
       "vintage": {},
       "row_count": 2437734,
       "entity_count": 52,
@@ -4877,8 +4877,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:46.212558",
-      "last_modified": "2026-12-15 18:50:46.212558",
+      "created": "2026-12-18 18:57:45.077027",
+      "last_modified": "2026-12-18 18:57:45.077027",
       "vintage": {},
       "row_count": 112320,
       "entity_count": 52,
@@ -5789,8 +5789,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:56.613568",
-      "last_modified": "2026-12-15 18:50:56.613568",
+      "created": "2026-12-18 18:57:55.18108",
+      "last_modified": "2026-12-18 18:57:55.18108",
       "vintage": {},
       "row_count": 468795,
       "entity_count": 52,
@@ -6216,12 +6216,13 @@
     {
       "bytes": 91075,
       "encoding": "windows-1252",
-      "md5": "bf788afd8b8b3d9bc0e5e2e14f49112e",
+      "md5": "15ba92cdbff350971826df860dd91b21",
       "format": "parquet",
       "name": "firearms_by_geography_and_source_state_year",
       "filename": "firearms_by_geography_and_source_state_year.parquet",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "d79057661d978fe2f14ba0fe5f9c8123ebcf707c",
           "7151908a4214ab9cbfceda208101f5ecbebafb76",
@@ -6318,6 +6319,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -6366,6 +6368,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Nov 17 19:52:17 2026 +0000",
           "Tue Nov 10 23:52:16 2026 +0000",
@@ -6462,6 +6465,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -6520,8 +6524,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:57.176569",
-      "last_modified": "2026-12-15 18:50:57.176569",
+      "created": "2026-12-18 18:57:55.768083",
+      "last_modified": "2026-12-18 18:57:55.768083",
       "vintage": {},
       "row_count": 41288,
       "entity_count": 52,
@@ -6886,8 +6890,8 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 19585,
-            "mean": 21.559819,
-            "sd": 50.683342,
+            "mean": 21.558883,
+            "sd": 50.683191,
             "min": 0.05,
             "max": 1033.958231
           },
@@ -6937,17 +6941,18 @@
           }
         ]
       },
-      "sha512": "88b5ceb7849d854eb8da16b67fe2f41d345c0793792b26f5a18ac0472cf73499837867d893fbacad83b76c7593bf4b62e140ba3d994fb3040ca94b3ebfe37593"
+      "sha512": "a6eee71254dda7ce315e8e3d7d4730a2874bd75433c4aa7aca0b64b67c4c455de02061bf2f840384ba1dbed19705417dfe9aa1f79a87f6d621abeb3b50db5de0"
     },
     {
       "bytes": 314662,
       "encoding": "UTF-16BE",
-      "md5": "9b4af2f36d19fd589f5c1b8c60e4c1de",
+      "md5": "6420bd8c5feb8dbf3a252db4f91690fa",
       "format": "parquet",
       "name": "firearms_geography_source",
       "filename": "firearms_geography_source.parquet",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "d79057661d978fe2f14ba0fe5f9c8123ebcf707c",
           "7151908a4214ab9cbfceda208101f5ecbebafb76",
@@ -7053,6 +7058,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -7110,6 +7116,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Nov 17 19:52:17 2026 +0000",
           "Tue Nov 10 23:52:16 2026 +0000",
@@ -7215,6 +7222,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -7282,8 +7290,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:56.691568",
-      "last_modified": "2026-12-15 18:50:56.691568",
+      "created": "2026-12-18 18:57:55.25808",
+      "last_modified": "2026-12-18 18:57:55.25808",
       "vintage": {},
       "row_count": 67808,
       "entity_count": 52,
@@ -7795,8 +7803,8 @@
             "time_range": [12, 106],
             "type": "float",
             "missing": 20095,
-            "mean": 139.492674,
-            "sd": 439.292263,
+            "mean": 139.492249,
+            "sd": 439.29237,
             "min": 0.05,
             "max": 19230.769231
           },
@@ -7992,17 +8000,18 @@
           }
         ]
       },
-      "sha512": "287dd68c81d7c2b5c79233db2b3ee08acfc97fa03f1cb2f229ddecf9e7ba7dd71c038aa87a7aa664a8c58187f12870752c934f37368db004f3a161ad8155ae59"
+      "sha512": "2bbd24d0469105ec18979aed6afdce6e650dba4183448204a2c2ab0cb6a847922fc607a8708ddd514055c136fa31bdc1eecf9d97a1c9baf3e5f09e2d244ce108"
     },
     {
       "bytes": 212452,
       "encoding": "windows-1252",
-      "md5": "60188b4484adf2ee211b5f0bdb8dd51d",
+      "md5": "578a1b448cb195e3c4d112f17ac683ad",
       "format": "parquet",
       "name": "google_dma",
       "filename": "google_dma.parquet",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "be6efb424eac9f485ba7fa3cd620dadc1d7f270c",
           "ba1eb7efac8d24b2b605f6352a352a4bff4300d8",
@@ -8103,6 +8112,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -8149,6 +8159,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Dec 1 20:04:02 2026 +0000",
           "Tue Nov 24 20:13:51 2026 +0000",
@@ -8249,6 +8260,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -8305,8 +8317,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:57.34957",
-      "last_modified": "2026-12-15 18:50:57.34957",
+      "created": "2026-12-18 18:57:55.952084",
+      "last_modified": "2026-12-18 18:57:55.952084",
       "vintage": {},
       "row_count": 24560,
       "entity_count": 0,
@@ -8375,10 +8387,10 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 19.487846,
-            "sd": 6.655388,
+            "mean": 19.499902,
+            "sd": 6.648727,
             "min": 0,
-            "max": 55.450371
+            "max": 55.430811
           },
           {
             "name": "gtrends_9mm",
@@ -8413,10 +8425,10 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 39.837603,
-            "sd": 13.345703,
-            "min": 1.790748,
-            "max": 89.824848
+            "mean": 39.811645,
+            "sd": 13.334003,
+            "min": 1.724424,
+            "max": 89.689761
           },
           {
             "name": "gtrends_shotgun",
@@ -8451,10 +8463,10 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 42.690944,
-            "sd": 11.221836,
-            "min": 15.31366,
-            "max": 98.370244
+            "mean": 42.665686,
+            "sd": 11.212402,
+            "min": 15.312479,
+            "max": 98.297232
           },
           {
             "name": "gtrends_heat_exhaustion",
@@ -8489,24 +8501,25 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 11.589149,
-            "sd": 4.248706,
+            "mean": 11.616143,
+            "sd": 4.232045,
             "min": 0,
-            "max": 32.829922
+            "max": 33.045379
           }
         ]
       },
-      "sha512": "e00012968709bb1c443e02eeaa0918b2ab97c0120792170d27c4b90425334d17398eb652280c2257ece23cb4234479afac434d5f2e8e21cde182081b409ae8ce"
+      "sha512": "df7b8d58f6ef8bd75f7c135e32d864cfad0346c52146588f3c0b0aab85a936c989a0d819527fd20583d73c2818abeb97b0011f06c1118eb7ed3a8fbe846c6da3"
     },
     {
       "bytes": 40530,
       "encoding": "windows-1252",
-      "md5": "1abbfe76f41c24a3c88e1cf8ace1eb73",
+      "md5": "40342a47bca78257b0e9d58a7b4e1634",
       "format": "parquet",
       "name": "heat_by_geography_and_source_state_year",
       "filename": "heat_by_geography_and_source_state_year.parquet",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "d79057661d978fe2f14ba0fe5f9c8123ebcf707c",
           "7151908a4214ab9cbfceda208101f5ecbebafb76",
@@ -8601,6 +8614,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -8649,6 +8663,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Nov 17 19:52:17 2026 +0000",
           "Tue Nov 10 23:52:16 2026 +0000",
@@ -8743,6 +8758,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -8801,8 +8817,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:57.27457",
-      "last_modified": "2026-12-15 18:50:57.27457",
+      "created": "2026-12-18 18:57:55.875083",
+      "last_modified": "2026-12-18 18:57:55.875083",
       "vintage": {},
       "row_count": 3848,
       "entity_count": 52,
@@ -9063,9 +9079,9 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 48,
-            "mean": 76.762659,
-            "sd": 86.825905,
-            "min": 0.726144,
+            "mean": 76.763775,
+            "sd": 86.824956,
+            "min": 0.727659,
             "max": 892.857143
           },
           {
@@ -9088,17 +9104,21 @@
           }
         ]
       },
-      "sha512": "e23a3a8f6cf4469ea2136558512b7226184f8171354e26ee8aa8ca1f52aff6c8661a58b893df06086e48ea7f6bb13478a1584e51e5acebe1644a8fdb3aa4a311"
+      "sha512": "69f6ed57cc42f4dd608e6599a7dde9e234b29c2b4da5b44d92903a76f40c0a0428a4ef32b379fe25b81620d00f66eb20c68d44aebca438fde2e67ddc8fe36ace"
     },
     {
-      "bytes": 40175,
+      "bytes": 40370,
       "encoding": "IBM420_rtl",
-      "md5": "ca8d0b255f388ba134bff2782628f4fd",
+      "md5": "86799840e6409f8b90e960e5300b672b",
       "format": "parquet",
       "name": "heat_risk",
       "filename": "heat_risk.parquet",
       "versions": {
         "hash": [
+          "aa7a6fba756806454ea262f83a405053d41bf81e",
+          "35b8c36a2b76e649567422581c2c30f3b612279e",
+          "0e785bd6ebaeb412325e29a5abe4c69dde87f9fe",
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "52c0436494b7fa64cbe227a84697c89723bb699f",
           "392223c33930869da9520fa96e28be2c49d3a472",
           "1ab8c029e83f98c354de4f2fa39f8bd9e01583c8",
@@ -9632,6 +9652,10 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -9751,6 +9775,10 @@
           "danweinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Fri Dec 18 07:09:31 2026 +0000",
+          "Thu Dec 17 07:14:22 2026 +0000",
+          "Wed Dec 16 07:09:41 2026 +0000",
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 15 07:12:32 2026 +0000",
           "Mon Dec 14 07:21:46 2026 +0000",
           "Sun Dec 13 07:10:57 2026 +0000",
@@ -10077,6 +10105,10 @@
           "Thu Mar 26 23:19:59 2026 -0400"
         ],
         "message": [
+          "scheduled daily data update",
+          "scheduled daily data update",
+          "scheduled daily data update",
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
@@ -10413,8 +10445,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:18:49.60812",
-      "last_modified": "2026-12-15 18:18:49.60812",
+      "created": "2026-12-18 18:21:20.958311",
+      "last_modified": "2026-12-18 18:21:20.958311",
       "vintage": {},
       "row_count": 15545,
       "entity_count": 3109,
@@ -13547,16 +13579,16 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "2026-12-16": 3109,
-              "2026-12-17": 3109,
-              "2026-12-18": 3109,
               "2026-12-19": 3109,
-              "2026-12-20": 3109
+              "2026-12-20": 3109,
+              "2026-12-21": 3109,
+              "2026-12-22": 3109,
+              "2026-12-23": 3109
             }
           },
           {
             "name": "value",
-            "duplicates": 15480,
+            "duplicates": 15469,
             "info": {
               "id": "value",
               "short_name": "Heat risk score",
@@ -13576,8 +13608,8 @@
             "time_range": [0, 4],
             "type": "float",
             "missing": 0,
-            "mean": 0.001036,
-            "sd": 0.023739,
+            "mean": 0.001821,
+            "sd": 0.035588,
             "min": 0,
             "max": 1
           },
@@ -13610,7 +13642,7 @@
           }
         ]
       },
-      "sha512": "1722f8e96c89f0efb438dbfd3b221a284c9b0e27c461520e5c7c5b7453216f5344ab587f2de79b28c2c8e1aad31b8679fb14c90b9604731e9581f7bcb9897298"
+      "sha512": "d87ffe3428f3fa7f13a293e4228387a76b55c366902efb6284350f6e7eddf22e14c51cfe8fc8653af42c1512b0740e7c2bc33e4ed4ca3e702b5883f16d09ce9d"
     },
     {
       "bytes": 7010,
@@ -13667,8 +13699,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:57.15957",
-      "last_modified": "2026-12-15 18:50:57.15957",
+      "created": "2026-12-18 18:57:55.750083",
+      "last_modified": "2026-12-18 18:57:55.750083",
       "vintage": {},
       "row_count": 745,
       "entity_count": 50,
@@ -14020,8 +14052,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:53.48456",
-      "last_modified": "2026-12-15 18:50:53.48456",
+      "created": "2026-12-18 18:57:52.259065",
+      "last_modified": "2026-12-18 18:57:52.259065",
       "vintage": {},
       "row_count": 93759,
       "entity_count": 52,
@@ -14435,8 +14467,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:56.156567",
-      "last_modified": "2026-12-15 18:50:56.156567",
+      "created": "2026-12-18 18:57:54.750077",
+      "last_modified": "2026-12-18 18:57:54.750077",
       "vintage": {},
       "row_count": 73426,
       "entity_count": 1955,
@@ -19969,14 +20001,15 @@
       "sha512": "64be88ecc58672872202029af3ffe8727b10680e9ce63c8dcb82579381c4cc4b8ee92ab734e6fa1357a499e7c295bfe28d98cfc0540f7b313c96774c07a4d313"
     },
     {
-      "bytes": 66334,
+      "bytes": 66308,
       "encoding": "windows-1252",
-      "md5": "04dd058347c7b395b5615ad2a05d5cd8",
+      "md5": "921c55545123a6434d0f4104e60aacb4",
       "format": "parquet",
       "name": "overdose_by_geography_and_source_state_year",
       "filename": "overdose_by_geography_and_source_state_year.parquet",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "d79057661d978fe2f14ba0fe5f9c8123ebcf707c",
           "7151908a4214ab9cbfceda208101f5ecbebafb76",
@@ -20076,6 +20109,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -20127,6 +20161,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Nov 17 19:52:17 2026 +0000",
           "Tue Nov 10 23:52:16 2026 +0000",
@@ -20226,6 +20261,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -20287,8 +20323,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:56.321567",
-      "last_modified": "2026-12-15 18:50:56.321567",
+      "created": "2026-12-18 18:57:54.888078",
+      "last_modified": "2026-12-18 18:57:54.888078",
       "vintage": {},
       "row_count": 10225,
       "entity_count": 52,
@@ -20630,24 +20666,25 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 47.263711,
-            "sd": 92.124298,
+            "mean": 47.263688,
+            "sd": 92.124307,
             "min": 0,
             "max": 1258.713151
           }
         ]
       },
-      "sha512": "07b66648f6fb77611648c4ca4fccd7df8b8286233802af4927569078c4ab2e6efa4f02172691f209c2bf296dbf6332062fcc80e9d14462a4afd03cd175ac69df"
+      "sha512": "73f6719c62489c9316d66689761bcd4bca07e074269a40b5a7de3cbf33db3b27b7e52431fd4503bc6d50ad38a4302b21c4e08ba1f0b8f72efa74bef5ef03d8f6"
     },
     {
       "bytes": 152963,
       "encoding": "windows-1252",
-      "md5": "5a9dc4a00821ae4c5e8694dea862df1b",
+      "md5": "ca59524045b5de9f6645a86636b21ad8",
       "format": "parquet",
       "name": "overdose_by_geography_and_source",
       "filename": "overdose_by_geography_and_source.parquet",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "d79057661d978fe2f14ba0fe5f9c8123ebcf707c",
           "7151908a4214ab9cbfceda208101f5ecbebafb76",
@@ -20766,6 +20803,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
@@ -20836,6 +20874,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Nov 17 19:52:17 2026 +0000",
           "Tue Nov 10 23:52:16 2026 +0000",
@@ -20954,6 +20993,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           " update gtrends",
@@ -21034,8 +21074,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:56.106567",
-      "last_modified": "2026-12-15 18:50:56.106567",
+      "created": "2026-12-18 18:57:54.707077",
+      "last_modified": "2026-12-18 18:57:54.707077",
       "vintage": {},
       "row_count": 10248,
       "entity_count": 52,
@@ -21445,8 +21485,8 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 47.196442,
-            "sd": 92.041673,
+            "mean": 47.19642,
+            "sd": 92.041682,
             "min": 0,
             "max": 1258.713151
           },
@@ -21484,8 +21524,8 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 0.584707,
-            "sd": 0.290039,
+            "mean": 0.584724,
+            "sd": 0.29004,
             "min": 0,
             "max": 1
           },
@@ -21509,7 +21549,7 @@
           }
         ]
       },
-      "sha512": "30e7af15cf84bd4ad99f7fc2f456275c3d5e2d056b861044f6f70227dfc6d3c48dd2012aac9e21766c9bf667b6d94239d39efdd0bd5b2480dbc5cdfcdb9b4cfd"
+      "sha512": "1fd469f65a32d6f96104c20e8780b9aa97f8d71bd955d0eb0294f1355c2c09199ef28dfa8f78373b682fe8404e220f732e80857ad61c8e091d8f6d5fe740c75a"
     },
     {
       "bytes": 134741,
@@ -21738,8 +21778,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:55.027564",
-      "last_modified": "2026-12-15 18:50:55.027564",
+      "created": "2026-12-18 18:57:54.181075",
+      "last_modified": "2026-12-18 18:57:54.181075",
       "vintage": {},
       "row_count": 15710,
       "entity_count": 3142,
@@ -25205,8 +25245,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:53.53856",
-      "last_modified": "2026-12-15 18:50:53.53856",
+      "created": "2026-12-18 18:57:52.316065",
+      "last_modified": "2026-12-18 18:57:52.316065",
       "vintage": {},
       "row_count": 583,
       "entity_count": 53,
@@ -25548,8 +25588,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:50:53.42056",
-      "last_modified": "2026-12-15 18:50:53.42056",
+      "created": "2026-12-18 18:57:52.190064",
+      "last_modified": "2026-12-18 18:57:52.190064",
       "vintage": {},
       "row_count": 156,
       "entity_count": 52,
@@ -29653,8 +29693,8 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"],
-          "dropped_levels": ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"]
+          "added_levels": ["2026-12-21", "2026-12-22", "2026-12-23"],
+          "dropped_levels": ["2026-12-16", "2026-12-17", "2026-12-18"]
         },
         "value": {
           "status": "present",
