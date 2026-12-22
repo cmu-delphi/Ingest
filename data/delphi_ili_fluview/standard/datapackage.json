@@ -3,14 +3,15 @@
   "title": "Delphi Ili Fluview",
   "resources": [
     {
-      "bytes": 620716,
+      "bytes": 621507,
       "encoding": "windows-1252",
-      "md5": "d3d0abbd8181d64e7d46c484e03ff3a0",
+      "md5": "d29c082cbff12ddd23165d65160f6e2b",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
           "be6efb424eac9f485ba7fa3cd620dadc1d7f270c",
           "ba1eb7efac8d24b2b605f6352a352a4bff4300d8",
@@ -88,6 +89,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -113,6 +115,7 @@
           "danweinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 15 18:54:13 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
           "Tue Dec 1 20:04:02 2026 +0000",
           "Tue Nov 24 20:13:51 2026 +0000",
@@ -190,6 +193,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           "scheduled data build",
@@ -232,80 +236,80 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-15 18:14:00.663759",
-      "last_modified": "2026-12-15 18:14:00.663759",
+      "created": "2026-12-22 18:15:34.115263",
+      "last_modified": "2026-12-22 18:15:34.115263",
       "vintage": {},
-      "row_count": 43213,
+      "row_count": 43265,
       "entity_count": 52,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 43161,
+            "duplicates": 43213,
             "info": [],
-            "time_range": [0, 1427],
+            "time_range": [0, 1428],
             "type": "string",
             "missing": 0,
             "table": {
-              "00": 1428,
-              "01": 844,
-              "02": 791,
-              "04": 844,
-              "05": 844,
-              "06": 844,
-              "08": 844,
-              "09": 791,
-              "10": 844,
-              "11": 843,
-              "12": 270,
-              "13": 844,
-              "15": 791,
-              "16": 844,
-              "17": 844,
-              "18": 844,
-              "19": 844,
-              "20": 844,
-              "21": 844,
-              "22": 531,
-              "23": 844,
-              "24": 844,
-              "25": 844,
-              "26": 844,
-              "27": 844,
-              "28": 844,
-              "29": 844,
-              "30": 844,
-              "31": 844,
-              "32": 844,
-              "33": 844,
-              "34": 844,
-              "35": 844,
-              "36": 791,
-              "37": 844,
-              "38": 844,
-              "39": 844,
-              "40": 791,
-              "41": 791,
-              "42": 844,
-              "44": 844,
-              "45": 844,
-              "46": 791,
-              "47": 844,
-              "48": 844,
-              "49": 844,
-              "50": 844,
-              "51": 844,
-              "53": 844,
-              "54": 844,
-              "55": 844,
-              "56": 844
+              "00": 1429,
+              "01": 845,
+              "02": 792,
+              "04": 845,
+              "05": 845,
+              "06": 845,
+              "08": 845,
+              "09": 792,
+              "10": 845,
+              "11": 844,
+              "12": 271,
+              "13": 845,
+              "15": 792,
+              "16": 845,
+              "17": 845,
+              "18": 845,
+              "19": 845,
+              "20": 845,
+              "21": 845,
+              "22": 532,
+              "23": 845,
+              "24": 845,
+              "25": 845,
+              "26": 845,
+              "27": 845,
+              "28": 845,
+              "29": 845,
+              "30": 845,
+              "31": 845,
+              "32": 845,
+              "33": 845,
+              "34": 845,
+              "35": 845,
+              "36": 792,
+              "37": 845,
+              "38": 845,
+              "39": 845,
+              "40": 792,
+              "41": 792,
+              "42": 845,
+              "44": 845,
+              "45": 845,
+              "46": 792,
+              "47": 845,
+              "48": 845,
+              "49": 845,
+              "50": 845,
+              "51": 845,
+              "53": 845,
+              "54": 845,
+              "55": 845,
+              "56": 845
             }
           },
           {
             "name": "time",
-            "duplicates": 41785,
+            "duplicates": 41836,
             "info": [],
-            "time_range": [0, 1427],
+            "time_range": [0, 1428],
             "type": "string",
             "missing": 0,
             "table": {
@@ -1736,7 +1740,8 @@
               "2026-11-14": 52,
               "2026-11-21": 52,
               "2026-11-28": 52,
-              "2026-12-05": 52
+              "2026-12-05": 52,
+              "2026-12-12": 52
             }
           },
           {
@@ -1767,17 +1772,17 @@
                 }
               ]
             },
-            "time_range": [0, 1427],
+            "time_range": [0, 1428],
             "type": "float",
             "missing": 0,
-            "mean": 1.922297,
-            "sd": 1.875905,
+            "mean": 1.924743,
+            "sd": 1.877236,
             "min": 0,
             "max": 19.4177
           },
           {
             "name": "delphi_fluview_ili",
-            "duplicates": 3174,
+            "duplicates": 3175,
             "info": {
               "id": "delphi_fluview_ili",
               "short_name": "Unweighted percent influenza-like illness (ILI)",
@@ -1803,17 +1808,17 @@
                 }
               ]
             },
-            "time_range": [0, 1427],
+            "time_range": [0, 1428],
             "type": "float",
             "missing": 0,
-            "mean": 1.920154,
-            "sd": 1.874176,
+            "mean": 1.922603,
+            "sd": 1.875515,
             "min": 0,
             "max": 19.4177
           },
           {
             "name": "delphi_fluview_num_ili",
-            "duplicates": 37976,
+            "duplicates": 38019,
             "info": {
               "id": "delphi_fluview_num_ili",
               "short_name": "Number of ILI cases reported",
@@ -1839,17 +1844,17 @@
                 }
               ]
             },
-            "time_range": [0, 1427],
+            "time_range": [0, 1428],
             "type": "integer",
             "missing": 0,
-            "mean": 1360.685025,
-            "sd": 6930.055448,
+            "mean": 1364.490928,
+            "sd": 6949.65223,
             "min": 0,
             "max": 222652
           },
           {
             "name": "delphi_fluview_num_patients",
-            "duplicates": 14826,
+            "duplicates": 14843,
             "info": {
               "id": "delphi_fluview_num_patients",
               "short_name": "Total patients seen by ILINet providers",
@@ -1875,17 +1880,17 @@
                 }
               ]
             },
-            "time_range": [0, 1427],
+            "time_range": [0, 1428],
             "type": "integer",
             "missing": 0,
-            "mean": 56498.561428,
-            "sd": 221065.334471,
+            "mean": 56550.317046,
+            "sd": 221280.28887,
             "min": 0,
-            "max": 2910529
+            "max": 2911836
           },
           {
             "name": "delphi_fluview_num_providers",
-            "duplicates": 41825,
+            "duplicates": 41876,
             "info": {
               "id": "delphi_fluview_num_providers",
               "short_name": "Number of ILINet reporting providers",
@@ -1904,17 +1909,17 @@
                 }
               ]
             },
-            "time_range": [0, 1427],
+            "time_range": [0, 1428],
             "type": "integer",
             "missing": 0,
-            "mean": 113.195936,
-            "sd": 405.244146,
+            "mean": 113.249093,
+            "sd": 405.465343,
             "min": 0,
-            "max": 4453
+            "max": 4458
           }
         ]
       },
-      "sha512": "249332a9a2c32d4f2727e2f3a65b54d7104e9a6044285d00b2578fc3124231134800781c5333e61dcb0794cb3eae82927a32969582045c6892910ee9f96df0c0"
+      "sha512": "4acecae9508c2e9e66693f57c811d54c9db00376d9bf86546d7be309174b469d690799cc77b1a755647a15725e3cfe2152459b10a1b709af8b824254373280e0"
     }
   ],
   "measure_info": {
@@ -2068,7 +2073,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-05",
+          "added_levels": "2026-12-12",
           "dropped_levels": []
         },
         "delphi_fluview_wili": {

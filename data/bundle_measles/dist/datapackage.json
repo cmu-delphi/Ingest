@@ -3,9 +3,9 @@
   "title": "Bundle Measles",
   "resources": [
     {
-      "bytes": 11814,
+      "bytes": 11893,
       "encoding": "windows-1252",
-      "md5": "03179d0274e072689d169b628e345396",
+      "md5": "bb39948e4323d1d763dd8b3991728145",
       "format": "parquet",
       "name": "measles_cases_by_age",
       "filename": "measles_cases_by_age.parquet",
@@ -289,16 +289,16 @@
       "id_length": 13,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-18 18:58:16.170186",
-      "last_modified": "2026-12-18 18:58:16.170186",
+      "created": "2026-12-22 18:48:47.003528",
+      "last_modified": "2026-12-22 18:48:47.003528",
       "vintage": {},
-      "row_count": 1976,
+      "row_count": 1998,
       "entity_count": 1,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 1975,
+            "duplicates": 1997,
             "info": {
               "id": "geography",
               "short_name": "Geography (national)",
@@ -308,12 +308,12 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "United States": 1976
+              "United States": 1998
             }
           },
           {
             "name": "date",
-            "duplicates": 1884,
+            "duplicates": 1905,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -410,36 +410,37 @@
               "2026-11-21": 22,
               "2026-11-28": 22,
               "2026-12-05": 22,
-              "2026-12-12": 22
+              "2026-12-12": 22,
+              "2026-12-26": 22
             }
           },
           {
             "name": "year",
-            "duplicates": 1974,
+            "duplicates": 1996,
             "info": [],
             "time_range": [-1, -1],
             "type": "integer",
             "missing": 0,
-            "mean": 2025.508097,
-            "sd": 0.500061,
+            "mean": 2025.513514,
+            "sd": 0.499942,
             "min": 2025,
             "max": 2026
           },
           {
             "name": "week",
-            "duplicates": 1923,
+            "duplicates": 1945,
             "info": [],
             "time_range": [-1, -1],
             "type": "integer",
             "missing": 0,
-            "mean": 27.830972,
-            "sd": 13.812516,
+            "mean": 28.086086,
+            "sd": 13.947487,
             "min": 1,
             "max": 53
           },
           {
             "name": "type",
-            "duplicates": 1972,
+            "duplicates": 1994,
             "info": {
               "short_name": "Count type",
               "levels": {
@@ -447,7 +448,7 @@
                   "source_id": "cdc_cum_cases",
                   "id": "cumulative cases",
                   "name": "cdc_cum_cases",
-                  "duplicates": 114,
+                  "duplicates": 115,
                   "info": {
                     "id": "cdc_cum_cases",
                     "short_name": "Measles cumulative cases",
@@ -473,20 +474,20 @@
                   },
                   "time_range": [
                     0,
-                    91
+                    92
                   ],
                   "type": "float",
                   "missing": 9,
-                  "mean": 846.479937,
-                  "sd": 1132.084185,
+                  "mean": 880.077352,
+                  "sd": 1227.418885,
                   "min": 0,
-                  "max": 7828
+                  "max": 9210
                 },
                 "new cases": {
                   "source_id": "cdc_new_cases",
                   "id": "new cases",
                   "name": "cdc_new_cases",
-                  "duplicates": 330,
+                  "duplicates": 331,
                   "info": {
                     "id": "cdc_new_cases",
                     "short_name": "Measles new weekly cases",
@@ -512,20 +513,20 @@
                   },
                   "time_range": [
                     0,
-                    91
+                    92
                   ],
                   "type": "float",
                   "missing": 18,
-                  "mean": 46.524649,
-                  "sd": 95.153008,
+                  "mean": 52.534929,
+                  "sd": 123.722869,
                   "min": -60.58,
-                  "max": 937.27
+                  "max": 1382
                 },
                 "new hospitalizations": {
                   "source_id": "cdc_new_hosp",
                   "id": "new hospitalizations",
                   "name": "cdc_new_hosp",
-                  "duplicates": 604,
+                  "duplicates": 609,
                   "info": {
                     "id": "cdc_new_hosp",
                     "short_name": "Measles new weekly hospitalizations",
@@ -551,12 +552,12 @@
                   },
                   "time_range": [
                     0,
-                    91
+                    92
                   ],
                   "type": "integer",
-                  "missing": 290,
-                  "mean": 6.039548,
-                  "sd": 11.403176,
+                  "missing": 293,
+                  "mean": 6.435754,
+                  "sd": 12.25271,
                   "min": -1,
                   "max": 104
                 },
@@ -564,7 +565,7 @@
                   "source_id": "cdc_cum_hosp",
                   "id": "cumulative hospitalizations",
                   "name": "cdc_cum_hosp",
-                  "duplicates": 467,
+                  "duplicates": 471,
                   "info": {
                     "id": "cdc_cum_hosp",
                     "short_name": "Measles cumulative hospitalizations",
@@ -590,14 +591,14 @@
                   },
                   "time_range": [
                     0,
-                    91
+                    92
                   ],
                   "type": "integer",
-                  "missing": 283,
-                  "mean": 94.947368,
-                  "sd": 114.408819,
+                  "missing": 286,
+                  "mean": 99.00274,
+                  "sd": 124.10786,
                   "min": 0,
-                  "max": 847
+                  "max": 930
                 }
               },
               "id": "type"
@@ -606,15 +607,15 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "cumulative cases": 635,
-              "cumulative hospitalizations": 361,
-              "new cases": 626,
-              "new hospitalizations": 354
+              "cumulative cases": 642,
+              "cumulative hospitalizations": 365,
+              "new cases": 633,
+              "new hospitalizations": 358
             }
           },
           {
             "name": "age",
-            "duplicates": 1972,
+            "duplicates": 1994,
             "info": {
               "id": "age",
               "short_name": "Age group",
@@ -635,15 +636,15 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "<5 years": 356,
-              "20+ years": 356,
-              "5-19 years": 356,
-              "Total": 908
+              "<5 years": 360,
+              "20+ years": 360,
+              "5-19 years": 360,
+              "Total": 918
             }
           },
           {
             "name": "vax_group",
-            "duplicates": 1972,
+            "duplicates": 1994,
             "info": {
               "id": "vax_group",
               "short_name": "Vaccination status group",
@@ -664,15 +665,15 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "One dose MMR": 181,
-              "Total": 1433,
-              "Two doses MMR": 181,
-              "Unvaccinated/Unknown": 181
+              "One dose MMR": 183,
+              "Total": 1449,
+              "Two doses MMR": 183,
+              "Unvaccinated/Unknown": 183
             }
           },
           {
             "name": "value",
-            "duplicates": 1087,
+            "duplicates": 1095,
             "info": {
               "id": "value",
               "short_name": "Measles case/hospitalization count",
@@ -693,14 +694,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 305.188861,
-            "sd": 745.801148,
+            "mean": 318.670806,
+            "sd": 800.828978,
             "min": -60.58,
-            "max": 7828
+            "max": 9210
           },
           {
             "name": "source",
-            "duplicates": 1974,
+            "duplicates": 1996,
             "info": {
               "short_name": "Data source / measure",
               "levels": {
@@ -708,7 +709,7 @@
                   "source_id": "cdc_cum_cases",
                   "id": "cdc_measles_cases_age",
                   "name": "cdc_cum_cases",
-                  "duplicates": 114,
+                  "duplicates": 115,
                   "info": {
                     "id": "cdc_cum_cases",
                     "short_name": "Measles cumulative cases",
@@ -734,14 +735,14 @@
                   },
                   "time_range": [
                     0,
-                    91
+                    92
                   ],
                   "type": "float",
                   "missing": 9,
-                  "mean": 846.479937,
-                  "sd": 1132.084185,
+                  "mean": 880.077352,
+                  "sd": 1227.418885,
                   "min": 0,
-                  "max": 7828
+                  "max": 9210
                 },
                 "cdc_measles_cases_vax": {
                   "id": "cdc_measles_cases_vax",
@@ -760,23 +761,24 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "cdc_measles_cases_age": 1433,
-              "cdc_measles_cases_vax": 543
+              "cdc_measles_cases_age": 1449,
+              "cdc_measles_cases_vax": 549
             }
           }
         ]
       },
-      "sha512": "6de79d36c99d061703f49c633dac53fcf7af471eae7ac5e69a411a82aab93251f8a6fa66192dae740e74fb10ca9c0d8eeac751d134e12a913967a2f53fb4d07a"
+      "sha512": "9bf01df00fa2022c7b2cea51e6b8552d1711c1666ffa6c1de3027737333b1ceaf464c77ace858db2998d34a50b8d1486fb31b0994bef409aa9ab103425c83a06"
     },
     {
-      "bytes": 183186,
+      "bytes": 183344,
       "encoding": "windows-1250",
-      "md5": "e607dc112046ef4357d3955fd54e5f39",
+      "md5": "44b791eaa1a7770f656fe2cc493a7a4f",
       "format": "parquet",
       "name": "measles_county",
       "filename": "measles_county.parquet",
       "versions": {
         "hash": [
+          "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
@@ -923,6 +925,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -973,6 +976,7 @@
           "danweinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Fri Dec 18 19:01:10 2026 +0000",
           "Tue Dec 15 18:54:13 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
@@ -1119,6 +1123,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           "scheduled data build",
@@ -1179,16 +1184,16 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-18 18:58:16.146186",
-      "last_modified": "2026-12-18 18:58:16.146186",
+      "created": "2026-12-22 18:48:46.987528",
+      "last_modified": "2026-12-22 18:48:46.987528",
       "vintage": {},
-      "row_count": 174809,
+      "row_count": 175617,
       "entity_count": 3176,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 171633,
+            "duplicates": 172441,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -2464,7 +2469,7 @@
               "26017": 14,
               "26019": 14,
               "26021": 115,
-              "26023": 14,
+              "26023": 115,
               "26025": 115,
               "26027": 14,
               "26029": 14,
@@ -2532,7 +2537,7 @@
               "26153": 14,
               "26155": 14,
               "26157": 115,
-              "26159": 14,
+              "26159": 115,
               "26161": 251,
               "26163": 14,
               "26165": 14,
@@ -2746,7 +2751,7 @@
               "29075": 18,
               "29077": 255,
               "29079": 18,
-              "29081": 18,
+              "29081": 119,
               "29083": 18,
               "29085": 18,
               "29087": 17,
@@ -2754,7 +2759,7 @@
               "29091": 154,
               "29093": 18,
               "29095": 255,
-              "29097": 154,
+              "29097": 255,
               "29099": 154,
               "29101": 154,
               "29103": 18,
@@ -3299,7 +3304,7 @@
               "39059": 13,
               "39061": 13,
               "39063": 114,
-              "39065": 13,
+              "39065": 114,
               "39067": 109,
               "39069": 13,
               "39071": 13,
@@ -3312,7 +3317,7 @@
               "39085": 13,
               "39087": 13,
               "39089": 13,
-              "39091": 13,
+              "39091": 114,
               "39093": 13,
               "39095": 13,
               "39097": 13,
@@ -3327,7 +3332,7 @@
               "39115": 114,
               "39117": 114,
               "39119": 114,
-              "39121": 13,
+              "39121": 114,
               "39123": 114,
               "39125": 114,
               "39127": 13,
@@ -3336,7 +3341,7 @@
               "39133": 250,
               "39135": 13,
               "39137": 114,
-              "39139": 13,
+              "39139": 114,
               "39141": 13,
               "39143": 13,
               "39145": 13,
@@ -4374,7 +4379,7 @@
           },
           {
             "name": "is_state_estimate",
-            "duplicates": 174807,
+            "duplicates": 175615,
             "info": {
               "id": "is_state_estimate",
               "short_name": "State estimate flag",
@@ -4395,14 +4400,14 @@
             "time_range": [-1, -1],
             "type": "integer",
             "missing": 0,
-            "mean": 0.011653,
-            "sd": 0.107317,
+            "mean": 0.011599,
+            "sd": 0.107073,
             "min": 0,
             "max": 1
           },
           {
             "name": "date",
-            "duplicates": 174655,
+            "duplicates": 175463,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -4460,137 +4465,137 @@
               "2024-12-31": 3109,
               "2025-01-04": 580,
               "2025-01-11": 580,
-              "2025-01-18": 1143,
-              "2025-01-25": 1143,
-              "2025-02-01": 1143,
-              "2025-02-08": 1143,
-              "2025-02-15": 1143,
-              "2025-02-22": 1143,
-              "2025-03-01": 1143,
-              "2025-03-08": 1143,
-              "2025-03-15": 1143,
-              "2025-03-22": 1143,
-              "2025-03-29": 1143,
-              "2025-04-05": 1143,
-              "2025-04-12": 1143,
-              "2025-04-19": 1143,
-              "2025-04-26": 1143,
-              "2025-05-03": 1143,
-              "2025-05-10": 1143,
-              "2025-05-17": 1143,
-              "2025-05-24": 1143,
-              "2025-05-31": 1143,
-              "2025-06-07": 1143,
-              "2025-06-14": 1143,
-              "2025-06-21": 1143,
-              "2025-06-28": 1143,
-              "2025-07-05": 1143,
-              "2025-07-12": 1143,
-              "2025-07-19": 1143,
-              "2025-07-26": 1143,
-              "2025-08-02": 1143,
-              "2025-08-09": 1143,
-              "2025-08-16": 1143,
-              "2025-08-23": 1143,
-              "2025-08-30": 1143,
+              "2025-01-18": 1151,
+              "2025-01-25": 1151,
+              "2025-02-01": 1151,
+              "2025-02-08": 1151,
+              "2025-02-15": 1151,
+              "2025-02-22": 1151,
+              "2025-03-01": 1151,
+              "2025-03-08": 1151,
+              "2025-03-15": 1151,
+              "2025-03-22": 1151,
+              "2025-03-29": 1151,
+              "2025-04-05": 1151,
+              "2025-04-12": 1151,
+              "2025-04-19": 1151,
+              "2025-04-26": 1151,
+              "2025-05-03": 1151,
+              "2025-05-10": 1151,
+              "2025-05-17": 1151,
+              "2025-05-24": 1151,
+              "2025-05-31": 1151,
+              "2025-06-07": 1151,
+              "2025-06-14": 1151,
+              "2025-06-21": 1151,
+              "2025-06-28": 1151,
+              "2025-07-05": 1151,
+              "2025-07-12": 1151,
+              "2025-07-19": 1151,
+              "2025-07-26": 1151,
+              "2025-08-02": 1151,
+              "2025-08-09": 1151,
+              "2025-08-16": 1151,
+              "2025-08-23": 1151,
+              "2025-08-30": 1151,
               "2025-09-01": 55,
-              "2025-09-06": 1143,
-              "2025-09-13": 1143,
-              "2025-09-20": 1143,
-              "2025-09-27": 1143,
-              "2025-10-04": 1143,
-              "2025-10-11": 1143,
-              "2025-10-18": 1143,
-              "2025-10-25": 1143,
-              "2025-11-01": 1143,
-              "2025-11-08": 1143,
-              "2025-11-15": 1143,
-              "2025-11-22": 1143,
-              "2025-11-29": 1143,
-              "2025-12-06": 1143,
-              "2025-12-13": 1143,
-              "2025-12-20": 1143,
-              "2025-12-27": 1143,
-              "2026-01-03": 1143,
-              "2026-01-10": 1143,
-              "2026-01-17": 1143,
-              "2026-01-24": 1143,
-              "2026-01-31": 1143,
-              "2026-02-07": 1143,
-              "2026-02-14": 1143,
-              "2026-02-21": 1143,
-              "2026-02-28": 1143,
-              "2026-03-07": 1143,
-              "2026-03-14": 1143,
-              "2026-03-21": 1143,
-              "2026-03-28": 1143,
-              "2026-04-04": 1143,
-              "2026-04-11": 1143,
-              "2026-04-18": 1143,
-              "2026-04-25": 1143,
-              "2026-05-02": 1143,
-              "2026-05-09": 1143,
-              "2026-05-16": 1143,
-              "2026-05-23": 1143,
-              "2026-05-30": 1143,
-              "2026-06-06": 1143,
-              "2026-06-13": 1143,
-              "2026-06-20": 1143,
-              "2026-06-27": 1143,
-              "2026-07-04": 1143,
-              "2026-07-11": 1143,
-              "2026-07-18": 1143,
-              "2026-07-25": 1143,
-              "2026-08-01": 1143,
-              "2026-08-08": 1143,
-              "2026-08-15": 1143,
-              "2026-08-22": 1143,
-              "2026-08-29": 1143,
-              "2026-09-05": 1143,
-              "2026-09-12": 1143,
-              "2026-09-19": 1143,
-              "2026-09-26": 1143,
-              "2026-10-03": 1143,
-              "2026-10-10": 1143,
-              "2026-10-17": 1143,
-              "2026-10-24": 1143,
-              "2026-10-31": 1143,
-              "2026-11-07": 1143,
-              "2026-11-14": 1143,
-              "2026-11-21": 1143,
-              "2026-11-28": 1143,
-              "2026-12-05": 1143,
-              "2026-12-12": 1143,
-              "2026-12-19": 1143
+              "2025-09-06": 1151,
+              "2025-09-13": 1151,
+              "2025-09-20": 1151,
+              "2025-09-27": 1151,
+              "2025-10-04": 1151,
+              "2025-10-11": 1151,
+              "2025-10-18": 1151,
+              "2025-10-25": 1151,
+              "2025-11-01": 1151,
+              "2025-11-08": 1151,
+              "2025-11-15": 1151,
+              "2025-11-22": 1151,
+              "2025-11-29": 1151,
+              "2025-12-06": 1151,
+              "2025-12-13": 1151,
+              "2025-12-20": 1151,
+              "2025-12-27": 1151,
+              "2026-01-03": 1151,
+              "2026-01-10": 1151,
+              "2026-01-17": 1151,
+              "2026-01-24": 1151,
+              "2026-01-31": 1151,
+              "2026-02-07": 1151,
+              "2026-02-14": 1151,
+              "2026-02-21": 1151,
+              "2026-02-28": 1151,
+              "2026-03-07": 1151,
+              "2026-03-14": 1151,
+              "2026-03-21": 1151,
+              "2026-03-28": 1151,
+              "2026-04-04": 1151,
+              "2026-04-11": 1151,
+              "2026-04-18": 1151,
+              "2026-04-25": 1151,
+              "2026-05-02": 1151,
+              "2026-05-09": 1151,
+              "2026-05-16": 1151,
+              "2026-05-23": 1151,
+              "2026-05-30": 1151,
+              "2026-06-06": 1151,
+              "2026-06-13": 1151,
+              "2026-06-20": 1151,
+              "2026-06-27": 1151,
+              "2026-07-04": 1151,
+              "2026-07-11": 1151,
+              "2026-07-18": 1151,
+              "2026-07-25": 1151,
+              "2026-08-01": 1151,
+              "2026-08-08": 1151,
+              "2026-08-15": 1151,
+              "2026-08-22": 1151,
+              "2026-08-29": 1151,
+              "2026-09-05": 1151,
+              "2026-09-12": 1151,
+              "2026-09-19": 1151,
+              "2026-09-26": 1151,
+              "2026-10-03": 1151,
+              "2026-10-10": 1151,
+              "2026-10-17": 1151,
+              "2026-10-24": 1151,
+              "2026-10-31": 1151,
+              "2026-11-07": 1151,
+              "2026-11-14": 1151,
+              "2026-11-21": 1151,
+              "2026-11-28": 1151,
+              "2026-12-05": 1151,
+              "2026-12-12": 1151,
+              "2026-12-19": 1151
             }
           },
           {
             "name": "year",
-            "duplicates": 174791,
+            "duplicates": 175599,
             "info": [],
             "time_range": [-1, -1],
             "type": "integer",
             "missing": 0,
-            "mean": 2023.920937,
-            "sd": 3.229206,
+            "mean": 2023.928224,
+            "sd": 3.22373,
             "min": 2009,
             "max": 2026
           },
           {
             "name": "week",
-            "duplicates": 174756,
+            "duplicates": 175564,
             "info": [],
             "time_range": [-1, -1],
             "type": "integer",
             "missing": 39066,
-            "mean": 27.797993,
-            "sd": 14.524666,
+            "mean": 27.791748,
+            "sd": 14.525319,
             "min": 1,
             "max": 52
           },
           {
             "name": "source",
-            "duplicates": 174804,
+            "duplicates": 175612,
             "info": {
               "short_name": "Data source / measure",
               "levels": {
@@ -4704,7 +4709,7 @@
             "type": "string",
             "missing": 0,
             "table": {
-              "jhu_measles_cases": 56863,
+              "jhu_measles_cases": 57671,
               "mmr_coverage_healthmap": 3109,
               "vaccine_exemption_rate": 30341,
               "wapo_county_vax_rate": 5616,
@@ -4713,7 +4718,7 @@
           },
           {
             "name": "value",
-            "duplicates": 167556,
+            "duplicates": 168364,
             "info": {
               "id": "value",
               "short_name": "County measles indicator value",
@@ -4745,24 +4750,25 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 48536,
-            "mean": 6.729924,
-            "sd": 21.923456,
+            "mean": 6.689518,
+            "sd": 21.860917,
             "min": 0,
             "max": 282
           }
         ]
       },
-      "sha512": "7faab566a44ed18cd961a1226086e6187682b128d5e5594af7ff5655f41ef71afdd3097ab5fe6a5c44a86b7d79e8514cc5eecf57bb1248185f34389b8db0b5b8"
+      "sha512": "de48dcb01150aff735b9c87de674045d164d025f7af889c69b985aa11db6bd5a836a7411e81e189376ffa082d3935eb81f4474afc45258f92db9595558a4f591"
     },
     {
-      "bytes": 20858,
+      "bytes": 20859,
       "encoding": "windows-1252",
-      "md5": "edaa3a64d4dd9371d25b2f03b0ee7b2e",
+      "md5": "ad188082e597e6eeb1810043eba35537",
       "format": "parquet",
       "name": "measles_state",
       "filename": "measles_state.parquet",
       "versions": {
         "hash": [
+          "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
           "ec1563bdff9243ac0b120a3eb6c71db7045250c7",
@@ -4920,6 +4926,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -4979,6 +4986,7 @@
           "danweinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Fri Dec 18 19:01:10 2026 +0000",
           "Tue Dec 15 18:54:13 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
           "Tue Dec 8 18:50:07 2026 +0000",
@@ -5136,6 +5144,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "Add CDC CFA RT (respiratory tract) data source",
           "scheduled data build",
           "scheduled data build",
@@ -5205,8 +5214,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-18 18:58:14.93618",
-      "last_modified": "2026-12-18 18:58:14.93618",
+      "created": "2026-12-22 18:48:46.296514",
+      "last_modified": "2026-12-22 18:48:46.296514",
       "vintage": {},
       "row_count": 22894,
       "entity_count": 53,
@@ -5728,14 +5737,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 9.611921,
-            "sd": 64.486332,
+            "mean": 9.638304,
+            "sd": 64.611947,
             "min": 0,
             "max": 1908
           }
         ]
       },
-      "sha512": "70c9f0080190a4714f254a793732f2ac97823f01e5c06a0476681205c653a284c560aa4bbfc778ddbc93b22825ce1ddfbcfc303014f5ee30e51ff486ca02aa5a"
+      "sha512": "e2cfb714e68d7b6d6bc0a7d2e3b2171a9fd75f45c1499a2e8c286671dde54b0cc5bb2d8fb0f803df5080ff0113474b7d047a973efbb71be6babd970622f1628b"
     }
   ],
   "measure_info": {
@@ -5971,7 +5980,7 @@
           "source_id": "cdc_cum_cases",
           "id": "cdc_measles_cases_age",
           "name": "cdc_cum_cases",
-          "duplicates": 114,
+          "duplicates": 115,
           "info": {
             "id": "cdc_cum_cases",
             "short_name": "Measles cumulative cases",
@@ -5997,14 +6006,14 @@
           },
           "time_range": [
             0,
-            91
+            92
           ],
           "type": "float",
           "missing": 9,
-          "mean": 846.479937,
-          "sd": 1132.084185,
+          "mean": 880.077352,
+          "sd": 1227.418885,
           "min": 0,
-          "max": 7828
+          "max": 9210
         },
         "cdc_measles_cases_vax": {
           "id": "cdc_measles_cases_vax",
@@ -6026,7 +6035,7 @@
           "source_id": "cdc_cum_cases",
           "id": "cumulative cases",
           "name": "cdc_cum_cases",
-          "duplicates": 114,
+          "duplicates": 115,
           "info": {
             "id": "cdc_cum_cases",
             "short_name": "Measles cumulative cases",
@@ -6052,20 +6061,20 @@
           },
           "time_range": [
             0,
-            91
+            92
           ],
           "type": "float",
           "missing": 9,
-          "mean": 846.479937,
-          "sd": 1132.084185,
+          "mean": 880.077352,
+          "sd": 1227.418885,
           "min": 0,
-          "max": 7828
+          "max": 9210
         },
         "new cases": {
           "source_id": "cdc_new_cases",
           "id": "new cases",
           "name": "cdc_new_cases",
-          "duplicates": 330,
+          "duplicates": 331,
           "info": {
             "id": "cdc_new_cases",
             "short_name": "Measles new weekly cases",
@@ -6091,20 +6100,20 @@
           },
           "time_range": [
             0,
-            91
+            92
           ],
           "type": "float",
           "missing": 18,
-          "mean": 46.524649,
-          "sd": 95.153008,
+          "mean": 52.534929,
+          "sd": 123.722869,
           "min": -60.58,
-          "max": 937.27
+          "max": 1382
         },
         "new hospitalizations": {
           "source_id": "cdc_new_hosp",
           "id": "new hospitalizations",
           "name": "cdc_new_hosp",
-          "duplicates": 604,
+          "duplicates": 609,
           "info": {
             "id": "cdc_new_hosp",
             "short_name": "Measles new weekly hospitalizations",
@@ -6130,12 +6139,12 @@
           },
           "time_range": [
             0,
-            91
+            92
           ],
           "type": "integer",
-          "missing": 290,
-          "mean": 6.039548,
-          "sd": 11.403176,
+          "missing": 293,
+          "mean": 6.435754,
+          "sd": 12.25271,
           "min": -1,
           "max": 104
         },
@@ -6143,7 +6152,7 @@
           "source_id": "cdc_cum_hosp",
           "id": "cumulative hospitalizations",
           "name": "cdc_cum_hosp",
-          "duplicates": 467,
+          "duplicates": 471,
           "info": {
             "id": "cdc_cum_hosp",
             "short_name": "Measles cumulative hospitalizations",
@@ -6169,14 +6178,14 @@
           },
           "time_range": [
             0,
-            91
+            92
           ],
           "type": "integer",
-          "missing": 283,
-          "mean": 94.947368,
-          "sd": 114.408819,
+          "missing": 286,
+          "mean": 99.00274,
+          "sd": 124.10786,
           "min": 0,
-          "max": 847
+          "max": 930
         }
       },
       "id": "bundle_measles/dist/measles_cases_by_age.parquet|type"
@@ -6362,7 +6371,57 @@
   },
   "change_report": {
     "measles_cases_by_age.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-12-26",
+          "dropped_levels": []
+        },
+        "year": {
+          "status": "present",
+          "same_type": true
+        },
+        "week": {
+          "status": "present",
+          "same_type": true
+        },
+        "type": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "vax_group": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        }
+      }
     },
     "measles_county.parquet": {
       "state": "changed",
@@ -6380,7 +6439,7 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["2024-06-08", "2024-06-15", "2024-06-22", "2024-06-29", "2024-07-06", "2024-07-13", "2024-07-20", "2024-07-27", "2024-08-03", "2024-08-10", "2024-08-17", "2024-08-24", "2024-09-14", "2024-09-21", "2024-09-28", "2024-10-05", "2024-10-12", "2024-10-19", "2024-10-26", "2024-11-02", "2024-11-09", "2024-11-16", "2024-11-23", "2024-11-30", "2024-12-07", "2024-12-28", "2025-01-04", "2025-01-11", "2026-12-19"],
+          "added_levels": [],
           "dropped_levels": []
         },
         "year": {
@@ -6415,7 +6474,7 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-19",
+          "added_levels": [],
           "dropped_levels": []
         },
         "year": {
