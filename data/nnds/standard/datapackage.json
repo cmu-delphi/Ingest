@@ -3,14 +3,15 @@
   "title": "Nnds",
   "resources": [
     {
-      "bytes": 796653,
+      "bytes": 800244,
       "encoding": "windows-1252",
-      "md5": "2f9e9d385b833838230873f166b4dd4c",
+      "md5": "d766753536196b53056604e6236efbe9",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "35b8c36a2b76e649567422581c2c30f3b612279e",
           "8c8db64efcc2a827d27eb0f9a9882c3eff873dce",
           "341313c799cd75b602152e55faa9439dd4f90204",
           "715d2f3f9454306a54a3f4895959f86e7e6b5df8",
@@ -71,6 +72,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
@@ -87,6 +89,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Thu Dec 17 07:14:22 2026 +0000",
           "Thu Dec 10 07:16:05 2026 +0000",
           "Thu Dec 3 07:20:44 2026 +0000",
           "Thu Nov 26 07:14:03 2026 +0000",
@@ -147,6 +150,7 @@
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
+          "scheduled daily data update",
           "manually updated nndss data",
           "fixed NYC missing from NY",
           "fixed missing geograhpy",
@@ -173,18 +177,18 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-17 07:13:06.675256",
-      "last_modified": "2026-12-17 07:13:06.675256",
+      "created": "2026-12-24 07:12:01.965994",
+      "last_modified": "2026-12-24 07:12:01.965994",
       "vintage": {},
-      "row_count": 14706,
+      "row_count": 14763,
       "entity_count": 57,
       "schema": {
         "fields": [
           {
             "name": "time",
-            "duplicates": 14448,
+            "duplicates": 14504,
             "info": [],
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "string",
             "missing": 0,
             "table": {
@@ -445,115 +449,116 @@
               "2026-11-21": 57,
               "2026-11-28": 57,
               "2026-12-05": 57,
-              "2026-12-12": 57
+              "2026-12-12": 57,
+              "2026-12-19": 57
             }
           },
           {
             "name": "mmwr_year",
-            "duplicates": 14701,
+            "duplicates": 14758,
             "info": [],
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2023.98062,
-            "sd": 1.404502,
+            "mean": 2023.988417,
+            "sd": 1.407372,
             "min": 2022,
             "max": 2026
           },
           {
             "name": "mmwr_week",
-            "duplicates": 14653,
+            "duplicates": 14710,
             "info": [],
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 26.317829,
-            "sd": 14.923558,
+            "mean": 26.409266,
+            "sd": 14.966958,
             "min": 1,
             "max": 53
           },
           {
             "name": "geography",
-            "duplicates": 14649,
+            "duplicates": 14706,
             "info": [],
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "string",
             "missing": 0,
             "table": {
-              "00": 258,
-              "01": 258,
-              "02": 258,
-              "04": 258,
-              "05": 258,
-              "06": 258,
-              "08": 258,
-              "09": 258,
-              "10": 258,
-              "11": 258,
-              "12": 258,
-              "13": 258,
-              "15": 258,
-              "16": 258,
-              "17": 258,
-              "18": 258,
-              "19": 258,
-              "20": 258,
-              "21": 258,
-              "22": 258,
-              "23": 258,
-              "24": 258,
-              "25": 258,
-              "26": 258,
-              "27": 258,
-              "28": 258,
-              "29": 258,
-              "30": 258,
-              "31": 258,
-              "32": 258,
-              "33": 258,
-              "34": 258,
-              "35": 258,
-              "36": 258,
-              "37": 258,
-              "38": 258,
-              "39": 258,
-              "40": 258,
-              "41": 258,
-              "42": 258,
-              "44": 258,
-              "45": 258,
-              "46": 258,
-              "47": 258,
-              "48": 258,
-              "49": 258,
-              "50": 258,
-              "51": 258,
-              "53": 258,
-              "54": 258,
-              "55": 258,
-              "56": 258,
-              "60": 258,
-              "66": 258,
-              "69": 258,
-              "72": 258,
-              "78": 258
+              "00": 259,
+              "01": 259,
+              "02": 259,
+              "04": 259,
+              "05": 259,
+              "06": 259,
+              "08": 259,
+              "09": 259,
+              "10": 259,
+              "11": 259,
+              "12": 259,
+              "13": 259,
+              "15": 259,
+              "16": 259,
+              "17": 259,
+              "18": 259,
+              "19": 259,
+              "20": 259,
+              "21": 259,
+              "22": 259,
+              "23": 259,
+              "24": 259,
+              "25": 259,
+              "26": 259,
+              "27": 259,
+              "28": 259,
+              "29": 259,
+              "30": 259,
+              "31": 259,
+              "32": 259,
+              "33": 259,
+              "34": 259,
+              "35": 259,
+              "36": 259,
+              "37": 259,
+              "38": 259,
+              "39": 259,
+              "40": 259,
+              "41": 259,
+              "42": 259,
+              "44": 259,
+              "45": 259,
+              "46": 259,
+              "47": 259,
+              "48": 259,
+              "49": 259,
+              "50": 259,
+              "51": 259,
+              "53": 259,
+              "54": 259,
+              "55": 259,
+              "56": 259,
+              "60": 259,
+              "66": 259,
+              "69": 259,
+              "72": 259,
+              "78": 259
             }
           },
           {
             "name": "anthrax",
-            "duplicates": 14704,
+            "duplicates": 14761,
             "info": [],
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.00884,
-            "sd": 0.093608,
+            "mean": 0.008941,
+            "sd": 0.094138,
             "min": 0,
             "max": 1
           },
           {
             "name": "arboviral_diseases_chikungunya_virus_disease",
-            "duplicates": 14541,
+            "duplicates": 14596,
             "info": {
               "id": "arboviral_diseases_chikungunya_virus_disease",
               "short_name": "Chikungunya cases",
@@ -569,17 +574,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.682579,
-            "sd": 18.185848,
+            "mean": 2.71774,
+            "sd": 18.470233,
             "min": 0,
             "max": 416
           },
           {
             "name": "arboviral_diseases_eastern_equine_encephalitis_virus_disease",
-            "duplicates": 14691,
+            "duplicates": 14748,
             "info": {
               "id": "arboviral_diseases_eastern_equine_encephalitis_virus_disease",
               "short_name": "EEE cases",
@@ -595,17 +600,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.068543,
-            "sd": 0.678163,
+            "mean": 0.06855,
+            "sd": 0.677139,
             "min": 0,
             "max": 19
           },
           {
             "name": "arboviral_diseases_jamestown_canyon_virus_disease",
-            "duplicates": 14685,
+            "duplicates": 14742,
             "info": {
               "id": "arboviral_diseases_jamestown_canyon_virus_disease",
               "short_name": "Jamestown Canyon cases",
@@ -621,17 +626,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.138039,
-            "sd": 1.038261,
+            "mean": 0.138319,
+            "sd": 1.03775,
             "min": 0,
             "max": 23
           },
           {
             "name": "arboviral_diseases_la_crosse_virus_disease",
-            "duplicates": 14649,
+            "duplicates": 14705,
             "info": {
               "id": "arboviral_diseases_la_crosse_virus_disease",
               "short_name": "La Crosse cases",
@@ -647,17 +652,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.496396,
-            "sd": 4.346191,
+            "mean": 0.504098,
+            "sd": 4.384733,
             "min": 0,
             "max": 106
           },
           {
             "name": "arboviral_diseases_powassan_virus_disease",
-            "duplicates": 14654,
+            "duplicates": 14711,
             "info": {
               "id": "arboviral_diseases_powassan_virus_disease",
               "short_name": "Powassan cases",
@@ -673,17 +678,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.619883,
-            "sd": 3.603496,
+            "mean": 0.62467,
+            "sd": 3.626545,
             "min": 0,
             "max": 59
           },
           {
             "name": "arboviral_diseases_st_louis_encephalitis_virus_disease",
-            "duplicates": 14686,
+            "duplicates": 14743,
             "info": {
               "id": "arboviral_diseases_st_louis_encephalitis_virus_disease",
               "short_name": "SLE cases",
@@ -699,17 +704,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.063783,
-            "sd": 0.786756,
+            "mean": 0.064215,
+            "sd": 0.786569,
             "min": 0,
             "max": 19
           },
           {
             "name": "arboviral_diseases_west_nile_virus_disease",
-            "duplicates": 14423,
+            "duplicates": 14478,
             "info": {
               "id": "arboviral_diseases_west_nile_virus_disease",
               "short_name": "West Nile cases",
@@ -725,17 +730,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 16.976064,
-            "sd": 117.903379,
+            "mean": 17.181603,
+            "sd": 118.936198,
             "min": 0,
             "max": 2360
           },
           {
             "name": "arboviral_diseases_western_equine_encephalitis_virus_disease",
-            "duplicates": 14703,
+            "duplicates": 14760,
             "info": {
               "id": "arboviral_diseases_western_equine_encephalitis_virus_disease",
               "short_name": "WEE cases",
@@ -751,17 +756,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.000952,
-            "sd": 0.034974,
+            "mean": 0.000948,
+            "sd": 0.034906,
             "min": 0,
             "max": 2
           },
           {
             "name": "babesiosis",
-            "duplicates": 14303,
+            "duplicates": 14360,
             "info": {
               "id": "babesiosis",
               "short_name": "Babesiosis cases",
@@ -777,17 +782,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 19.881613,
-            "sd": 158.125823,
+            "mean": 19.80485,
+            "sd": 157.825062,
             "min": 0,
             "max": 3219
           },
           {
             "name": "botulism_foodborne",
-            "duplicates": 14689,
+            "duplicates": 14746,
             "info": {
               "id": "botulism_foodborne",
               "short_name": "Foodborne botulism cases",
@@ -803,17 +808,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.184823,
-            "sd": 1.054504,
+            "mean": 0.185599,
+            "sd": 1.05702,
             "min": 0,
             "max": 19
           },
           {
             "name": "botulism_infant",
-            "duplicates": 14557,
+            "duplicates": 14613,
             "info": {
               "id": "botulism_infant",
               "short_name": "Infant botulism cases",
@@ -829,17 +834,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.71481,
-            "sd": 12.76645,
+            "mean": 2.725869,
+            "sd": 12.813751,
             "min": 0,
             "max": 195
           },
           {
             "name": "botulism_other_wound_unspecified",
-            "duplicates": 14686,
+            "duplicates": 14743,
             "info": {
               "id": "botulism_other_wound_unspecified",
               "short_name": "Other botulism cases",
@@ -855,17 +860,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.175575,
-            "sd": 1.009667,
+            "mean": 0.176116,
+            "sd": 1.010985,
             "min": 0,
             "max": 19
           },
           {
             "name": "brucellosis",
-            "duplicates": 14593,
+            "duplicates": 14650,
             "info": {
               "id": "brucellosis",
               "short_name": "Brucellosis cases",
@@ -881,17 +886,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 1.908065,
-            "sd": 9.471106,
+            "mean": 1.917767,
+            "sd": 9.517318,
             "min": 0,
             "max": 130
           },
           {
             "name": "campylobacteriosis",
-            "duplicates": 11927,
+            "duplicates": 11970,
             "info": {
               "id": "campylobacteriosis",
               "short_name": "Campylobacteriosis cases",
@@ -907,17 +912,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 1228.738542,
-            "sd": 5726.746779,
+            "mean": 1235.881596,
+            "sd": 5761.508745,
             "min": 0,
-            "max": 84966
+            "max": 87748
           },
           {
             "name": "candida_auris_clinical",
-            "duplicates": 13940,
+            "duplicates": 13992,
             "info": {
               "id": "candida_auris_clinical",
               "short_name": "C. auris clinical cases",
@@ -933,17 +938,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 73.852305,
-            "sd": 409.824483,
+            "mean": 74.622367,
+            "sd": 414.401537,
             "min": 0,
-            "max": 7619
+            "max": 7789
           },
           {
             "name": "carbapenemase_producing_carbapenem_resistant_enterobacteriaceae",
-            "duplicates": 14453,
+            "duplicates": 14510,
             "info": {
               "id": "carbapenemase_producing_carbapenem_resistant_enterobacteriaceae",
               "short_name": "CP-CRE cases",
@@ -959,17 +964,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 7.456276,
-            "sd": 79.474194,
+            "mean": 7.427488,
+            "sd": 79.321958,
             "min": 0,
             "max": 2401
           },
           {
             "name": "chancroid",
-            "duplicates": 14689,
+            "duplicates": 14746,
             "info": {
               "id": "chancroid",
               "short_name": "Chancroid cases",
@@ -985,17 +990,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.216374,
-            "sd": 1.123805,
+            "mean": 0.216894,
+            "sd": 1.125793,
             "min": 0,
             "max": 16
           },
           {
             "name": "chlamydia_trachomatis_infection",
-            "duplicates": 5996,
+            "duplicates": 6017,
             "info": {
               "id": "chlamydia_trachomatis_infection",
               "short_name": "Chlamydia cases",
@@ -1011,17 +1016,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 23011.466476,
-            "sd": 102263.664485,
+            "mean": 23084.308474,
+            "sd": 102534.161501,
             "min": 0,
             "max": 1483270
           },
           {
             "name": "cholera",
-            "duplicates": 14697,
+            "duplicates": 14754,
             "info": {
               "id": "cholera",
               "short_name": "Cholera cases",
@@ -1037,17 +1042,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.081599,
-            "sd": 0.499172,
+            "mean": 0.081826,
+            "sd": 0.499638,
             "min": 0,
             "max": 8
           },
           {
             "name": "coccidioidomycosis",
-            "duplicates": 14502,
+            "duplicates": 14559,
             "info": {
               "id": "coccidioidomycosis",
               "short_name": "Coccidioidomycosis cases",
@@ -1063,17 +1068,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 59.703386,
-            "sd": 727.715871,
+            "mean": 59.472871,
+            "sd": 726.318999,
             "min": 0,
             "max": 17577
           },
           {
             "name": "cryptosporidiosis",
-            "duplicates": 13706,
+            "duplicates": 13758,
             "info": {
               "id": "cryptosporidiosis",
               "short_name": "Cryptosporidiosis cases",
@@ -1089,17 +1094,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 179.263362,
-            "sd": 841.884491,
+            "mean": 180.297433,
+            "sd": 846.776447,
             "min": 0,
-            "max": 12306
+            "max": 12742
           },
           {
             "name": "cyclosporiasis",
-            "duplicates": 14019,
+            "duplicates": 14071,
             "info": {
               "id": "cyclosporiasis",
               "short_name": "Cyclosporiasis cases",
@@ -1115,17 +1120,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 127.52992,
-            "sd": 1307.832035,
+            "mean": 131.628328,
+            "sd": 1341.870443,
             "min": 0,
-            "max": 33667
+            "max": 33891
           },
           {
             "name": "dengue_virus_infections_dengue",
-            "duplicates": 14104,
+            "duplicates": 14158,
             "info": {
               "id": "dengue_virus_infections_dengue",
               "short_name": "Dengue cases",
@@ -1141,17 +1146,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 55.626819,
-            "sd": 364.83433,
+            "mean": 55.847863,
+            "sd": 365.305807,
             "min": 0,
             "max": 8265
           },
           {
             "name": "dengue_virus_infections_dengue_like_illness",
-            "duplicates": 14545,
+            "duplicates": 14602,
             "info": {
               "id": "dengue_virus_infections_dengue_like_illness",
               "short_name": "Dengue-like illness cases",
@@ -1167,17 +1172,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.301102,
-            "sd": 20.532203,
+            "mean": 2.292217,
+            "sd": 20.493021,
             "min": 0,
             "max": 417
           },
           {
             "name": "dengue_virus_infections_severe_dengue",
-            "duplicates": 14552,
+            "duplicates": 14609,
             "info": {
               "id": "dengue_virus_infections_severe_dengue",
               "short_name": "Severe dengue cases",
@@ -1193,17 +1198,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.061336,
-            "sd": 16.44461,
+            "mean": 2.061234,
+            "sd": 16.423328,
             "min": 0,
             "max": 360
           },
           {
             "name": "ehrlichiosis_and_anaplasmosis_anaplasma_phagocytophilum_infection",
-            "duplicates": 14237,
+            "duplicates": 14294,
             "info": {
               "id": "ehrlichiosis_and_anaplasmosis_anaplasma_phagocytophilum_infection",
               "short_name": "Anaplasmosis cases",
@@ -1219,17 +1224,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 34.468788,
-            "sd": 303.502997,
+            "mean": 34.335704,
+            "sd": 302.92402,
             "min": 0,
             "max": 6700
           },
           {
             "name": "ehrlichiosis_and_anaplasmosis_ehrlichia_chaffeensis_infection",
-            "duplicates": 14459,
+            "duplicates": 14516,
             "info": {
               "id": "ehrlichiosis_and_anaplasmosis_ehrlichia_chaffeensis_infection",
               "short_name": "E. chaffeensis cases",
@@ -1245,17 +1250,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 9.120699,
-            "sd": 78.442669,
+            "mean": 9.085484,
+            "sd": 78.293122,
             "min": 0,
             "max": 1779
           },
           {
             "name": "ehrlichiosis_and_anaplasmosis_ehrlichia_ewingii_infection",
-            "duplicates": 14685,
+            "duplicates": 14742,
             "info": {
               "id": "ehrlichiosis_and_anaplasmosis_ehrlichia_ewingii_infection",
               "short_name": "E. ewingii cases",
@@ -1271,17 +1276,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.115599,
-            "sd": 1.16918,
+            "mean": 0.115153,
+            "sd": 1.166943,
             "min": 0,
             "max": 23
           },
           {
             "name": "ehrlichiosis_and_anaplasmosis_undetermined_ehrlichiosis_anaplasmosis",
-            "duplicates": 14614,
+            "duplicates": 14671,
             "info": {
               "id": "ehrlichiosis_and_anaplasmosis_undetermined_ehrlichiosis_anaplasmosis",
               "short_name": "Undetermined ehrlichiosis",
@@ -1297,17 +1302,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.779274,
-            "sd": 7.219573,
+            "mean": 0.776265,
+            "sd": 7.205784,
             "min": 0,
             "max": 143
           },
           {
             "name": "giardiasis",
-            "duplicates": 13464,
+            "duplicates": 13516,
             "info": {
               "id": "giardiasis",
               "short_name": "Giardiasis cases",
@@ -1323,17 +1328,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 228.897185,
-            "sd": 1065.232386,
+            "mean": 230.021473,
+            "sd": 1070.421603,
             "min": 0,
             "max": 15155
           },
           {
             "name": "gonorrhea",
-            "duplicates": 8269,
+            "duplicates": 8303,
             "info": {
               "id": "gonorrhea",
               "short_name": "Gonorrhea cases",
@@ -1349,17 +1354,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 8253.263974,
-            "sd": 37049.24177,
+            "mean": 8276.575899,
+            "sd": 37129.404803,
             "min": 0,
             "max": 567711
           },
           {
             "name": "haemophilus_influenzae_invasive_disease_age_5_years_non_b_serotype",
-            "duplicates": 14602,
+            "duplicates": 14658,
             "info": {
               "id": "haemophilus_influenzae_invasive_disease_age_5_years_non_b_serotype",
               "short_name": "H. flu <5y non-b",
@@ -1375,17 +1380,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 1.75969,
-            "sd": 7.995344,
+            "mean": 1.769288,
+            "sd": 8.04323,
             "min": 0,
-            "max": 119
+            "max": 121
           },
           {
             "name": "haemophilus_influenzae_invasive_disease_age_5_years_nontypeable",
-            "duplicates": 14558,
+            "duplicates": 14615,
             "info": {
               "id": "haemophilus_influenzae_invasive_disease_age_5_years_nontypeable",
               "short_name": "H. flu <5y nontypeable",
@@ -1401,17 +1406,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.69169,
-            "sd": 12.567517,
+            "mean": 2.699722,
+            "sd": 12.594479,
             "min": 0,
             "max": 182
           },
           {
             "name": "haemophilus_influenzae_invasive_disease_age_5_years_serotype_b",
-            "duplicates": 14672,
+            "duplicates": 14729,
             "info": {
               "id": "haemophilus_influenzae_invasive_disease_age_5_years_serotype_b",
               "short_name": "H. flu <5y type b",
@@ -1427,17 +1432,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.422957,
-            "sd": 2.087368,
+            "mean": 0.42593,
+            "sd": 2.103889,
             "min": 0,
             "max": 34
           },
           {
             "name": "haemophilus_influenzae_invasive_disease_age_5_years_unknown_serotype",
-            "duplicates": 14540,
+            "duplicates": 14597,
             "info": {
               "id": "haemophilus_influenzae_invasive_disease_age_5_years_unknown_serotype",
               "short_name": "H. flu <5y unknown",
@@ -1453,17 +1458,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 3.572147,
-            "sd": 16.101138,
+            "mean": 3.580709,
+            "sd": 16.126369,
             "min": 0,
             "max": 365
           },
           {
             "name": "haemophilus_influenzae_invasive_disease_all_ages_all_serotypes",
-            "duplicates": 14054,
+            "duplicates": 14108,
             "info": {
               "id": "haemophilus_influenzae_invasive_disease_all_ages_all_serotypes",
               "short_name": "H. flu all ages",
@@ -1479,17 +1484,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 95.76513,
-            "sd": 423.406207,
+            "mean": 96.159317,
+            "sd": 425.102611,
             "min": 0,
             "max": 6220
           },
           {
             "name": "hansens_disease",
-            "duplicates": 14659,
+            "duplicates": 14716,
             "info": {
               "id": "hansens_disease",
               "short_name": "Hansen's disease cases",
@@ -1505,17 +1510,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.405005,
-            "sd": 2.796751,
+            "mean": 0.403441,
+            "sd": 2.791459,
             "min": 0,
             "max": 55
           },
           {
             "name": "hantavirus_infection_non_hantavirus_pulmonary_syndrome",
-            "duplicates": 14699,
+            "duplicates": 14755,
             "info": {
               "id": "hantavirus_infection_non_hantavirus_pulmonary_syndrome",
               "short_name": "Hantavirus non-HPS cases",
@@ -1531,17 +1536,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.035768,
-            "sd": 0.288883,
+            "mean": 0.036578,
+            "sd": 0.294952,
             "min": 0,
-            "max": 6
+            "max": 7
           },
           {
             "name": "hantavirus_pulmonary_syndrome",
-            "duplicates": 14673,
+            "duplicates": 14730,
             "info": {
               "id": "hantavirus_pulmonary_syndrome",
               "short_name": "HPS cases",
@@ -1557,17 +1562,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.330069,
-            "sd": 2.002682,
+            "mean": 0.330692,
+            "sd": 2.002295,
             "min": 0,
             "max": 38
           },
           {
             "name": "hemolytic_uremic_syndrome_post_diarrheal",
-            "duplicates": 14533,
+            "duplicates": 14590,
             "info": {
               "id": "hemolytic_uremic_syndrome_post_diarrheal",
               "short_name": "HUS cases",
@@ -1583,17 +1588,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 3.584931,
-            "sd": 17.739673,
+            "mean": 3.601707,
+            "sd": 17.807302,
             "min": 0,
             "max": 271
           },
           {
             "name": "hepatitis_b_perinatal_infection",
-            "duplicates": 14691,
+            "duplicates": 14748,
             "info": {
               "id": "hepatitis_b_perinatal_infection",
               "short_name": "Hep B perinatal cases",
@@ -1609,17 +1614,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.069495,
-            "sd": 0.558144,
+            "mean": 0.069227,
+            "sd": 0.557082,
             "min": 0,
             "max": 14
           },
           {
             "name": "hepatitis_c_acute_confirmed",
-            "duplicates": 14052,
+            "duplicates": 14106,
             "info": {
               "id": "hepatitis_c_acute_confirmed",
               "short_name": "Hep C acute confirmed",
@@ -1635,17 +1640,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 63.162587,
-            "sd": 299.751262,
+            "mean": 63.373163,
+            "sd": 300.606038,
             "min": 0,
             "max": 4134
           },
           {
             "name": "hepatitis_c_acute_probable",
-            "duplicates": 14417,
+            "duplicates": 14472,
             "info": {
               "id": "hepatitis_c_acute_probable",
               "short_name": "Hep C acute probable",
@@ -1661,17 +1666,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 9.178839,
-            "sd": 44.047565,
+            "mean": 9.179571,
+            "sd": 44.02297,
             "min": 0,
             "max": 767
           },
           {
             "name": "hepatitis_c_perinatal_infection",
-            "duplicates": 14613,
+            "duplicates": 14670,
             "info": {
               "id": "hepatitis_c_perinatal_infection",
               "short_name": "Hep C perinatal cases",
@@ -1687,17 +1692,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 1.058208,
-            "sd": 8.022724,
+            "mean": 1.054122,
+            "sd": 8.007489,
             "min": 0,
             "max": 196
           },
           {
             "name": "hepatitis_a_acute",
-            "duplicates": 14426,
+            "duplicates": 14483,
             "info": {
               "id": "hepatitis_a_acute",
               "short_name": "Hep A acute cases",
@@ -1713,17 +1718,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 13.135319,
-            "sd": 94.873677,
+            "mean": 13.084603,
+            "sd": 94.693838,
             "min": 0,
             "max": 2061
           },
           {
             "name": "hepatitis_b_acute",
-            "duplicates": 14454,
+            "duplicates": 14511,
             "info": {
               "id": "hepatitis_b_acute",
               "short_name": "Hep B acute cases",
@@ -1739,17 +1744,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 11.826601,
-            "sd": 87.960476,
+            "mean": 11.780939,
+            "sd": 87.793556,
             "min": 0,
             "max": 1877
           },
           {
             "name": "influenza_associated_pediatric_mortality",
-            "duplicates": 14606,
+            "duplicates": 14663,
             "info": {
               "id": "influenza_associated_pediatric_mortality",
               "short_name": "Pediatric flu deaths",
@@ -1765,17 +1770,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 3.950904,
-            "sd": 18.168213,
+            "mean": 3.958951,
+            "sd": 18.187404,
             "min": 0,
             "max": 287
           },
           {
             "name": "invasive_pneumococcal_disease_age_5_years_confirmed",
-            "duplicates": 14419,
+            "duplicates": 14475,
             "info": {
               "id": "invasive_pneumococcal_disease_age_5_years_confirmed",
               "short_name": "IPD <5y confirmed",
@@ -1791,17 +1796,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 12.893921,
-            "sd": 56.621444,
+            "mean": 12.925557,
+            "sd": 56.727857,
             "min": 0,
             "max": 931
           },
           {
             "name": "invasive_pneumococcal_disease_age_5_years_probable",
-            "duplicates": 14652,
+            "duplicates": 14709,
             "info": {
               "id": "invasive_pneumococcal_disease_age_5_years_probable",
               "short_name": "IPD <5y probable",
@@ -1817,17 +1822,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.743642,
-            "sd": 3.533697,
+            "mean": 0.746461,
+            "sd": 3.545588,
             "min": 0,
             "max": 57
           },
           {
             "name": "invasive_pneumococcal_disease_all_ages_confirmed",
-            "duplicates": 13378,
+            "duplicates": 13429,
             "info": {
               "id": "invasive_pneumococcal_disease_all_ages_confirmed",
               "short_name": "IPD all ages confirmed",
@@ -1843,17 +1848,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 316.431117,
-            "sd": 1352.719002,
+            "mean": 317.314232,
+            "sd": 1356.094889,
             "min": 0,
             "max": 19100
           },
           {
             "name": "invasive_pneumococcal_disease_all_ages_probable",
-            "duplicates": 14440,
+            "duplicates": 14496,
             "info": {
               "id": "invasive_pneumococcal_disease_all_ages_probable",
               "short_name": "IPD all ages probable",
@@ -1869,17 +1874,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 8.937712,
-            "sd": 39.6621,
+            "mean": 8.978934,
+            "sd": 39.861543,
             "min": 0,
             "max": 566
           },
           {
             "name": "legionellosis",
-            "duplicates": 13879,
+            "duplicates": 13932,
             "info": {
               "id": "legionellosis",
               "short_name": "Legionellosis cases",
@@ -1895,17 +1900,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 113.505848,
-            "sd": 544.911994,
+            "mean": 114.289643,
+            "sd": 548.976347,
             "min": 0,
-            "max": 8824
+            "max": 9021
           },
           {
             "name": "leptospirosis",
-            "duplicates": 14491,
+            "duplicates": 14547,
             "info": {
               "id": "leptospirosis",
               "short_name": "Leptospirosis cases",
@@ -1921,17 +1926,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 4.127839,
-            "sd": 23.948752,
+            "mean": 4.16162,
+            "sd": 24.169823,
             "min": 0,
-            "max": 360
+            "max": 367
           },
           {
             "name": "listeriosis_confirmed",
-            "duplicates": 14427,
+            "duplicates": 14483,
             "info": {
               "id": "listeriosis_confirmed",
               "short_name": "Listeriosis confirmed",
@@ -1947,17 +1952,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 11.605331,
-            "sd": 54.981044,
+            "mean": 11.667276,
+            "sd": 55.262339,
             "min": 0,
             "max": 815
           },
           {
             "name": "listeriosis_probable",
-            "duplicates": 14650,
+            "duplicates": 14707,
             "info": {
               "id": "listeriosis_probable",
               "short_name": "Listeriosis probable",
@@ -1973,17 +1978,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.859853,
-            "sd": 3.972039,
+            "mean": 0.86412,
+            "sd": 3.992095,
             "min": 0,
             "max": 56
           },
           {
             "name": "malaria",
-            "duplicates": 14272,
+            "duplicates": 14328,
             "info": {
               "id": "malaria",
               "short_name": "Malaria cases",
@@ -1999,17 +2004,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 25.576431,
-            "sd": 123.769893,
+            "mean": 25.64892,
+            "sd": 123.986348,
             "min": 0,
             "max": 2205
           },
           {
             "name": "measles_imported",
-            "duplicates": 14620,
+            "duplicates": 14677,
             "info": {
               "id": "measles_imported",
               "short_name": "Measles imported cases",
@@ -2025,17 +2030,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 1.093703,
-            "sd": 6.652653,
+            "mean": 1.101605,
+            "sd": 6.682158,
             "min": 0,
             "max": 154
           },
           {
             "name": "measles_indigenous",
-            "duplicates": 14356,
+            "duplicates": 14402,
             "info": {
               "id": "measles_indigenous",
               "short_name": "Measles indigenous cases",
@@ -2051,17 +2056,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 23.777914,
-            "sd": 198.722776,
+            "mean": 24.844476,
+            "sd": 212.110195,
             "min": 0,
-            "max": 7420
+            "max": 8557
           },
           {
             "name": "meningococcal_disease_all_serogroups",
-            "duplicates": 14471,
+            "duplicates": 14528,
             "info": {
               "id": "meningococcal_disease_all_serogroups",
               "short_name": "Meningococcal all",
@@ -2077,17 +2082,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 6.651571,
-            "sd": 29.984011,
+            "mean": 6.666802,
+            "sd": 30.029437,
             "min": 0,
             "max": 478
           },
           {
             "name": "meningococcal_disease_other_serogroups",
-            "duplicates": 14661,
+            "duplicates": 14718,
             "info": {
               "id": "meningococcal_disease_other_serogroups",
               "short_name": "Meningococcal other",
@@ -2103,17 +2108,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.548212,
-            "sd": 2.720636,
+            "mean": 0.550159,
+            "sd": 2.727243,
             "min": 0,
             "max": 46
           },
           {
             "name": "meningococcal_disease_serogroup_b",
-            "duplicates": 14662,
+            "duplicates": 14719,
             "info": {
               "id": "meningococcal_disease_serogroup_b",
               "short_name": "Meningococcal B",
@@ -2129,17 +2134,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.578811,
-            "sd": 2.76131,
+            "mean": 0.581183,
+            "sd": 2.770637,
             "min": 0,
             "max": 48
           },
           {
             "name": "meningococcal_disease_serogroups_acwy",
-            "duplicates": 14555,
+            "duplicates": 14611,
             "info": {
               "id": "meningococcal_disease_serogroups_acwy",
               "short_name": "Meningococcal ACWY",
@@ -2155,17 +2160,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.671019,
-            "sd": 13.146599,
+            "mean": 2.67764,
+            "sd": 13.163328,
             "min": 0,
             "max": 225
           },
           {
             "name": "meningococcal_disease_unknown_serogroup",
-            "duplicates": 14562,
+            "duplicates": 14619,
             "info": {
               "id": "meningococcal_disease_unknown_serogroup",
               "short_name": "Meningococcal unknown",
@@ -2181,17 +2186,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.853529,
-            "sd": 12.596045,
+            "mean": 2.85782,
+            "sd": 12.606663,
             "min": 0,
             "max": 163
           },
           {
             "name": "mumps",
-            "duplicates": 14494,
+            "duplicates": 14551,
             "info": {
               "id": "mumps",
               "short_name": "Mumps cases",
@@ -2207,17 +2212,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 5.936217,
-            "sd": 27.01895,
+            "mean": 5.945675,
+            "sd": 27.042917,
             "min": 0,
             "max": 430
           },
           {
             "name": "novel_influenza_a_virus_infections",
-            "duplicates": 14698,
+            "duplicates": 14755,
             "info": {
               "id": "novel_influenza_a_virus_infections",
               "short_name": "Novel flu A cases",
@@ -2233,17 +2238,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.044472,
-            "sd": 0.523693,
+            "mean": 0.0443,
+            "sd": 0.522689,
             "min": 0,
             "max": 14
           },
           {
             "name": "pertussis",
-            "duplicates": 13404,
+            "duplicates": 13456,
             "info": {
               "id": "pertussis",
               "short_name": "Pertussis cases",
@@ -2259,29 +2264,29 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 248.732762,
-            "sd": 1442.648346,
+            "mean": 249.727698,
+            "sd": 1444.753323,
             "min": 0,
             "max": 35493
           },
           {
             "name": "plague",
-            "duplicates": 14700,
+            "duplicates": 14757,
             "info": [],
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.031144,
-            "sd": 0.244315,
+            "mean": 0.031294,
+            "sd": 0.244648,
             "min": 0,
             "max": 5
           },
           {
             "name": "psittacosis",
-            "duplicates": 14690,
+            "duplicates": 14747,
             "info": {
               "id": "psittacosis",
               "short_name": "Psittacosis cases",
@@ -2297,17 +2302,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.108119,
-            "sd": 0.701971,
+            "mean": 0.108379,
+            "sd": 0.701991,
             "min": 0,
             "max": 17
           },
           {
             "name": "q_fever_acute",
-            "duplicates": 14577,
+            "duplicates": 14633,
             "info": {
               "id": "q_fever_acute",
               "short_name": "Q fever acute cases",
@@ -2323,17 +2328,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.283422,
-            "sd": 11.515897,
+            "mean": 2.29154,
+            "sd": 11.549025,
             "min": 0,
             "max": 150
           },
           {
             "name": "q_fever_chronic",
-            "duplicates": 14673,
+            "duplicates": 14730,
             "info": {
               "id": "q_fever_chronic",
               "short_name": "Q fever chronic cases",
@@ -2349,17 +2354,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.368557,
-            "sd": 1.85137,
+            "mean": 0.371334,
+            "sd": 1.865704,
             "min": 0,
             "max": 33
           },
           {
             "name": "q_fever_total",
-            "duplicates": 14558,
+            "duplicates": 14615,
             "info": {
               "id": "q_fever_total",
               "short_name": "Q fever total cases",
@@ -2375,17 +2380,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.651571,
-            "sd": 13.100721,
+            "mean": 2.662467,
+            "sd": 13.14601,
             "min": 0,
             "max": 183
           },
           {
             "name": "rabies_animal",
-            "duplicates": 14545,
+            "duplicates": 14602,
             "info": {
               "id": "rabies_animal",
               "short_name": "Animal rabies cases",
@@ -2401,29 +2406,29 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 3.716578,
-            "sd": 41.749637,
+            "mean": 3.702229,
+            "sd": 41.669594,
             "min": 0,
             "max": 1143
           },
           {
             "name": "rabies_human",
-            "duplicates": 14704,
+            "duplicates": 14761,
             "info": [],
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.005576,
-            "sd": 0.074466,
+            "mean": 0.005554,
+            "sd": 0.074323,
             "min": 0,
             "max": 1
           },
           {
             "name": "rubella",
-            "duplicates": 14686,
+            "duplicates": 14743,
             "info": {
               "id": "rubella",
               "short_name": "Rubella cases",
@@ -2439,29 +2444,29 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.159663,
-            "sd": 3.338962,
+            "mean": 0.159046,
+            "sd": 3.332524,
             "min": 0,
             "max": 266
           },
           {
             "name": "rubella_congenital_syndrome",
-            "duplicates": 14704,
+            "duplicates": 14761,
             "info": [],
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.002856,
-            "sd": 0.053367,
+            "mean": 0.002845,
+            "sd": 0.053264,
             "min": 0,
             "max": 1
           },
           {
             "name": "salmonella_paratyphi_infection",
-            "duplicates": 14595,
+            "duplicates": 14651,
             "info": {
               "id": "salmonella_paratyphi_infection",
               "short_name": "Paratyphoid cases",
@@ -2477,17 +2482,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 1.602883,
-            "sd": 8.740409,
+            "mean": 1.616474,
+            "sd": 8.810314,
             "min": 0,
             "max": 149
           },
           {
             "name": "salmonella_typhi_infection",
-            "duplicates": 14496,
+            "duplicates": 14552,
             "info": {
               "id": "salmonella_typhi_infection",
               "short_name": "Typhoid fever cases",
@@ -2503,17 +2508,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 5.470896,
-            "sd": 26.316965,
+            "mean": 5.482287,
+            "sd": 26.343618,
             "min": 0,
             "max": 424
           },
           {
             "name": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
-            "duplicates": 12400,
+            "duplicates": 12447,
             "info": {
               "id": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
               "short_name": "Salmonellosis cases",
@@ -2529,17 +2534,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 841.907453,
-            "sd": 4085.093988,
+            "mean": 847.935718,
+            "sd": 4116.352718,
             "min": 0,
-            "max": 67141
+            "max": 68498
           },
           {
             "name": "shiga_toxin_producing_escherichia_coli_stec",
-            "duplicates": 13502,
+            "duplicates": 13553,
             "info": {
               "id": "shiga_toxin_producing_escherichia_coli_stec",
               "short_name": "STEC cases",
@@ -2555,17 +2560,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 249.423569,
-            "sd": 1183.511054,
+            "mean": 251.107973,
+            "sd": 1192.212621,
             "min": 0,
-            "max": 19065
+            "max": 19544
           },
           {
             "name": "shigellosis",
-            "duplicates": 13355,
+            "duplicates": 13401,
             "info": {
               "id": "shigellosis",
               "short_name": "Shigellosis cases",
@@ -2581,17 +2586,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 288.515504,
-            "sd": 1355.023025,
+            "mean": 289.925557,
+            "sd": 1361.369419,
             "min": 0,
             "max": 20639
           },
           {
             "name": "streptococcal_toxic_shock_syndrome",
-            "duplicates": 14452,
+            "duplicates": 14509,
             "info": {
               "id": "streptococcal_toxic_shock_syndrome",
               "short_name": "Strep TSS cases",
@@ -2607,17 +2612,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 8.095675,
-            "sd": 39.196021,
+            "mean": 8.11495,
+            "sd": 39.241042,
             "min": 0,
             "max": 647
           },
           {
             "name": "syphilis_congenital",
-            "duplicates": 14227,
+            "duplicates": 14281,
             "info": {
               "id": "syphilis_congenital",
               "short_name": "Congenital syphilis cases",
@@ -2633,17 +2638,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 34.840337,
-            "sd": 169.134909,
+            "mean": 34.958342,
+            "sd": 169.538039,
             "min": 0,
             "max": 2573
           },
           {
             "name": "syphilis_primary_and_secondary",
-            "duplicates": 12871,
+            "duplicates": 12926,
             "info": {
               "id": "syphilis_primary_and_secondary",
               "short_name": "Syphilis P&S cases",
@@ -2659,17 +2664,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 545.474636,
-            "sd": 2606.380982,
+            "mean": 545.633272,
+            "sd": 2604.913757,
             "min": 0,
             "max": 44726
           },
           {
             "name": "tetanus",
-            "duplicates": 14667,
+            "duplicates": 14723,
             "info": {
               "id": "tetanus",
               "short_name": "Tetanus cases",
@@ -2685,17 +2690,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.46158,
-            "sd": 2.372298,
+            "mean": 0.465082,
+            "sd": 2.390152,
             "min": 0,
-            "max": 38
+            "max": 39
           },
           {
             "name": "toxic_shock_syndrome_other_than_streptococcal",
-            "duplicates": 14674,
+            "duplicates": 14731,
             "info": {
               "id": "toxic_shock_syndrome_other_than_streptococcal",
               "short_name": "TSS non-strep cases",
@@ -2711,17 +2716,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.502108,
-            "sd": 2.508773,
+            "mean": 0.504369,
+            "sd": 2.520939,
             "min": 0,
             "max": 31
           },
           {
             "name": "trichinellosis",
-            "duplicates": 14695,
+            "duplicates": 14752,
             "info": {
               "id": "trichinellosis",
               "short_name": "Trichinellosis cases",
@@ -2737,17 +2742,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.089895,
-            "sd": 0.5869,
+            "mean": 0.091038,
+            "sd": 0.594404,
             "min": 0,
             "max": 11
           },
           {
             "name": "tuberculosis",
-            "duplicates": 13823,
+            "duplicates": 13875,
             "info": {
               "id": "tuberculosis",
               "short_name": "TB cases",
@@ -2763,17 +2768,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 117.54114,
-            "sd": 561.236763,
+            "mean": 118.232879,
+            "sd": 564.623896,
             "min": 0,
             "max": 9671
           },
           {
             "name": "tularemia",
-            "duplicates": 14571,
+            "duplicates": 14628,
             "info": {
               "id": "tularemia",
               "short_name": "Tularemia cases",
@@ -2789,17 +2794,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 2.539304,
-            "sd": 13.469675,
+            "mean": 2.554291,
+            "sd": 13.530326,
             "min": 0,
             "max": 221
           },
           {
             "name": "vancomycin_intermediate_staphylococcus_aureus",
-            "duplicates": 14653,
+            "duplicates": 14710,
             "info": {
               "id": "vancomycin_intermediate_staphylococcus_aureus",
               "short_name": "VISA cases",
@@ -2815,17 +2820,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.684483,
-            "sd": 3.407574,
+            "mean": 0.685768,
+            "sd": 3.409953,
             "min": 0,
             "max": 55
           },
           {
             "name": "vancomycin_resistant_staphylococcus_aureus",
-            "duplicates": 14700,
+            "duplicates": 14757,
             "info": {
               "id": "vancomycin_resistant_staphylococcus_aureus",
               "short_name": "VRSA cases",
@@ -2841,17 +2846,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.026112,
-            "sd": 0.270501,
+            "mean": 0.026417,
+            "sd": 0.271694,
             "min": 0,
             "max": 5
           },
           {
             "name": "varicella_morbidity",
-            "duplicates": 14247,
+            "duplicates": 14304,
             "info": {
               "id": "varicella_morbidity",
               "short_name": "Varicella morbidity",
@@ -2867,17 +2872,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 31.918945,
-            "sd": 232.965304,
+            "mean": 31.795705,
+            "sd": 232.523526,
             "min": 0,
             "max": 5774
           },
           {
             "name": "vibriosis_any_species_of_the_family_vibrionaceae_other_than_toxigenic_vibrio_cholerae_o1_or_o139_confirmed",
-            "duplicates": 14355,
+            "duplicates": 14410,
             "info": {
               "id": "vibriosis_any_species_of_the_family_vibrionaceae_other_than_toxigenic_vibrio_cholerae_o1_or_o139_confirmed",
               "short_name": "Vibriosis confirmed",
@@ -2893,17 +2898,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 19.135319,
-            "sd": 98.847311,
+            "mean": 19.289575,
+            "sd": 99.644588,
             "min": 0,
-            "max": 1655
+            "max": 1684
           },
           {
             "name": "vibriosis_any_species_of_the_family_vibrionaceae_other_than_toxigenic_vibrio_cholerae_o1_or_o139_probable",
-            "duplicates": 14294,
+            "duplicates": 14349,
             "info": {
               "id": "vibriosis_any_species_of_the_family_vibrionaceae_other_than_toxigenic_vibrio_cholerae_o1_or_o139_probable",
               "short_name": "Vibriosis probable",
@@ -2919,17 +2924,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 28.792466,
-            "sd": 143.044409,
+            "mean": 29.050464,
+            "sd": 144.554284,
             "min": 0,
-            "max": 2642
+            "max": 2725
           },
           {
             "name": "zika_virus_disease_non_congenital",
-            "duplicates": 14674,
+            "duplicates": 14731,
             "info": {
               "id": "zika_virus_disease_non_congenital",
               "short_name": "Zika cases",
@@ -2945,17 +2950,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.324629,
-            "sd": 2.117979,
+            "mean": 0.32446,
+            "sd": 2.114969,
             "min": 0,
             "max": 32
           },
           {
             "name": "candida_auris_screening",
-            "duplicates": 14010,
+            "duplicates": 14058,
             "info": {
               "id": "candida_auris_screening",
               "short_name": "C. auris screening cases",
@@ -2971,17 +2976,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 54.844417,
-            "sd": 346.282813,
+            "mean": 55.797602,
+            "sd": 353.486667,
             "min": 0,
-            "max": 8373
+            "max": 8599
           },
           {
             "name": "carbapenemase_producing_organisms_cpo_total",
-            "duplicates": 13846,
+            "duplicates": 13893,
             "info": {
               "id": "carbapenemase_producing_organisms_cpo_total",
               "short_name": "CPO total cases",
@@ -2997,17 +3002,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 95.903373,
-            "sd": 560.141978,
+            "mean": 97.060489,
+            "sd": 567.313418,
             "min": 0,
-            "max": 11003
+            "max": 11275
           },
           {
             "name": "coccidioidomycosis_confirmed",
-            "duplicates": 14013,
+            "duplicates": 14066,
             "info": {
               "id": "coccidioidomycosis_confirmed",
               "short_name": "Coccidioidomycosis confirmed",
@@ -3023,17 +3028,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 294.634843,
-            "sd": 1792.26841,
+            "mean": 296.305561,
+            "sd": 1800.467527,
             "min": 0,
             "max": 25815
           },
           {
             "name": "coccidioidomycosis_probable",
-            "duplicates": 14511,
+            "duplicates": 14566,
             "info": {
               "id": "coccidioidomycosis_probable",
               "short_name": "Coccidioidomycosis probable",
@@ -3049,17 +3054,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 4.43982,
-            "sd": 24.140582,
+            "mean": 4.481203,
+            "sd": 24.371709,
             "min": 0,
             "max": 436
           },
           {
             "name": "coccidioidomycosis_total",
-            "duplicates": 14282,
+            "duplicates": 14339,
             "info": {
               "id": "coccidioidomycosis_total",
               "short_name": "Coccidioidomycosis total",
@@ -3075,17 +3080,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 147.97042,
-            "sd": 1260.624122,
+            "mean": 147.399106,
+            "sd": 1258.221433,
             "min": 0,
             "max": 26251
           },
           {
             "name": "melioidosis",
-            "duplicates": 14697,
+            "duplicates": 14754,
             "info": {
               "id": "melioidosis",
               "short_name": "Melioidosis cases",
@@ -3101,17 +3106,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.046512,
-            "sd": 0.378995,
+            "mean": 0.046874,
+            "sd": 0.379994,
             "min": 0,
             "max": 9
           },
           {
             "name": "hepatitis_a_confirmed",
-            "duplicates": 14408,
+            "duplicates": 14464,
             "info": {
               "id": "hepatitis_a_confirmed",
               "short_name": "Hep A confirmed cases",
@@ -3127,17 +3132,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 12.219502,
-            "sd": 73.230956,
+            "mean": 12.2658,
+            "sd": 73.317118,
             "min": 0,
             "max": 1596
           },
           {
             "name": "hepatitis_b_acute_2",
-            "duplicates": 14636,
+            "duplicates": 14693,
             "info": {
               "id": "hepatitis_b_acute_2",
               "short_name": "Hep B acute (alt)",
@@ -3153,17 +3158,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 1.054672,
-            "sd": 30.076905,
+            "mean": 1.050599,
+            "sd": 30.018852,
             "min": 0,
             "max": 1634
           },
           {
             "name": "hepatitis_b_perinatal_confirmed",
-            "duplicates": 14698,
+            "duplicates": 14755,
             "info": {
               "id": "hepatitis_b_perinatal_confirmed",
               "short_name": "Hep B perinatal confirmed",
@@ -3179,17 +3184,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.039712,
-            "sd": 0.341886,
+            "mean": 0.039829,
+            "sd": 0.341798,
             "min": 0,
             "max": 8
           },
           {
             "name": "hepatitis_c_perinatal_confirmed",
-            "duplicates": 14589,
+            "duplicates": 14646,
             "info": {
               "id": "hepatitis_c_perinatal_confirmed",
               "short_name": "Hep C perinatal confirmed",
@@ -3205,17 +3210,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 1.750306,
-            "sd": 10.413201,
+            "mean": 1.75845,
+            "sd": 10.433597,
             "min": 0,
             "max": 188
           },
           {
             "name": "varicella_disease",
-            "duplicates": 14093,
+            "duplicates": 14147,
             "info": {
               "id": "varicella_disease",
               "short_name": "Varicella disease",
@@ -3231,29 +3236,29 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 61.738406,
-            "sd": 350.470172,
+            "mean": 62.193999,
+            "sd": 352.352738,
             "min": 0,
             "max": 6112
           },
           {
             "name": "cronobacter_invasive_infection_infants_confirmed",
-            "duplicates": 14704,
+            "duplicates": 14761,
             "info": [],
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.002448,
-            "sd": 0.049418,
+            "mean": 0.002574,
+            "sd": 0.050671,
             "min": 0,
             "max": 1
           },
           {
             "name": "hepatitis_b_acute_confirmed",
-            "duplicates": 14358,
+            "duplicates": 14414,
             "info": {
               "id": "hepatitis_b_acute_confirmed",
               "short_name": "Hep B acute confirmed",
@@ -3269,17 +3274,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 19.430709,
-            "sd": 117.27165,
+            "mean": 19.591005,
+            "sd": 117.958949,
             "min": 0,
             "max": 2373
           },
           {
             "name": "hepatitis_b_acute_probable",
-            "duplicates": 14534,
+            "duplicates": 14591,
             "info": {
               "id": "hepatitis_b_acute_probable",
               "short_name": "Hep B acute probable",
@@ -3295,17 +3300,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 3.308174,
-            "sd": 19.481828,
+            "mean": 3.333062,
+            "sd": 19.585651,
             "min": 0,
             "max": 327
           },
           {
             "name": "hepatitis_b_chronic_confirmed",
-            "duplicates": 13637,
+            "duplicates": 13688,
             "info": {
               "id": "hepatitis_b_chronic_confirmed",
               "short_name": "Hep B chronic confirmed",
@@ -3321,17 +3326,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 183.928669,
-            "sd": 1108.60425,
+            "mean": 185.171984,
+            "sd": 1113.0955,
             "min": 0,
             "max": 18988
           },
           {
             "name": "hepatitis_b_chronic_probable",
-            "duplicates": 13623,
+            "duplicates": 13672,
             "info": {
               "id": "hepatitis_b_chronic_probable",
               "short_name": "Hep B chronic probable",
@@ -3347,17 +3352,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 152.46226,
-            "sd": 881.015986,
+            "mean": 153.409199,
+            "sd": 884.395765,
             "min": 0,
             "max": 15514
           },
           {
             "name": "hepatitis_c_chronic_confirmed",
-            "duplicates": 12601,
+            "duplicates": 12649,
             "info": {
               "id": "hepatitis_c_chronic_confirmed",
               "short_name": "Hep C chronic confirmed",
@@ -3373,17 +3378,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 599.982796,
-            "sd": 3508.838525,
+            "mean": 603.098489,
+            "sd": 3517.627293,
             "min": 0,
             "max": 65875
           },
           {
             "name": "hepatitis_c_chronic_probable",
-            "duplicates": 12853,
+            "duplicates": 12901,
             "info": {
               "id": "hepatitis_c_chronic_probable",
               "short_name": "Hep C chronic probable",
@@ -3399,17 +3404,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 468.546172,
-            "sd": 2658.416524,
+            "mean": 470.928402,
+            "sd": 2665.729724,
             "min": 0,
             "max": 46107
           },
           {
             "name": "mpox",
-            "duplicates": 14308,
+            "duplicates": 14363,
             "info": {
               "id": "mpox",
               "short_name": "Mpox cases",
@@ -3425,17 +3430,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 21.25595,
-            "sd": 135.973881,
+            "mean": 21.427081,
+            "sd": 136.684164,
             "min": 0,
             "max": 2613
           },
           {
             "name": "coccidioidomycosis_total_2",
-            "duplicates": 14295,
+            "duplicates": 14347,
             "info": {
               "id": "coccidioidomycosis_total_2",
               "short_name": "Coccidioidomycosis total (alt)",
@@ -3451,17 +3456,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 151.104651,
-            "sd": 1316.660235,
+            "mean": 153.388065,
+            "sd": 1330.612668,
             "min": 0,
             "max": 23932
           },
           {
             "name": "leprosy_hansens_disease",
-            "duplicates": 14644,
+            "duplicates": 14701,
             "info": {
               "id": "leprosy_hansens_disease",
               "short_name": "Leprosy cases",
@@ -3477,17 +3482,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.462124,
-            "sd": 3.706537,
+            "mean": 0.46901,
+            "sd": 3.744775,
             "min": 0,
             "max": 72
           },
           {
             "name": "novel_influenza_a_virus_infections_confirmed",
-            "duplicates": 14700,
+            "duplicates": 14757,
             "info": {
               "id": "novel_influenza_a_virus_infections_confirmed",
               "short_name": "Novel flu A confirmed",
@@ -3503,17 +3508,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.034,
-            "sd": 0.31434,
+            "mean": 0.034952,
+            "sd": 0.322355,
             "min": 0,
             "max": 8
           },
           {
             "name": "novel_influenza_a_virus_infections_total",
-            "duplicates": 14700,
+            "duplicates": 14757,
             "info": {
               "id": "novel_influenza_a_virus_infections_total",
               "short_name": "Novel flu A total",
@@ -3529,17 +3534,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.034,
-            "sd": 0.31434,
+            "mean": 0.034952,
+            "sd": 0.322355,
             "min": 0,
             "max": 8
           },
           {
             "name": "salmonella_paratyphi_infection_2",
-            "duplicates": 14651,
+            "duplicates": 14708,
             "info": {
               "id": "salmonella_paratyphi_infection_2",
               "short_name": "Paratyphoid cases (alt)",
@@ -3555,17 +3560,17 @@
                 }
               ]
             },
-            "time_range": [0, 257],
+            "time_range": [0, 258],
             "type": "integer",
             "missing": 0,
-            "mean": 0.401537,
-            "sd": 4.021144,
+            "mean": 0.399986,
+            "sd": 4.01345,
             "min": 0,
             "max": 107
           }
         ]
       },
-      "sha512": "ace05c0c0c16a67b3dbbe67c67db5e4a9ddf661374db8bab084843b081bfc4baca653e2c5abc84de062bb1fe36f0e96e3797ece88e1b92d8a56959307b3f933a"
+      "sha512": "64a790610ce0be21b0cbb1eaa0df8e0fd6bd64828a5895b8605e23cfb7854e95d7a973c91484adcd383fa12d2e9c7c05b15248f65645401c83a796468d388272"
     }
   ],
   "measure_info": {
@@ -5298,7 +5303,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-12",
+          "added_levels": "2026-12-19",
           "dropped_levels": []
         },
         "mmwr_year": {
