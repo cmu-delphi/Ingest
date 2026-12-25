@@ -4,11 +4,11 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-18 18:22:56",
+      "last_run": "2026-12-25 18:13:17",
       "frequency": 0,
-      "run_time": 85.344,
+      "run_time": 77.086,
       "last_status": {
-        "log": ["", "⠙ processing source nssp (./data/nssp/ingest.R)\r── downloading resource <https://data.cdc.gov/resource/rdmq-nq56> ──────────────", "⠙ processing source nssp (./data/nssp/ingest.R)\rℹ metadata: <https://data.cdc.gov/api/views/rdmq-nq56>", "✔ metadata: <https://data.cdc.gov/api/views/rdmq-nq56> [517ms]", "", "⠙ processing source nssp (./data/nssp/ingest.R)\rℹ data: <https://data.cdc.gov/api/v3/views/rdmq-nq56/export.csv>", "✔ data: <https://data.cdc.gov/api/v3/views/rdmq-nq56/export.csv> [33.9s]", "", "⠙ processing source nssp (./data/nssp/ingest.R)\rℹ compressing data", "✔ compressing data [42.5s]", "", "⠙ processing source nssp (./data/nssp/ingest.R)\r"],
+        "log": ["", "⠙ processing source nssp (./data/nssp/ingest.R)\r── downloading resource <https://data.cdc.gov/resource/rdmq-nq56> ──────────────", "⠙ processing source nssp (./data/nssp/ingest.R)\rℹ metadata: <https://data.cdc.gov/api/views/rdmq-nq56>", "✔ metadata: <https://data.cdc.gov/api/views/rdmq-nq56> [670ms]", "", "⠙ processing source nssp (./data/nssp/ingest.R)\rℹ data: <https://data.cdc.gov/api/v3/views/rdmq-nq56/export.csv>", "✔ data: <https://data.cdc.gov/api/v3/views/rdmq-nq56/export.csv> [33.5s]", "", "⠙ processing source nssp (./data/nssp/ingest.R)\rℹ compressing data", "✔ compressing data [34.5s]", "", "⠙ processing source nssp (./data/nssp/ingest.R)\r"],
         "success": true
       }
     }
@@ -17,10 +17,10 @@
   "check_results": {
     "data/nssp/standard/data.csv.gz": []
   },
-  "raw_state": "1797441376:702460",
+  "raw_state": "1798045505:705653",
   "standard_state": {
     "./data/nssp/measure_info.json": "93463a21ae4eabc46c68e0cf3d9d290d",
-    "./data/nssp/standard/data.csv.gz": "468e65b2a67eac11dfefb568cd95e669"
+    "./data/nssp/standard/data.csv.gz": "b028b8f4e2b5c2872c2c5c388329af27"
   },
   "type": "source"
 }

@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 236082,
+      "bytes": 240798,
       "encoding": "windows-1252",
-      "md5": "2fc94c55af0a4ba47b9724ff6a6fe3a6",
+      "md5": "094d34330441592b6260a292d1520d40",
       "format": "parquet",
       "name": "enteric_diseases",
       "filename": "enteric_diseases.parquet",
       "versions": {
         "hash": [
+          "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
           "5a85f41619d558f3911c5b7390f1acab04556f83",
@@ -70,6 +71,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -80,6 +82,7 @@
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Fri Dec 18 19:01:10 2026 +0000",
           "Tue Dec 15 18:54:13 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
           "Fri Dec 4 18:47:37 2026 +0000",
@@ -138,6 +141,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "add epic to enterics bundle",
           "scheduled data build",
           "scheduled data build",
@@ -158,78 +162,78 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-18 18:57:14.770881",
-      "last_modified": "2026-12-18 18:57:14.770881",
+      "created": "2026-12-25 18:36:50.10335",
+      "last_modified": "2026-12-25 18:36:50.10335",
       "vintage": {},
-      "row_count": 217605,
+      "row_count": 218125,
       "entity_count": 52,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 217553,
+            "duplicates": 218073,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "Alabama": 4185,
-              "Alaska": 4170,
-              "Arizona": 4185,
-              "Arkansas": 4185,
-              "California": 4185,
-              "Colorado": 4185,
-              "Connecticut": 4185,
-              "Delaware": 4185,
-              "District of Columbia": 4185,
-              "Florida": 4185,
-              "Georgia": 4185,
-              "Hawaii": 4185,
-              "Idaho": 4185,
-              "Illinois": 4185,
-              "Indiana": 4185,
-              "Iowa": 4185,
-              "Kansas": 4185,
-              "Kentucky": 4185,
-              "Louisiana": 4185,
-              "Maine": 4185,
-              "Maryland": 4185,
-              "Massachusetts": 4185,
-              "Michigan": 4185,
-              "Minnesota": 4185,
-              "Mississippi": 4185,
-              "Missouri": 4185,
-              "Montana": 4185,
-              "Nebraska": 4185,
-              "Nevada": 4185,
-              "New Hampshire": 4185,
-              "New Jersey": 4185,
-              "New Mexico": 4185,
-              "New York": 4185,
-              "North Carolina": 4185,
-              "North Dakota": 4185,
-              "Ohio": 4185,
-              "Oklahoma": 4185,
-              "Oregon": 4185,
-              "Pennsylvania": 4185,
-              "Rhode Island": 4185,
-              "South Carolina": 4185,
-              "South Dakota": 4185,
-              "Tennessee": 4185,
-              "Texas": 4185,
-              "United States": 4185,
-              "Utah": 4185,
-              "Vermont": 4185,
-              "Virginia": 4185,
-              "Washington": 4185,
-              "West Virginia": 4185,
-              "Wisconsin": 4185,
-              "Wyoming": 4185
+              "Alabama": 4195,
+              "Alaska": 4180,
+              "Arizona": 4195,
+              "Arkansas": 4195,
+              "California": 4195,
+              "Colorado": 4195,
+              "Connecticut": 4195,
+              "Delaware": 4195,
+              "District of Columbia": 4195,
+              "Florida": 4195,
+              "Georgia": 4195,
+              "Hawaii": 4195,
+              "Idaho": 4195,
+              "Illinois": 4195,
+              "Indiana": 4195,
+              "Iowa": 4195,
+              "Kansas": 4195,
+              "Kentucky": 4195,
+              "Louisiana": 4195,
+              "Maine": 4195,
+              "Maryland": 4195,
+              "Massachusetts": 4195,
+              "Michigan": 4195,
+              "Minnesota": 4195,
+              "Mississippi": 4195,
+              "Missouri": 4195,
+              "Montana": 4195,
+              "Nebraska": 4195,
+              "Nevada": 4195,
+              "New Hampshire": 4195,
+              "New Jersey": 4195,
+              "New Mexico": 4195,
+              "New York": 4195,
+              "North Carolina": 4195,
+              "North Dakota": 4195,
+              "Ohio": 4195,
+              "Oklahoma": 4195,
+              "Oregon": 4195,
+              "Pennsylvania": 4195,
+              "Rhode Island": 4195,
+              "South Carolina": 4195,
+              "South Dakota": 4195,
+              "Tennessee": 4195,
+              "Texas": 4195,
+              "United States": 4195,
+              "Utah": 4195,
+              "Vermont": 4195,
+              "Virginia": 4195,
+              "Washington": 4195,
+              "West Virginia": 4195,
+              "Wisconsin": 4195,
+              "Wyoming": 4195
             }
           },
           {
             "name": "date",
-            "duplicates": 217249,
+            "duplicates": 217768,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -590,18 +594,19 @@
               "2026-11-28": 520,
               "2026-11-30": 780,
               "2026-12-05": 520,
-              "2026-12-12": 520
+              "2026-12-12": 520,
+              "2026-12-19": 520
             }
           },
           {
             "name": "measure",
-            "duplicates": 217580,
+            "duplicates": 218100,
             "info": {
               "levels": {
                 "campylobacteriosis": {
                   "id": "campylobacteriosis",
                   "name": "campylobacteriosis",
-                  "duplicates": 11927,
+                  "duplicates": 11970,
                   "info": {
                     "id": "campylobacteriosis",
                     "short_name": "Campylobacteriosis cases",
@@ -624,19 +629,19 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 1228.738542,
-                  "sd": 5726.746779,
+                  "mean": 1235.881596,
+                  "sd": 5761.508745,
                   "min": 0,
-                  "max": 84966
+                  "max": 87748
                 },
                 "cholera": {
                   "id": "cholera",
                   "name": "cholera",
-                  "duplicates": 14697,
+                  "duplicates": 14754,
                   "info": {
                     "id": "cholera",
                     "short_name": "Cholera cases",
@@ -659,19 +664,19 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 0.081599,
-                  "sd": 0.499172,
+                  "mean": 0.081826,
+                  "sd": 0.499638,
                   "min": 0,
                   "max": 8
                 },
                 "giardiasis": {
                   "id": "giardiasis",
                   "name": "giardiasis",
-                  "duplicates": 13464,
+                  "duplicates": 13516,
                   "info": {
                     "id": "giardiasis",
                     "short_name": "Giardiasis cases",
@@ -694,19 +699,19 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 228.897185,
-                  "sd": 1065.232386,
+                  "mean": 230.021473,
+                  "sd": 1070.421603,
                   "min": 0,
                   "max": 15155
                 },
                 "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection": {
                   "id": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
                   "name": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
-                  "duplicates": 12400,
+                  "duplicates": 12447,
                   "info": {
                     "id": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
                     "short_name": "Salmonellosis cases",
@@ -729,19 +734,19 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 841.907453,
-                  "sd": 4085.093988,
+                  "mean": 847.935718,
+                  "sd": 4116.352718,
                   "min": 0,
-                  "max": 67141
+                  "max": 68498
                 },
                 "cyclosporiasis": {
                   "id": "cyclosporiasis",
                   "name": "cyclosporiasis",
-                  "duplicates": 14019,
+                  "duplicates": 14071,
                   "info": {
                     "id": "cyclosporiasis",
                     "short_name": "Cyclosporiasis cases",
@@ -764,19 +769,19 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 127.52992,
-                  "sd": 1307.832035,
+                  "mean": 131.628328,
+                  "sd": 1341.870443,
                   "min": 0,
-                  "max": 33667
+                  "max": 33891
                 },
                 "salmonella_typhi_infection": {
                   "id": "salmonella_typhi_infection",
                   "name": "salmonella_typhi_infection",
-                  "duplicates": 14496,
+                  "duplicates": 14552,
                   "info": {
                     "id": "salmonella_typhi_infection",
                     "short_name": "Typhoid fever cases",
@@ -799,19 +804,19 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 5.470896,
-                  "sd": 26.316965,
+                  "mean": 5.482287,
+                  "sd": 26.343618,
                   "min": 0,
                   "max": 424
                 },
                 "salmonella_paratyphi_infection": {
                   "id": "salmonella_paratyphi_infection",
                   "name": "salmonella_paratyphi_infection",
-                  "duplicates": 14595,
+                  "duplicates": 14651,
                   "info": {
                     "id": "salmonella_paratyphi_infection",
                     "short_name": "Paratyphoid cases",
@@ -834,19 +839,19 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 1.602883,
-                  "sd": 8.740409,
+                  "mean": 1.616474,
+                  "sd": 8.810314,
                   "min": 0,
                   "max": 149
                 },
                 "shiga_toxin_producing_escherichia_coli_stec": {
                   "id": "shiga_toxin_producing_escherichia_coli_stec",
                   "name": "shiga_toxin_producing_escherichia_coli_stec",
-                  "duplicates": 13502,
+                  "duplicates": 13553,
                   "info": {
                     "id": "shiga_toxin_producing_escherichia_coli_stec",
                     "short_name": "STEC cases",
@@ -869,19 +874,19 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 249.423569,
-                  "sd": 1183.511054,
+                  "mean": 251.107973,
+                  "sd": 1192.212621,
                   "min": 0,
-                  "max": 19065
+                  "max": 19544
                 },
                 "shigellosis": {
                   "id": "shigellosis",
                   "name": "shigellosis",
-                  "duplicates": 13355,
+                  "duplicates": 13401,
                   "info": {
                     "id": "shigellosis",
                     "short_name": "Shigellosis cases",
@@ -904,19 +909,19 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 288.515504,
-                  "sd": 1355.023025,
+                  "mean": 289.925557,
+                  "sd": 1361.369419,
                   "min": 0,
                   "max": 20639
                 },
                 "salmonella_paratyphi_infection_2": {
                   "id": "salmonella_paratyphi_infection_2",
                   "name": "salmonella_paratyphi_infection_2",
-                  "duplicates": 14651,
+                  "duplicates": 14708,
                   "info": {
                     "id": "salmonella_paratyphi_infection_2",
                     "short_name": "Paratyphoid cases (alt)",
@@ -939,12 +944,12 @@
                   },
                   "time_range": [
                     0,
-                    257
+                    258
                   ],
                   "type": "integer",
                   "missing": 0,
-                  "mean": 0.401537,
-                  "sd": 4.021144,
+                  "mean": 0.399986,
+                  "sd": 4.01345,
                   "min": 0,
                   "max": 107
                 },
@@ -1555,21 +1560,21 @@
               "beam_outbreak_isolates_shigella": 5563,
               "beam_outbreak_isolates_stec": 5563,
               "beam_outbreak_isolates_vibrio": 5563,
-              "campylobacteriosis": 13416,
-              "cholera": 13416,
-              "cyclosporiasis": 13416,
-              "giardiasis": 13416,
-              "salmonella_paratyphi_infection": 13416,
-              "salmonella_paratyphi_infection_2": 13416,
-              "salmonella_typhi_infection": 13416,
-              "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection": 13416,
-              "shiga_toxin_producing_escherichia_coli_stec": 13416,
-              "shigellosis": 13416
+              "campylobacteriosis": 13468,
+              "cholera": 13468,
+              "cyclosporiasis": 13468,
+              "giardiasis": 13468,
+              "salmonella_paratyphi_infection": 13468,
+              "salmonella_paratyphi_infection_2": 13468,
+              "salmonella_typhi_infection": 13468,
+              "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection": 13468,
+              "shiga_toxin_producing_escherichia_coli_stec": 13468,
+              "shigellosis": 13468
             }
           },
           {
             "name": "value",
-            "duplicates": 212710,
+            "duplicates": 213208,
             "info": {
               "measure_column": "measure",
               "short_name": "Value",
@@ -1579,26 +1584,26 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 207.65983,
-            "sd": 1972.433886,
+            "mean": 209.393871,
+            "sd": 1987.82455,
             "min": 0,
-            "max": 84966
+            "max": 87748
           },
           {
             "name": "source",
-            "duplicates": 217603,
+            "duplicates": 218123,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
               "CDC BEAM Dashboard": 83445,
-              "CDC NNDSS": 134160
+              "CDC NNDSS": 134680
             }
           }
         ]
       },
-      "sha512": "cae679b7b1715811d2103f68153126827a53dd02212c9cc783792b25591791b7b4d90a7fd1f078cf02d878ac73813302b5ec3539679033708c04d7692115a683"
+      "sha512": "8cb7f10fcfd5d29e6a1b62ca15381730abc52988e05ef5d207aa26cdc9d71e40b1f53c375d0d9b7b34fb98beced6034ea26beee7e21f3715bb5f2b7f3d54167b"
     },
     {
       "bytes": 2477104,
@@ -1667,8 +1672,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-18 18:57:22.23492",
-      "last_modified": "2026-12-18 18:57:22.23492",
+      "created": "2026-12-25 18:08:38.901872",
+      "last_modified": "2026-12-25 18:08:38.901872",
       "vintage": {},
       "row_count": 481899,
       "entity_count": 51,
@@ -2008,109 +2013,13 @@
             "info": {
               "levels": {
                 "epic_n_ed_diarrhea": {
-                  "id": "epic_n_ed_diarrhea",
-                  "name": "epic_n_ed_diarrhea",
-                  "duplicates": 79313,
-                  "info": {
-                    "id": "epic_n_ed_diarrhea",
-                    "short_name": "Diarrhea ED Encounters (Weekly)",
-                    "long_name": "All-Cause Diarrhea Emergency Room (ER) Encounters (Weekly)",
-                    "short_description": "Number of ED encounters with all-cause diarrhea diagnoses, weekly.",
-                    "long_description": "Number of emergency department encounters with all-cause diarrhea ICD-10-CM codes (A00-A09, R19.7), weekly. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5. Named with an 'ed_' prefix to distinguish it from epic_n_all_diarrhea, which covers all encounter types (not ED-specific) in the same file.",
-                    "measure_type": "Count",
-                    "unit": "encounters",
-                    "time_resolution": "Week",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_diarrhea",
-                      "data_dir": "/data/epic_diarrhea/standard",
-                      "file": "data_weekly.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    230
-                  ],
-                  "type": "integer",
-                  "missing": 0,
-                  "mean": 279.215233,
-                  "sd": 1501.445697,
-                  "min": 5,
-                  "max": 38243
+                  "id": "epic_n_ed_diarrhea"
                 },
                 "epic_pct_ed_diarrhea": {
-                  "id": "epic_pct_ed_diarrhea",
-                  "name": "epic_pct_ed_diarrhea",
-                  "duplicates": 28643,
-                  "info": {
-                    "id": "epic_pct_ed_diarrhea",
-                    "short_name": "Diarrhea ED Encounters (%, Weekly)",
-                    "long_name": "All-Cause Diarrhea Emergency Room (ER) Encounters (%, Weekly)",
-                    "short_description": "Percentage of ED encounters attributable to all-cause diarrhea, weekly.",
-                    "long_description": "Percentage of emergency department encounters attributable to all-cause diarrhea ICD-10-CM codes (A00-A09, R19.7), calculated as epic_n_ed_diarrhea divided by epic_n_ed_encounters_weekly for the same geography, age, and week.",
-                    "measure_type": "Percent",
-                    "unit": "%",
-                    "time_resolution": "Week",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_diarrhea",
-                      "data_dir": "/data/epic_diarrhea/standard",
-                      "file": "data_weekly.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    230
-                  ],
-                  "type": "float",
-                  "missing": 0,
-                  "mean": 2.810923,
-                  "sd": 4.132017,
-                  "min": 0.160979,
-                  "max": 100
+                  "id": "epic_pct_ed_diarrhea"
                 },
                 "epic_n_ed_encounters_weekly": {
-                  "id": "epic_n_ed_encounters_weekly",
-                  "name": "epic_n_ed_encounters_weekly",
-                  "duplicates": 59205,
-                  "info": {
-                    "id": "epic_n_ed_encounters_weekly",
-                    "short_name": "All-Cause ED Encounters (Weekly)",
-                    "long_name": "Total Weekly Emergency Department Encounters (All Causes)",
-                    "short_description": "Total number of weekly emergency department encounters for any cause.",
-                    "long_description": "Total count of weekly emergency department encounters for any cause, used as the denominator for epic_pct_ed_diarrhea. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5. Distinct from epic_n_encounters_total_weekly, which counts encounters of any type (not just ED).",
-                    "measure_type": "Count",
-                    "unit": "encounters",
-                    "time_resolution": "Week",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_diarrhea",
-                      "data_dir": "/data/epic_diarrhea/standard",
-                      "file": "data_weekly.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    230
-                  ],
-                  "type": "integer",
-                  "missing": 0,
-                  "mean": 14346.40883,
-                  "sd": 76902.041773,
-                  "min": 5,
-                  "max": 1586973
+                  "id": "epic_n_ed_encounters_weekly"
                 },
                 "epic_n_all_diarrhea": {
                   "id": "epic_n_all_diarrhea",
@@ -2347,8 +2256,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-18 18:57:18.941903",
-      "last_modified": "2026-12-18 18:57:18.941903",
+      "created": "2026-12-25 18:36:53.6804",
+      "last_modified": "2026-12-25 18:36:53.6804",
       "vintage": {},
       "row_count": 1142032,
       "entity_count": 52,
@@ -3655,8 +3564,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-18 18:57:21.168915",
-      "last_modified": "2026-12-18 18:57:21.168915",
+      "created": "2026-12-25 18:36:55.499422",
+      "last_modified": "2026-12-25 18:36:55.499422",
       "vintage": {},
       "row_count": 1144329,
       "entity_count": 52,
@@ -3958,7 +3867,7 @@
         "campylobacteriosis": {
           "id": "campylobacteriosis",
           "name": "campylobacteriosis",
-          "duplicates": 11927,
+          "duplicates": 11970,
           "info": {
             "id": "campylobacteriosis",
             "short_name": "Campylobacteriosis cases",
@@ -3981,19 +3890,19 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 1228.738542,
-          "sd": 5726.746779,
+          "mean": 1235.881596,
+          "sd": 5761.508745,
           "min": 0,
-          "max": 84966
+          "max": 87748
         },
         "cholera": {
           "id": "cholera",
           "name": "cholera",
-          "duplicates": 14697,
+          "duplicates": 14754,
           "info": {
             "id": "cholera",
             "short_name": "Cholera cases",
@@ -4016,19 +3925,19 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 0.081599,
-          "sd": 0.499172,
+          "mean": 0.081826,
+          "sd": 0.499638,
           "min": 0,
           "max": 8
         },
         "giardiasis": {
           "id": "giardiasis",
           "name": "giardiasis",
-          "duplicates": 13464,
+          "duplicates": 13516,
           "info": {
             "id": "giardiasis",
             "short_name": "Giardiasis cases",
@@ -4051,19 +3960,19 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 228.897185,
-          "sd": 1065.232386,
+          "mean": 230.021473,
+          "sd": 1070.421603,
           "min": 0,
           "max": 15155
         },
         "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection": {
           "id": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
           "name": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
-          "duplicates": 12400,
+          "duplicates": 12447,
           "info": {
             "id": "salmonellosis_excluding_salmonella_typhi_infection_and_salmonella_paratyphi_infection",
             "short_name": "Salmonellosis cases",
@@ -4086,19 +3995,19 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 841.907453,
-          "sd": 4085.093988,
+          "mean": 847.935718,
+          "sd": 4116.352718,
           "min": 0,
-          "max": 67141
+          "max": 68498
         },
         "cyclosporiasis": {
           "id": "cyclosporiasis",
           "name": "cyclosporiasis",
-          "duplicates": 14019,
+          "duplicates": 14071,
           "info": {
             "id": "cyclosporiasis",
             "short_name": "Cyclosporiasis cases",
@@ -4121,19 +4030,19 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 127.52992,
-          "sd": 1307.832035,
+          "mean": 131.628328,
+          "sd": 1341.870443,
           "min": 0,
-          "max": 33667
+          "max": 33891
         },
         "salmonella_typhi_infection": {
           "id": "salmonella_typhi_infection",
           "name": "salmonella_typhi_infection",
-          "duplicates": 14496,
+          "duplicates": 14552,
           "info": {
             "id": "salmonella_typhi_infection",
             "short_name": "Typhoid fever cases",
@@ -4156,19 +4065,19 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 5.470896,
-          "sd": 26.316965,
+          "mean": 5.482287,
+          "sd": 26.343618,
           "min": 0,
           "max": 424
         },
         "salmonella_paratyphi_infection": {
           "id": "salmonella_paratyphi_infection",
           "name": "salmonella_paratyphi_infection",
-          "duplicates": 14595,
+          "duplicates": 14651,
           "info": {
             "id": "salmonella_paratyphi_infection",
             "short_name": "Paratyphoid cases",
@@ -4191,19 +4100,19 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 1.602883,
-          "sd": 8.740409,
+          "mean": 1.616474,
+          "sd": 8.810314,
           "min": 0,
           "max": 149
         },
         "shiga_toxin_producing_escherichia_coli_stec": {
           "id": "shiga_toxin_producing_escherichia_coli_stec",
           "name": "shiga_toxin_producing_escherichia_coli_stec",
-          "duplicates": 13502,
+          "duplicates": 13553,
           "info": {
             "id": "shiga_toxin_producing_escherichia_coli_stec",
             "short_name": "STEC cases",
@@ -4226,19 +4135,19 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 249.423569,
-          "sd": 1183.511054,
+          "mean": 251.107973,
+          "sd": 1192.212621,
           "min": 0,
-          "max": 19065
+          "max": 19544
         },
         "shigellosis": {
           "id": "shigellosis",
           "name": "shigellosis",
-          "duplicates": 13355,
+          "duplicates": 13401,
           "info": {
             "id": "shigellosis",
             "short_name": "Shigellosis cases",
@@ -4261,19 +4170,19 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 288.515504,
-          "sd": 1355.023025,
+          "mean": 289.925557,
+          "sd": 1361.369419,
           "min": 0,
           "max": 20639
         },
         "salmonella_paratyphi_infection_2": {
           "id": "salmonella_paratyphi_infection_2",
           "name": "salmonella_paratyphi_infection_2",
-          "duplicates": 14651,
+          "duplicates": 14708,
           "info": {
             "id": "salmonella_paratyphi_infection_2",
             "short_name": "Paratyphoid cases (alt)",
@@ -4296,12 +4205,12 @@
           },
           "time_range": [
             0,
-            257
+            258
           ],
           "type": "integer",
           "missing": 0,
-          "mean": 0.401537,
-          "sd": 4.021144,
+          "mean": 0.399986,
+          "sd": 4.01345,
           "min": 0,
           "max": 107
         },
@@ -4902,109 +4811,13 @@
     "bundle_enteric_diseases/dist/epic_diarrhea.parquet|measure": {
       "levels": {
         "epic_n_ed_diarrhea": {
-          "id": "epic_n_ed_diarrhea",
-          "name": "epic_n_ed_diarrhea",
-          "duplicates": 79313,
-          "info": {
-            "id": "epic_n_ed_diarrhea",
-            "short_name": "Diarrhea ED Encounters (Weekly)",
-            "long_name": "All-Cause Diarrhea Emergency Room (ER) Encounters (Weekly)",
-            "short_description": "Number of ED encounters with all-cause diarrhea diagnoses, weekly.",
-            "long_description": "Number of emergency department encounters with all-cause diarrhea ICD-10-CM codes (A00-A09, R19.7), weekly. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5. Named with an 'ed_' prefix to distinguish it from epic_n_all_diarrhea, which covers all encounter types (not ED-specific) in the same file.",
-            "measure_type": "Count",
-            "unit": "encounters",
-            "time_resolution": "Week",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_diarrhea",
-              "data_dir": "/data/epic_diarrhea/standard",
-              "file": "data_weekly.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            230
-          ],
-          "type": "integer",
-          "missing": 0,
-          "mean": 279.215233,
-          "sd": 1501.445697,
-          "min": 5,
-          "max": 38243
+          "id": "epic_n_ed_diarrhea"
         },
         "epic_pct_ed_diarrhea": {
-          "id": "epic_pct_ed_diarrhea",
-          "name": "epic_pct_ed_diarrhea",
-          "duplicates": 28643,
-          "info": {
-            "id": "epic_pct_ed_diarrhea",
-            "short_name": "Diarrhea ED Encounters (%, Weekly)",
-            "long_name": "All-Cause Diarrhea Emergency Room (ER) Encounters (%, Weekly)",
-            "short_description": "Percentage of ED encounters attributable to all-cause diarrhea, weekly.",
-            "long_description": "Percentage of emergency department encounters attributable to all-cause diarrhea ICD-10-CM codes (A00-A09, R19.7), calculated as epic_n_ed_diarrhea divided by epic_n_ed_encounters_weekly for the same geography, age, and week.",
-            "measure_type": "Percent",
-            "unit": "%",
-            "time_resolution": "Week",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_diarrhea",
-              "data_dir": "/data/epic_diarrhea/standard",
-              "file": "data_weekly.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            230
-          ],
-          "type": "float",
-          "missing": 0,
-          "mean": 2.810923,
-          "sd": 4.132017,
-          "min": 0.160979,
-          "max": 100
+          "id": "epic_pct_ed_diarrhea"
         },
         "epic_n_ed_encounters_weekly": {
-          "id": "epic_n_ed_encounters_weekly",
-          "name": "epic_n_ed_encounters_weekly",
-          "duplicates": 59205,
-          "info": {
-            "id": "epic_n_ed_encounters_weekly",
-            "short_name": "All-Cause ED Encounters (Weekly)",
-            "long_name": "Total Weekly Emergency Department Encounters (All Causes)",
-            "short_description": "Total number of weekly emergency department encounters for any cause.",
-            "long_description": "Total count of weekly emergency department encounters for any cause, used as the denominator for epic_pct_ed_diarrhea. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5. Distinct from epic_n_encounters_total_weekly, which counts encounters of any type (not just ED).",
-            "measure_type": "Count",
-            "unit": "encounters",
-            "time_resolution": "Week",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_diarrhea",
-              "data_dir": "/data/epic_diarrhea/standard",
-              "file": "data_weekly.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            230
-          ],
-          "type": "integer",
-          "missing": 0,
-          "mean": 14346.40883,
-          "sd": 76902.041773,
-          "min": 5,
-          "max": 1586973
+          "id": "epic_n_ed_encounters_weekly"
         },
         "epic_n_all_diarrhea": {
           "id": "epic_n_all_diarrhea",
@@ -5370,7 +5183,7 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-12",
+          "added_levels": "2026-12-19",
           "dropped_levels": []
         },
         "measure": {

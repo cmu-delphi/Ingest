@@ -5,12 +5,12 @@
     {
       "path": "build.R",
       "manual": false,
-      "last_run": "2026-12-22 18:49:46",
+      "last_run": "2026-12-25 18:38:15",
       "frequency": 0,
-      "run_time": 10.589,
+      "run_time": 1.429,
       "last_status": {
-        "log": [],
-        "success": true
+        "log": "'../epic_injury/standard/monthly_injury.csv.gz' does not exist in current working directory ('/home/runner/work/Ingest/Ingest/data/bundle_youth_wellbeing').",
+        "success": false
       }
     }
   ],
@@ -113,11 +113,11 @@
     "./data/wisqars/standard/datapackage.json": "bd77432123a4ec8e6ba8c170afe193c3",
     "./data/nhtsa_crash/standard/datapackage.json": "00c40331dc43eb108e31d883fd2b5cb2",
     "./data/yrbss/standard/datapackage.json": "2357817c6fb067632cbb7fd28cba6fa0",
-    "./data/epic_injury/standard/datapackage.json": "b691d5870dfd578c1419bf7dfd79e6ac",
-    "./data/epic_chronic/standard/datapackage.json": "f859537f86b2117c38ca5c2a8d32e7d9",
+    "./data/epic_injury/standard/datapackage.json": "e5861dfc2d78989bc33d8afe89dffc1d",
+    "./data/epic_chronic/standard/datapackage.json": "317facced25202a1af7b099c411d7f81",
     "./data/medicaid_quality/standard/datapackage.json": "b794f3fbfcbe4790e2dd0f898664fd7f",
-    "./data/county_health_rankings/standard/datapackage.json": "2fa35b1bc5b104728ed91616d8a2c946",
-    "./data/noaa_heat_risk/standard/datapackage.json": "8a33410ef0e9e2977a931e9ad020485e",
+    "./data/county_health_rankings/standard/datapackage.json": "7160a967d3107f7def0d1ba2556d76d7",
+    "./data/noaa_heat_risk/standard/datapackage.json": "639a04ba519af8739aca9629bcddd893",
     "./data/neiss/standard/datapackage.json": "09fa55387afb10610c2109875c8e12d1",
     "./data/bundle_childhood_immunizations/dist/datapackage.json": "2851e3385c0d74d328dd2b42e45228d5"
   },
@@ -128,14 +128,14 @@
     "./data/yrbss/standard/data_age_sex.csv.gz": "7cc09e67789eeeee3e1eda832f05e53e",
     "./data/yrbss/standard/data_age_ethnicity.csv.gz": "87aea7236da2c5af2c37c9df76e8b1a0",
     "./data/epic_injury/standard/yearly_injury.csv.gz": "56b0d3ad4d44cbd247cccdc2112a36bc",
-    "./data/epic_injury/standard/monthly_injury.csv.gz": "63fdf0a891041c881f3eb44a7a7603bd",
-    "./data/epic_chronic/standard/state_year.csv.gz": "e410c6222b57ba30f57d45979e136827",
-    "./data/epic_chronic/standard/county_year.csv.gz": "75ccc87e61929d7d16cca9bb3ab9247c",
+    "./data/epic_injury/standard/monthly_injury.csv.gz": null,
+    "./data/epic_chronic/standard/state_year.csv.gz": null,
+    "./data/epic_chronic/standard/county_year.csv.gz": null,
     "./data/medicaid_quality/standard/data.csv.gz": "ce542e2aca1fc9844eea45f0150e9feb",
-    "./data/county_health_rankings/standard/data_state.csv.gz": "1469d75da0154fa7c014054bffe9cf0d",
+    "./data/county_health_rankings/standard/data_state.csv.gz": null,
     "./data/county_health_rankings/standard/data_county.csv.gz": "2d9c453be1f44dc9e58c6d9ddff484b9",
-    "./data/noaa_heat_risk/standard/data_state.csv.gz": "62beb3e5012396c552a8ab46079f4a94",
-    "./data/noaa_heat_risk/standard/data_county.csv.gz": "a21999825fb595f5e129312f586a8e1d",
+    "./data/noaa_heat_risk/standard/data_state.csv.gz": "ceb475f8548ddf8cd58cf28350ef23ae",
+    "./data/noaa_heat_risk/standard/data_county.csv.gz": "ff75837556350b37cfe05c1724a97f96",
     "./data/neiss/standard/data_agegroup_product.csv.gz": "5231656039925fe0c7a6e107ca76f49e",
     "./data/neiss/standard/data_infant_product.csv.gz": "c02dfe3e34289914fbeb1ba38d01d28e",
     "./data/neiss/standard/data_agegroup_diagnosis.csv.gz": "3c17be21bfc61ed307ff0ab03da4ba35",

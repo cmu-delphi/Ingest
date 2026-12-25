@@ -11,6 +11,7 @@
       "filename": "covid_ed_visits_by_county.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -199,6 +200,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -305,6 +307,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -452,6 +455,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -609,8 +613,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:52.894472",
-      "last_modified": "2026-12-24 07:12:52.894472",
+      "created": "2026-12-25 18:08:38.949873",
+      "last_modified": "2026-12-25 18:08:38.949873",
       "vintage": {},
       "row_count": 691020,
       "entity_count": 0,
@@ -626,7 +630,7 @@
                   "source_id": "percent_visits_covid",
                   "id": "CDC NSSP",
                   "name": "percent_visits_covid",
-                  "duplicates": 701475,
+                  "duplicates": 704668,
                   "info": {
                     "full_name": "Percent of Emergency department visits coded as being caused by covid",
                     "measure": "percent",
@@ -651,12 +655,12 @@
                   },
                   "time_range": [
                     0,
-                    219
+                    220
                   ],
                   "type": "float",
-                  "missing": 3302,
-                  "mean": 1.083515,
-                  "sd": 1.179314,
+                  "missing": 3441,
+                  "mean": 1.085688,
+                  "sd": 1.179585,
                   "min": 0,
                   "max": 100
                 }
@@ -986,14 +990,15 @@
       "sha512": "845c82e996d22d5c9931fd72282b48666f7b5ab17bb5ecca5a508ca775cb9933ac538b0dd2572ef89fd6eb17cba33e53d351542632bc450b8a09f3d9d859eddb"
     },
     {
-      "bytes": 952276,
+      "bytes": 963668,
       "encoding": "windows-1252",
-      "md5": "0d8c320902a8174119efb74f5a51c521",
+      "md5": "fbb0e6bf253c3b4704d7465b40185427",
       "format": "parquet",
       "name": "covid_overall_trends",
       "filename": "covid_overall_trends.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "6f61ae2026190ca27695e508135f6de0b844f100",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -1289,6 +1294,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -1464,6 +1470,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Tue Dec 22 18:50:38 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -1699,6 +1706,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled data build",
           "scheduled daily data update",
@@ -1944,78 +1952,78 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:51.678484",
-      "last_modified": "2026-12-24 07:12:51.678484",
+      "created": "2026-12-25 18:38:09.376253",
+      "last_modified": "2026-12-25 18:38:09.376253",
       "vintage": {},
-      "row_count": 30011,
+      "row_count": 30075,
       "entity_count": 52,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 29959,
+            "duplicates": 30023,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "Alabama": 561,
-              "Alaska": 383,
-              "Arizona": 561,
-              "Arkansas": 561,
-              "California": 665,
-              "Colorado": 665,
-              "Connecticut": 665,
-              "Delaware": 561,
-              "District of Columbia": 384,
+              "Alabama": 562,
+              "Alaska": 384,
+              "Arizona": 562,
+              "Arkansas": 562,
+              "California": 667,
+              "Colorado": 667,
+              "Connecticut": 667,
+              "Delaware": 562,
+              "District of Columbia": 385,
               "Florida": 559,
-              "Georgia": 665,
-              "Hawaii": 561,
-              "Idaho": 561,
-              "Illinois": 561,
-              "Indiana": 561,
-              "Iowa": 561,
-              "Kansas": 561,
-              "Kentucky": 560,
-              "Louisiana": 561,
-              "Maine": 561,
-              "Maryland": 665,
-              "Massachusetts": 561,
-              "Michigan": 665,
-              "Minnesota": 665,
-              "Mississippi": 561,
-              "Missouri": 560,
-              "Montana": 554,
-              "Nebraska": 561,
-              "Nevada": 561,
-              "New Hampshire": 561,
-              "New Jersey": 561,
-              "New Mexico": 665,
-              "New York": 665,
-              "North Carolina": 665,
-              "North Dakota": 381,
-              "Ohio": 561,
-              "Oklahoma": 560,
-              "Oregon": 665,
-              "Pennsylvania": 561,
-              "Rhode Island": 561,
+              "Georgia": 667,
+              "Hawaii": 562,
+              "Idaho": 562,
+              "Illinois": 562,
+              "Indiana": 562,
+              "Iowa": 562,
+              "Kansas": 562,
+              "Kentucky": 561,
+              "Louisiana": 562,
+              "Maine": 562,
+              "Maryland": 667,
+              "Massachusetts": 562,
+              "Michigan": 667,
+              "Minnesota": 667,
+              "Mississippi": 562,
+              "Missouri": 561,
+              "Montana": 555,
+              "Nebraska": 562,
+              "Nevada": 562,
+              "New Hampshire": 562,
+              "New Jersey": 562,
+              "New Mexico": 667,
+              "New York": 667,
+              "North Carolina": 667,
+              "North Dakota": 382,
+              "Ohio": 562,
+              "Oklahoma": 561,
+              "Oregon": 667,
+              "Pennsylvania": 562,
+              "Rhode Island": 562,
               "South Carolina": 559,
-              "South Dakota": 554,
-              "Tennessee": 665,
-              "Texas": 561,
-              "United States": 665,
-              "Utah": 665,
-              "Vermont": 545,
-              "Virginia": 561,
-              "Washington": 624,
-              "West Virginia": 561,
-              "Wisconsin": 561,
+              "South Dakota": 555,
+              "Tennessee": 667,
+              "Texas": 562,
+              "United States": 667,
+              "Utah": 667,
+              "Vermont": 546,
+              "Virginia": 562,
+              "Washington": 626,
+              "West Virginia": 562,
+              "Wisconsin": 562,
               "Wyoming": 453
             }
           },
           {
             "name": "date",
-            "duplicates": 29907,
+            "duplicates": 29970,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -2124,12 +2132,13 @@
               "2026-11-21": 168,
               "2026-11-28": 166,
               "2026-12-05": 115,
-              "2026-12-12": 115
+              "2026-12-12": 115,
+              "2026-12-19": 64
             }
           },
           {
             "name": "value",
-            "duplicates": 10833,
+            "duplicates": 10897,
             "info": {
               "measure_column": "source",
               "short_name": "Value",
@@ -2139,14 +2148,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 35.113721,
-            "sd": 391.751001,
+            "mean": 35.043065,
+            "sd": 391.336934,
             "min": 0,
             "max": 18839
           },
           {
             "name": "value_smooth",
-            "duplicates": 8634,
+            "duplicates": 8690,
             "info": {
               "measure_column": "source",
               "short_name": "Smoothed value",
@@ -2156,14 +2165,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 30.640136,
-            "sd": 353.638038,
+            "mean": 30.578302,
+            "sd": 353.264092,
             "min": 0,
             "max": 17961
           },
           {
             "name": "value_scale",
-            "duplicates": 5890,
+            "duplicates": 5927,
             "info": {
               "measure_column": "source",
               "short_name": "Scaled value (0–100)",
@@ -2173,14 +2182,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 25.470022,
-            "sd": 22.904514,
+            "mean": 25.554606,
+            "sd": 22.982454,
             "min": 0,
             "max": 100
           },
           {
             "name": "value_smooth_scale",
-            "duplicates": 2957,
+            "duplicates": 2972,
             "info": {
               "measure_column": "source",
               "short_name": "Smoothed scaled value (0–100)",
@@ -2190,14 +2199,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 27.849882,
-            "sd": 24.510218,
+            "mean": 27.892125,
+            "sd": 24.532747,
             "min": 0,
             "max": 100
           },
           {
             "name": "source",
-            "duplicates": 30004,
+            "duplicates": 30068,
             "info": {
               "short_name": "Data source",
               "levels": {
@@ -2241,7 +2250,7 @@
                   "source_id": "percent_visits_covid",
                   "id": "CDC NSSP",
                   "name": "percent_visits_covid",
-                  "duplicates": 701475,
+                  "duplicates": 704668,
                   "info": {
                     "full_name": "Percent of Emergency department visits coded as being caused by covid",
                     "measure": "percent",
@@ -2266,12 +2275,12 @@
                   },
                   "time_range": [
                     0,
-                    219
+                    220
                   ],
                   "type": "float",
-                  "missing": 3302,
-                  "mean": 1.083515,
-                  "sd": 1.179314,
+                  "missing": 3441,
+                  "mean": 1.085688,
+                  "sd": 1.179585,
                   "min": 0,
                   "max": 100
                 },
@@ -2279,7 +2288,7 @@
                   "source_id": "rate_covid",
                   "id": "CDC RespNET",
                   "name": "rate_covid",
-                  "duplicates": 41746,
+                  "duplicates": 41851,
                   "info": {
                     "id": "rate_covid",
                     "short_name": "Number of laboratory confirmed cases of COVID-19 per 100,000 people",
@@ -2305,13 +2314,13 @@
                     }
                   },
                   "time_range": [
-                    406,
-                    407
+                    407,
+                    408
                   ],
                   "type": "float",
                   "missing": 86,
-                  "mean": 4.785411,
-                  "sd": 9.96415,
+                  "mean": 4.7813,
+                  "sd": 9.954596,
                   "min": 0,
                   "max": 189.2
                 },
@@ -2480,9 +2489,9 @@
             "missing": 0,
             "table": {
               "CDC NHSN": 4368,
-              "CDC NSSP": 5300,
+              "CDC NSSP": 5349,
               "CDC NWSS": 5293,
-              "CDC RespNET": 1519,
+              "CDC RespNET": 1534,
               "Delphi Doctor Claims": 4641,
               "Delphi Hospital Claims": 3690,
               "Epic Cosmos, ED": 5200
@@ -2490,7 +2499,7 @@
           },
           {
             "name": "suppressed_flag",
-            "duplicates": 30009,
+            "duplicates": 30073,
             "info": {
               "short_name": "Suppressed flag",
               "short_description": "Equals 1 when the underlying Epic Cosmos count was suppressed (small cell) and imputed; 0 otherwise. Non-Epic sources are 0.",
@@ -2501,14 +2510,14 @@
             "time_range": [-1, -1],
             "type": "integer",
             "missing": 0,
-            "mean": 0.023158,
-            "sd": 0.150408,
+            "mean": 0.023109,
+            "sd": 0.150252,
             "min": 0,
             "max": 1
           }
         ]
       },
-      "sha512": "1bfd763941a50700a82404cb191235bead4a9d74d23bb342e7ebff22b4ea49512980e9c47d16112caf2f95c095fedf7f6af97ab564bb43267a5027bbc5a91e44"
+      "sha512": "6292e0782478da1414b767ec8ded2f47200133c0520a8035742d56c6744b6fdbdb073396a555e72501d0679ae06e41a9fe9c578f77be21588e98fb9b5768f3d9"
     },
     {
       "bytes": 1496114,
@@ -2519,6 +2528,7 @@
       "filename": "covid_trends_by_age.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
@@ -2730,6 +2740,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -2845,6 +2856,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Tue Dec 15 18:54:13 2026 +0000",
@@ -3008,6 +3020,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -3181,8 +3194,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:55.460446",
-      "last_modified": "2026-12-24 07:12:55.460446",
+      "created": "2026-12-25 18:08:38.958873",
+      "last_modified": "2026-12-25 18:08:38.958873",
       "vintage": {},
       "row_count": 142327,
       "entity_count": 53,
@@ -3686,7 +3699,7 @@
                   "source_id": "rate_covid",
                   "id": "CDC RSV-NET (Hospitalization)",
                   "name": "rate_covid",
-                  "duplicates": 41746,
+                  "duplicates": 41851,
                   "info": {
                     "id": "rate_covid",
                     "short_name": "Number of laboratory confirmed cases of COVID-19 per 100,000 people",
@@ -3712,13 +3725,13 @@
                     }
                   },
                   "time_range": [
-                    406,
-                    407
+                    407,
+                    408
                   ],
                   "type": "float",
                   "missing": 86,
-                  "mean": 4.785411,
-                  "sd": 9.96415,
+                  "mean": 4.7813,
+                  "sd": 9.954596,
                   "min": 0,
                   "max": 189.2
                 }
@@ -3832,6 +3845,7 @@
       "filename": "flu_ed_visits_by_county.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -4020,6 +4034,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -4126,6 +4141,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -4273,6 +4289,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -4430,8 +4447,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:52.650474",
-      "last_modified": "2026-12-24 07:12:52.650474",
+      "created": "2026-12-25 18:08:38.960873",
+      "last_modified": "2026-12-25 18:08:38.960873",
       "vintage": {},
       "row_count": 691020,
       "entity_count": 0,
@@ -4447,7 +4464,7 @@
                   "source_id": "percent_visits_flu",
                   "id": "CDC NSSP",
                   "name": "percent_visits_flu",
-                  "duplicates": 700540,
+                  "duplicates": 703729,
                   "info": {
                     "full_name": "Percent of Emergency department visits coded as being caused by influenza",
                     "measure": "percent",
@@ -4472,12 +4489,12 @@
                   },
                   "time_range": [
                     0,
-                    219
+                    220
                   ],
                   "type": "float",
-                  "missing": 3302,
-                  "mean": 1.394691,
-                  "sd": 2.470056,
+                  "missing": 3441,
+                  "mean": 1.407515,
+                  "sd": 2.476945,
                   "min": 0,
                   "max": 100
                 }
@@ -4807,14 +4824,15 @@
       "sha512": "2dce448905a21ba1b843a0fbcdeb80e7b484cf5e0de93544ed3d3f83967c7e12a2bf7cd1f3201cd9bbb40fcc7bfe42289a8c1a2481dc1010ca84b084964330ab"
     },
     {
-      "bytes": 951903,
+      "bytes": 969590,
       "encoding": "windows-1252",
-      "md5": "5d864c4cfeeb5d16ce66b9edc8e0a786",
+      "md5": "aa72818d61588cb71c3606515a4cb34e",
       "format": "parquet",
       "name": "flu_overall_trends",
       "filename": "flu_overall_trends.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "6f61ae2026190ca27695e508135f6de0b844f100",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -5125,6 +5143,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -5311,6 +5330,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Tue Dec 22 18:50:38 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -5559,6 +5579,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled data build",
           "scheduled daily data update",
@@ -5817,78 +5838,78 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:51.604485",
-      "last_modified": "2026-12-24 07:12:51.604485",
+      "created": "2026-12-25 18:38:09.312253",
+      "last_modified": "2026-12-25 18:38:09.312253",
       "vintage": {},
-      "row_count": 30617,
+      "row_count": 30681,
       "entity_count": 52,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 30565,
+            "duplicates": 30629,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "Alabama": 574,
-              "Alaska": 292,
-              "Arizona": 574,
-              "Arkansas": 574,
-              "California": 678,
-              "Colorado": 678,
-              "Connecticut": 574,
-              "Delaware": 574,
-              "District of Columbia": 488,
+              "Alabama": 575,
+              "Alaska": 293,
+              "Arizona": 575,
+              "Arkansas": 575,
+              "California": 680,
+              "Colorado": 680,
+              "Connecticut": 576,
+              "Delaware": 575,
+              "District of Columbia": 489,
               "Florida": 572,
-              "Georgia": 678,
-              "Hawaii": 470,
-              "Idaho": 574,
-              "Illinois": 574,
-              "Indiana": 574,
-              "Iowa": 574,
-              "Kansas": 574,
-              "Kentucky": 573,
-              "Louisiana": 574,
-              "Maine": 574,
-              "Maryland": 678,
-              "Massachusetts": 574,
-              "Michigan": 678,
-              "Minnesota": 678,
-              "Mississippi": 574,
-              "Missouri": 573,
-              "Montana": 553,
-              "Nebraska": 574,
-              "Nevada": 574,
-              "New Hampshire": 574,
-              "New Jersey": 574,
-              "New Mexico": 670,
-              "New York": 574,
-              "North Carolina": 678,
-              "North Dakota": 394,
-              "Ohio": 574,
-              "Oklahoma": 466,
-              "Oregon": 574,
-              "Pennsylvania": 574,
-              "Rhode Island": 574,
+              "Georgia": 680,
+              "Hawaii": 471,
+              "Idaho": 575,
+              "Illinois": 575,
+              "Indiana": 575,
+              "Iowa": 575,
+              "Kansas": 575,
+              "Kentucky": 574,
+              "Louisiana": 575,
+              "Maine": 575,
+              "Maryland": 680,
+              "Massachusetts": 575,
+              "Michigan": 680,
+              "Minnesota": 680,
+              "Mississippi": 575,
+              "Missouri": 574,
+              "Montana": 554,
+              "Nebraska": 575,
+              "Nevada": 575,
+              "New Hampshire": 575,
+              "New Jersey": 575,
+              "New Mexico": 672,
+              "New York": 576,
+              "North Carolina": 680,
+              "North Dakota": 395,
+              "Ohio": 575,
+              "Oklahoma": 467,
+              "Oregon": 576,
+              "Pennsylvania": 575,
+              "Rhode Island": 575,
               "South Carolina": 572,
-              "South Dakota": 463,
-              "Tennessee": 678,
-              "Texas": 574,
-              "United States": 1270,
-              "Utah": 678,
-              "Vermont": 558,
-              "Virginia": 574,
-              "Washington": 637,
-              "West Virginia": 574,
-              "Wisconsin": 574,
+              "South Dakota": 464,
+              "Tennessee": 680,
+              "Texas": 575,
+              "United States": 1272,
+              "Utah": 680,
+              "Vermont": 559,
+              "Virginia": 575,
+              "Washington": 639,
+              "West Virginia": 575,
+              "Wisconsin": 575,
               "Wyoming": 466
             }
           },
           {
             "name": "date",
-            "duplicates": 30006,
+            "duplicates": 30069,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -6504,12 +6525,13 @@
               "2026-11-21": 213,
               "2026-11-28": 211,
               "2026-12-05": 159,
-              "2026-12-12": 159
+              "2026-12-12": 159,
+              "2026-12-19": 64
             }
           },
           {
             "name": "value",
-            "duplicates": 11779,
+            "duplicates": 11843,
             "info": {
               "measure_column": "source",
               "short_name": "Value",
@@ -6519,14 +6541,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 57.614232,
-            "sd": 931.129971,
+            "mean": 57.504693,
+            "sd": 930.161361,
             "min": 0,
             "max": 55717
           },
           {
             "name": "value_smooth",
-            "duplicates": 8495,
+            "duplicates": 8543,
             "info": {
               "measure_column": "source",
               "short_name": "Smoothed value",
@@ -6536,14 +6558,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 54.752531,
-            "sd": 910.685386,
+            "mean": 54.64766,
+            "sd": 909.737918,
             "min": 0,
             "max": 55066
           },
           {
             "name": "value_scale",
-            "duplicates": 6525,
+            "duplicates": 6516,
             "info": {
               "measure_column": "source",
               "short_name": "Scaled value (0–100)",
@@ -6553,14 +6575,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 17.586929,
-            "sd": 24.684215,
+            "mean": 17.64221,
+            "sd": 24.693875,
             "min": 0,
             "max": 100
           },
           {
             "name": "value_smooth_scale",
-            "duplicates": 3912,
+            "duplicates": 3911,
             "info": {
               "measure_column": "source",
               "short_name": "Smoothed scaled value (0–100)",
@@ -6570,14 +6592,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 19.073595,
-            "sd": 25.806542,
+            "mean": 19.126705,
+            "sd": 25.81219,
             "min": 0,
             "max": 100
           },
           {
             "name": "source",
-            "duplicates": 30609,
+            "duplicates": 30673,
             "info": {
               "short_name": "Data source",
               "levels": {
@@ -6621,7 +6643,7 @@
                   "source_id": "percent_visits_flu",
                   "id": "CDC NSSP",
                   "name": "percent_visits_flu",
-                  "duplicates": 700540,
+                  "duplicates": 703729,
                   "info": {
                     "full_name": "Percent of Emergency department visits coded as being caused by influenza",
                     "measure": "percent",
@@ -6646,12 +6668,12 @@
                   },
                   "time_range": [
                     0,
-                    219
+                    220
                   ],
                   "type": "float",
-                  "missing": 3302,
-                  "mean": 1.394691,
-                  "sd": 2.470056,
+                  "missing": 3441,
+                  "mean": 1.407515,
+                  "sd": 2.476945,
                   "min": 0,
                   "max": 100
                 },
@@ -6659,7 +6681,7 @@
                   "source_id": "rate_flu",
                   "id": "CDC RespNET",
                   "name": "rate_flu",
-                  "duplicates": 42311,
+                  "duplicates": 42416,
                   "info": {
                     "id": "rate_flu",
                     "short_name": "Number of laboratory confirmed cases of influenza per 100,000 people",
@@ -6686,12 +6708,12 @@
                   },
                   "time_range": [
                     0,
-                    406
+                    407
                   ],
                   "type": "float",
-                  "missing": 36525,
-                  "mean": 1.395036,
-                  "sd": 2.808235,
+                  "missing": 36615,
+                  "mean": 1.412094,
+                  "sd": 2.823565,
                   "min": 0,
                   "max": 30.3
                 },
@@ -6908,9 +6930,9 @@
             "table": {
               "CDC ILINet": 4680,
               "CDC NHSN": 4368,
-              "CDC NSSP": 5300,
+              "CDC NSSP": 5349,
               "CDC NWSS": 5268,
-              "CDC RespNET": 1519,
+              "CDC RespNET": 1534,
               "Delphi Hospital Claims": 3690,
               "Epic Cosmos, ED": 5200,
               "Kinsa": 592
@@ -6918,7 +6940,7 @@
           },
           {
             "name": "suppressed_flag",
-            "duplicates": 30615,
+            "duplicates": 30679,
             "info": {
               "short_name": "Suppressed flag",
               "short_description": "Equals 1 when the underlying Epic Cosmos count was suppressed (small cell) and imputed; 0 otherwise. Non-Epic sources are 0.",
@@ -6929,14 +6951,14 @@
             "time_range": [-1, -1],
             "type": "integer",
             "missing": 0,
-            "mean": 0.035046,
-            "sd": 0.183899,
+            "mean": 0.034973,
+            "sd": 0.183714,
             "min": 0,
             "max": 1
           }
         ]
       },
-      "sha512": "93bc6f450d995cfec6a38c8591fb825b89a39a2d06a6f9776d8778f9f2d368013dfeef67135085b7342e8311921dbfa21c529083a5127381c8b18d766a0c4812"
+      "sha512": "1cc147ff9e19907ad2218af7ac952b09f9c053859bc4c456a70143392e6aff6210b492fda0378e6a4750d8c3f997d4313a97a3efad52ebb6520c8c8995065eca"
     },
     {
       "bytes": 1381639,
@@ -6947,6 +6969,7 @@
       "filename": "flu_trends_by_age.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
@@ -7158,6 +7181,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -7273,6 +7297,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Tue Dec 15 18:54:13 2026 +0000",
@@ -7436,6 +7461,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -7609,8 +7635,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:55.389446",
-      "last_modified": "2026-12-24 07:12:55.389446",
+      "created": "2026-12-25 18:08:38.968873",
+      "last_modified": "2026-12-25 18:08:38.968873",
       "vintage": {},
       "row_count": 39028,
       "entity_count": 52,
@@ -7856,7 +7882,7 @@
                   "source_id": "rate_flu",
                   "id": "CDC RSV-NET (Hospitalization)",
                   "name": "rate_flu",
-                  "duplicates": 42311,
+                  "duplicates": 42416,
                   "info": {
                     "id": "rate_flu",
                     "short_name": "Number of laboratory confirmed cases of influenza per 100,000 people",
@@ -7883,12 +7909,12 @@
                   },
                   "time_range": [
                     0,
-                    406
+                    407
                   ],
                   "type": "float",
-                  "missing": 36525,
-                  "mean": 1.395036,
-                  "sd": 2.808235,
+                  "missing": 36615,
+                  "mean": 1.412094,
+                  "sd": 2.823565,
                   "min": 0,
                   "max": 30.3
                 }
@@ -8002,6 +8028,7 @@
       "filename": "other_measures_trends.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -8098,6 +8125,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -8110,6 +8138,7 @@
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -8164,6 +8193,7 @@
           "Mon Jul 6 14:46:24 2026 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -8228,8 +8258,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:56.830431",
-      "last_modified": "2026-12-24 07:12:56.830431",
+      "created": "2026-12-25 18:08:38.969873",
+      "last_modified": "2026-12-25 18:08:38.969873",
       "vintage": {},
       "row_count": 136014,
       "entity_count": 52,
@@ -8717,6 +8747,7 @@
       "filename": "pneumococcus_by_geography_year.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -8860,6 +8891,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -8921,6 +8953,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -9023,6 +9056,7 @@
           "Wed Nov 26 09:28:06 2025 -0500"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -9135,8 +9169,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:56.605434",
-      "last_modified": "2026-12-24 07:12:56.605434",
+      "created": "2026-12-25 18:08:38.969873",
+      "last_modified": "2026-12-25 18:08:38.969873",
       "vintage": {},
       "row_count": 23760,
       "entity_count": 10,
@@ -9375,6 +9409,7 @@
       "filename": "pneumococcus_by_geography.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -9531,6 +9566,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -9605,6 +9641,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -9720,6 +9757,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -9845,8 +9883,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:56.345437",
-      "last_modified": "2026-12-24 07:12:56.345437",
+      "created": "2026-12-25 18:08:38.969873",
+      "last_modified": "2026-12-25 18:08:38.969873",
       "vintage": {},
       "row_count": 880,
       "entity_count": 10,
@@ -10058,6 +10096,7 @@
       "filename": "pneumococcus_comparison.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -10176,6 +10215,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -10212,6 +10252,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -10289,6 +10330,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -10376,8 +10418,8 @@
       "id_length": 11,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:56.644433",
-      "last_modified": "2026-12-24 07:12:56.644433",
+      "created": "2026-12-25 18:08:38.969873",
+      "last_modified": "2026-12-25 18:08:38.969873",
       "vintage": {},
       "row_count": 15,
       "entity_count": 1,
@@ -10500,6 +10542,7 @@
       "filename": "pneumococcus_serotype_trends.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -10659,6 +10702,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -10736,6 +10780,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -10854,6 +10899,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -10982,8 +11028,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:56.268437",
-      "last_modified": "2026-12-24 07:12:56.268437",
+      "created": "2026-12-25 18:08:38.970873",
+      "last_modified": "2026-12-25 18:08:38.970873",
       "vintage": {},
       "row_count": 9504,
       "entity_count": 0,
@@ -11186,6 +11232,7 @@
       "filename": "rsv_ed_visits_by_county.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -11374,6 +11421,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -11480,6 +11528,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -11627,6 +11676,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -11784,8 +11834,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:52.405477",
-      "last_modified": "2026-12-24 07:12:52.405477",
+      "created": "2026-12-25 18:08:38.973873",
+      "last_modified": "2026-12-25 18:08:38.973873",
       "vintage": {},
       "row_count": 691020,
       "entity_count": 0,
@@ -11801,7 +11851,7 @@
                   "source_id": "percent_visits_rsv",
                   "id": "CDC NSSP",
                   "name": "percent_visits_rsv",
-                  "duplicates": 701815,
+                  "duplicates": 705008,
                   "info": {
                     "full_name": "Percent of Emergency department visits coded as being caused by RSV",
                     "measure": "percent",
@@ -11826,12 +11876,12 @@
                   },
                   "time_range": [
                     0,
-                    219
+                    220
                   ],
                   "type": "float",
-                  "missing": 3302,
-                  "mean": 0.282134,
-                  "sd": 0.579947,
+                  "missing": 3441,
+                  "mean": 0.282415,
+                  "sd": 0.579076,
                   "min": 0,
                   "max": 50
                 }
@@ -12169,6 +12219,7 @@
       "filename": "rsv_google_dma.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "6f61ae2026190ca27695e508135f6de0b844f100",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -12385,6 +12436,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -12481,6 +12533,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Tue Dec 22 18:50:38 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -12637,6 +12690,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled data build",
           "scheduled daily data update",
@@ -12803,8 +12857,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:56.205438",
-      "last_modified": "2026-12-24 07:12:56.205438",
+      "created": "2026-12-25 18:08:38.976873",
+      "last_modified": "2026-12-25 18:08:38.976873",
       "vintage": {},
       "row_count": 322350,
       "entity_count": 0,
@@ -12980,14 +13034,15 @@
       "sha512": "0cf3a09d96d2d887b09a631a984fd7efd23a9fe8cccf2ccbb70c218815b56206a08e96c14f25b5adc87836a7f262551c11d5a7c0fbc7c3f4e5ee06cb3b7f81de"
     },
     {
-      "bytes": 721918,
+      "bytes": 728082,
       "encoding": "windows-1252",
-      "md5": "50657e6af49e10d4027dbaf61a264841",
+      "md5": "a93de52e9c0cb779d808c509fe5e2e1a",
       "format": "parquet",
       "name": "rsv_overall_trends",
       "filename": "rsv_overall_trends.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "6f61ae2026190ca27695e508135f6de0b844f100",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -13266,6 +13321,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -13424,6 +13480,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Tue Dec 22 18:50:38 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -13642,6 +13699,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled data build",
           "scheduled daily data update",
@@ -13870,78 +13928,78 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:51.529486",
-      "last_modified": "2026-12-24 07:12:51.529486",
+      "created": "2026-12-25 18:38:09.247252",
+      "last_modified": "2026-12-25 18:38:09.247252",
       "vintage": {},
-      "row_count": 27110,
+      "row_count": 27174,
       "entity_count": 52,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 27058,
+            "duplicates": 27122,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "Alabama": 499,
-              "Alaska": 397,
-              "Arizona": 499,
-              "Arkansas": 499,
-              "California": 603,
-              "Colorado": 603,
-              "Connecticut": 603,
-              "Delaware": 499,
-              "District of Columbia": 489,
+              "Alabama": 500,
+              "Alaska": 398,
+              "Arizona": 500,
+              "Arkansas": 500,
+              "California": 605,
+              "Colorado": 605,
+              "Connecticut": 605,
+              "Delaware": 500,
+              "District of Columbia": 490,
               "Florida": 497,
-              "Georgia": 603,
-              "Hawaii": 499,
-              "Idaho": 499,
-              "Illinois": 499,
-              "Indiana": 499,
-              "Iowa": 499,
-              "Kansas": 499,
-              "Kentucky": 498,
-              "Louisiana": 499,
-              "Maine": 499,
-              "Maryland": 603,
-              "Massachusetts": 499,
-              "Michigan": 603,
-              "Minnesota": 603,
-              "Mississippi": 499,
-              "Missouri": 498,
-              "Montana": 486,
-              "Nebraska": 499,
-              "Nevada": 499,
-              "New Hampshire": 499,
-              "New Jersey": 499,
-              "New Mexico": 595,
-              "New York": 603,
-              "North Carolina": 603,
-              "North Dakota": 395,
-              "Ohio": 499,
-              "Oklahoma": 498,
-              "Oregon": 603,
-              "Pennsylvania": 499,
-              "Rhode Island": 499,
+              "Georgia": 605,
+              "Hawaii": 500,
+              "Idaho": 500,
+              "Illinois": 500,
+              "Indiana": 500,
+              "Iowa": 500,
+              "Kansas": 500,
+              "Kentucky": 499,
+              "Louisiana": 500,
+              "Maine": 500,
+              "Maryland": 605,
+              "Massachusetts": 500,
+              "Michigan": 605,
+              "Minnesota": 605,
+              "Mississippi": 500,
+              "Missouri": 499,
+              "Montana": 487,
+              "Nebraska": 500,
+              "Nevada": 500,
+              "New Hampshire": 500,
+              "New Jersey": 500,
+              "New Mexico": 597,
+              "New York": 605,
+              "North Carolina": 605,
+              "North Dakota": 396,
+              "Ohio": 500,
+              "Oklahoma": 499,
+              "Oregon": 605,
+              "Pennsylvania": 500,
+              "Rhode Island": 500,
               "South Carolina": 497,
-              "South Dakota": 499,
-              "Tennessee": 603,
-              "Texas": 499,
-              "United States": 603,
-              "Utah": 603,
-              "Vermont": 499,
-              "Virginia": 499,
-              "Washington": 562,
-              "West Virginia": 499,
-              "Wisconsin": 499,
+              "South Dakota": 500,
+              "Tennessee": 605,
+              "Texas": 500,
+              "United States": 605,
+              "Utah": 605,
+              "Vermont": 500,
+              "Virginia": 500,
+              "Washington": 564,
+              "West Virginia": 500,
+              "Wisconsin": 500,
               "Wyoming": 386
             }
           },
           {
             "name": "date",
-            "duplicates": 27005,
+            "duplicates": 27069,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -14051,12 +14109,12 @@
               "2026-11-28": 218,
               "2026-12-05": 167,
               "2026-12-12": 167,
-              "2026-12-19": 52
+              "2026-12-19": 116
             }
           },
           {
             "name": "value",
-            "duplicates": 13690,
+            "duplicates": 13754,
             "info": {
               "measure_column": "source",
               "short_name": "Value",
@@ -14066,14 +14124,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 22.126426,
-            "sd": 284.554351,
+            "mean": 22.075489,
+            "sd": 284.220985,
             "min": 0,
             "max": 15979
           },
           {
             "name": "value_smooth",
-            "duplicates": 11387,
+            "duplicates": 11451,
             "info": {
               "measure_column": "source",
               "short_name": "Smoothed value",
@@ -14083,14 +14141,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 21.166004,
-            "sd": 276.771901,
+            "mean": 21.117068,
+            "sd": 276.447606,
             "min": 0,
             "max": 15769
           },
           {
             "name": "value_scale",
-            "duplicates": 10351,
+            "duplicates": 10400,
             "info": {
               "measure_column": "source",
               "short_name": "Scaled value (0–100)",
@@ -14100,14 +14158,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 18.219758,
-            "sd": 25.042196,
+            "mean": 18.235529,
+            "sd": 25.021515,
             "min": 0,
             "max": 100
           },
           {
             "name": "value_smooth_scale",
-            "duplicates": 6842,
+            "duplicates": 6866,
             "info": {
               "measure_column": "source",
               "short_name": "Smoothed scaled value (0–100)",
@@ -14117,14 +14175,14 @@
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 20.311373,
-            "sd": 26.632691,
+            "mean": 20.312055,
+            "sd": 26.606027,
             "min": 0,
             "max": 100
           },
           {
             "name": "source",
-            "duplicates": 27104,
+            "duplicates": 27168,
             "info": {
               "short_name": "Data source",
               "levels": {
@@ -14211,7 +14269,7 @@
                   "source_id": "percent_visits_rsv",
                   "id": "CDC NSSP",
                   "name": "percent_visits_rsv",
-                  "duplicates": 701815,
+                  "duplicates": 705008,
                   "info": {
                     "full_name": "Percent of Emergency department visits coded as being caused by RSV",
                     "measure": "percent",
@@ -14236,12 +14294,12 @@
                   },
                   "time_range": [
                     0,
-                    219
+                    220
                   ],
                   "type": "float",
-                  "missing": 3302,
-                  "mean": 0.282134,
-                  "sd": 0.579947,
+                  "missing": 3441,
+                  "mean": 0.282415,
+                  "sd": 0.579076,
                   "min": 0,
                   "max": 50
                 },
@@ -14249,7 +14307,7 @@
                   "source_id": "rate_rsv",
                   "id": "CDC RespNET",
                   "name": "rate_rsv",
-                  "duplicates": 41556,
+                  "duplicates": 41660,
                   "info": {
                     "id": "rate_rsv",
                     "short_name": "Number of laboratory confirmed cases of RSV per 100,000 people",
@@ -14275,13 +14333,13 @@
                     }
                   },
                   "time_range": [
-                    406,
-                    407
+                    407,
+                    408
                   ],
                   "type": "float",
                   "missing": 0,
-                  "mean": 3.90909,
-                  "sd": 18.299039,
+                  "mean": 3.911521,
+                  "sd": 18.283666,
                   "min": 0,
                   "max": 739.3
                 },
@@ -14372,16 +14430,16 @@
             "missing": 0,
             "table": {
               "CDC NHSN": 4368,
-              "CDC NSSP": 5300,
+              "CDC NSSP": 5349,
               "CDC NWSS": 5263,
-              "CDC RespNET": 1519,
+              "CDC RespNET": 1534,
               "Epic Cosmos, ED": 5200,
               "Google Health Trends": 5460
             }
           },
           {
             "name": "suppressed_flag",
-            "duplicates": 27108,
+            "duplicates": 27172,
             "info": {
               "short_name": "Suppressed flag",
               "short_description": "Equals 1 when the underlying Epic Cosmos count was suppressed (small cell) and imputed; 0 otherwise. Non-Epic sources are 0.",
@@ -14392,24 +14450,25 @@
             "time_range": [-1, -1],
             "type": "integer",
             "missing": 0,
-            "mean": 0.08709,
-            "sd": 0.281972,
+            "mean": 0.086885,
+            "sd": 0.281671,
             "min": 0,
             "max": 1
           }
         ]
       },
-      "sha512": "317be762173d3a60bc68d70d6bb48b94c05ac9463c1562811c1b523e8a16d29ccfefddcc6e74af3f0715695258b8388ba28af4779132a3385efa6c707bc5b71d"
+      "sha512": "84d68c06497819ca41d2a234a685a1216849fa83c60695f1b668f960871ae1446bf18ff22314d29e8594a05b10bdfc90de3fb3373c6c1be40071755fc82c9a2f"
     },
     {
-      "bytes": 44628,
+      "bytes": 44548,
       "encoding": "windows-1252",
-      "md5": "acbca438e7385d211202759fabd03493",
+      "md5": "06aff5aa1219642c4631ad6bd3d8e6c3",
       "format": "parquet",
       "name": "rsv_positive_tests",
       "filename": "rsv_positive_tests.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -14609,6 +14668,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -14726,6 +14786,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -14884,6 +14945,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -15052,8 +15114,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:51.750484",
-      "last_modified": "2026-12-24 07:12:51.750484",
+      "created": "2026-12-25 18:38:09.403254",
+      "last_modified": "2026-12-25 18:38:09.403254",
       "vintage": {},
       "row_count": 3586,
       "entity_count": 11,
@@ -15610,7 +15672,7 @@
           }
         ]
       },
-      "sha512": "e55ca827670f87700b41ff9371a3ba63abcb330666ed1dfe996f80cd92217079e54342ccddb999ef5a4d6850edc442d752a04ed5de9cdd3b523262118ac1db95"
+      "sha512": "4f4cfe03d239117bd490b001b06ee510a626e95d6ed878b6eceb144ab9875a228f55e91865e9b6a3f2919bcae0058cd7aa98e2b516c43c251fe42ba1518d5abc"
     },
     {
       "bytes": 165851,
@@ -15621,6 +15683,7 @@
       "filename": "rsv_testing_pct.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -15788,6 +15851,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -15873,6 +15937,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -15999,6 +16064,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -16135,8 +16201,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:51.840482",
-      "last_modified": "2026-12-24 07:12:51.840482",
+      "created": "2026-12-25 18:08:38.980873",
+      "last_modified": "2026-12-25 18:08:38.980873",
       "vintage": {},
       "row_count": 25886,
       "entity_count": 52,
@@ -16150,39 +16216,7 @@
               "levels": {
                 "Epic Cosmos, ED": {
                   "source_id": "epic_pct_rsv_pos_tests",
-                  "id": "Epic Cosmos, ED",
-                  "name": "epic_pct_rsv_pos_tests",
-                  "duplicates": 31419,
-                  "info": {
-                    "id": "epic_pct_rsv_pos_tests",
-                    "short_name": "RSV Positive Tests Patients (%)",
-                    "long_name": "RSV Positive Tests Emergency Room (ER) Encounters (%)",
-                    "short_description": "Percentage of RSV Positive Tests patients among all ER encounters.",
-                    "long_description": "Percentage of emergency room encounters attributable to RSV Positive Tests ICD-10-CM codes, calculated as the count divided by total all-cause ER encounters.",
-                    "measure_type": "percent",
-                    "unit": "%",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "category": "respiratory",
-                    "source_file": {
-                      "project": "epic_resp_infections",
-                      "data_dir": "/data/epic_resp_infections/standard",
-                      "file": "monthly_tests.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    105
-                  ],
-                  "type": "float",
-                  "missing": 26918,
-                  "mean": 6.751594,
-                  "sd": 9.868024,
-                  "min": 0.02,
-                  "max": 67.31
+                  "id": "Epic Cosmos, ED"
                 }
               },
               "id": "source"
@@ -16392,24 +16426,8 @@
             "name": "epic_pct_rsv_pos_tests",
             "duplicates": 24233,
             "info": {
-              "id": "epic_pct_rsv_pos_tests",
-              "short_name": "RSV Positive Tests Patients (%)",
-              "long_name": "RSV Positive Tests Emergency Room (ER) Encounters (%)",
-              "short_description": "Percentage of RSV Positive Tests patients among all ER encounters.",
-              "long_description": "Percentage of emergency room encounters attributable to RSV Positive Tests ICD-10-CM codes, calculated as the count divided by total all-cause ER encounters.",
-              "measure_type": "percent",
-              "unit": "%",
-              "sources": [
-                {
-                  "id": "epic_cosmos"
-                }
-              ],
-              "category": "respiratory",
-              "source_file": {
-                "project": "epic_resp_infections",
-                "data_dir": "/data/epic_resp_infections/standard",
-                "file": "monthly_tests.csv.gz"
-              }
+              "source_id": "epic_pct_rsv_pos_tests",
+              "id": "epic_pct_rsv_pos_tests"
             },
             "time_range": [-1, -1],
             "type": "float",
@@ -16423,24 +16441,8 @@
             "name": "epic_pct_j12_j18_tested_rsv",
             "duplicates": 18946,
             "info": {
-              "id": "epic_pct_j12_j18_tested_rsv",
-              "short_name": "J12-J18 Tested RSV Patients (%)",
-              "long_name": "J12-J18 Tested RSV Emergency Room (ER) Encounters (%)",
-              "short_description": "Percentage of J12-J18 Tested RSV patients among all ER encounters.",
-              "long_description": "Percentage of emergency room encounters attributable to J12-J18 Tested RSV ICD-10-CM codes, calculated as the count divided by total all-cause ER encounters.",
-              "measure_type": "percent",
-              "unit": "%",
-              "sources": [
-                {
-                  "id": "epic_cosmos"
-                }
-              ],
-              "category": "respiratory",
-              "source_file": {
-                "project": "epic_resp_infections",
-                "data_dir": "/data/epic_resp_infections/standard",
-                "file": "monthly_tests.csv.gz"
-              }
+              "source_id": "epic_pct_j12_j18_tested_rsv",
+              "id": "epic_pct_j12_j18_tested_rsv"
             },
             "time_range": [-1, -1],
             "type": "float",
@@ -16454,24 +16456,8 @@
             "name": "epic_n_ed_j12_j18",
             "duplicates": 20946,
             "info": {
-              "id": "epic_n_ed_j12_j18",
-              "short_name": "Pneumonia (J12-J18) Patients",
-              "long_name": "Pneumonia (J12-J18) Emergency Room (ER) Encounters",
-              "short_description": "Number of Pneumonia (J12-J18) patients.",
-              "long_description": "Number of emergency room (ER) encounters with Pneumonia (J12-J18) ICD-10-CM codes. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5.",
-              "measure_type": "integer",
-              "unit": "encounters",
-              "sources": [
-                {
-                  "id": "epic_cosmos"
-                }
-              ],
-              "category": "respiratory",
-              "source_file": {
-                "project": "epic_resp_infections",
-                "data_dir": "/data/epic_resp_infections/standard",
-                "file": "monthly_tests.csv.gz"
-              }
+              "source_id": "epic_n_ed_j12_j18",
+              "id": "epic_n_ed_j12_j18"
             },
             "time_range": [-1, -1],
             "type": "integer",
@@ -16512,6 +16498,7 @@
       "filename": "rsv_trends_by_age.parquet",
       "versions": {
         "hash": [
+          "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
           "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
@@ -16723,6 +16710,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -16838,6 +16826,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
           "Tue Dec 15 18:54:13 2026 +0000",
@@ -17001,6 +16990,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
@@ -17174,8 +17164,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-24 07:12:55.347447",
-      "last_modified": "2026-12-24 07:12:55.347447",
+      "created": "2026-12-25 18:08:38.985873",
+      "last_modified": "2026-12-25 18:08:38.985873",
       "vintage": {},
       "row_count": 48226,
       "entity_count": 52,
@@ -17421,7 +17411,7 @@
                   "source_id": "rate_rsv",
                   "id": "CDC RSV-NET (Hospitalization)",
                   "name": "rate_rsv",
-                  "duplicates": 41556,
+                  "duplicates": 41660,
                   "info": {
                     "id": "rate_rsv",
                     "short_name": "Number of laboratory confirmed cases of RSV per 100,000 people",
@@ -17447,13 +17437,13 @@
                     }
                   },
                   "time_range": [
-                    406,
-                    407
+                    407,
+                    408
                   ],
                   "type": "float",
                   "missing": 0,
-                  "mean": 3.90909,
-                  "sd": 18.299039,
+                  "mean": 3.911521,
+                  "sd": 18.283666,
                   "min": 0,
                   "max": 739.3
                 }
@@ -17646,7 +17636,7 @@
           "source_id": "percent_visits_rsv",
           "id": "CDC NSSP",
           "name": "percent_visits_rsv",
-          "duplicates": 701815,
+          "duplicates": 705008,
           "info": {
             "full_name": "Percent of Emergency department visits coded as being caused by RSV",
             "measure": "percent",
@@ -17671,12 +17661,12 @@
           },
           "time_range": [
             0,
-            219
+            220
           ],
           "type": "float",
-          "missing": 3302,
-          "mean": 0.282134,
-          "sd": 0.579947,
+          "missing": 3441,
+          "mean": 0.282415,
+          "sd": 0.579076,
           "min": 0,
           "max": 50
         },
@@ -17684,7 +17674,7 @@
           "source_id": "rate_rsv",
           "id": "CDC RespNET",
           "name": "rate_rsv",
-          "duplicates": 41556,
+          "duplicates": 41660,
           "info": {
             "id": "rate_rsv",
             "short_name": "Number of laboratory confirmed cases of RSV per 100,000 people",
@@ -17710,13 +17700,13 @@
             }
           },
           "time_range": [
-            406,
-            407
+            407,
+            408
           ],
           "type": "float",
           "missing": 0,
-          "mean": 3.90909,
-          "sd": 18.299039,
+          "mean": 3.911521,
+          "sd": 18.283666,
           "min": 0,
           "max": 739.3
         },
@@ -17845,7 +17835,7 @@
           "source_id": "percent_visits_flu",
           "id": "CDC NSSP",
           "name": "percent_visits_flu",
-          "duplicates": 700540,
+          "duplicates": 703729,
           "info": {
             "full_name": "Percent of Emergency department visits coded as being caused by influenza",
             "measure": "percent",
@@ -17870,12 +17860,12 @@
           },
           "time_range": [
             0,
-            219
+            220
           ],
           "type": "float",
-          "missing": 3302,
-          "mean": 1.394691,
-          "sd": 2.470056,
+          "missing": 3441,
+          "mean": 1.407515,
+          "sd": 2.476945,
           "min": 0,
           "max": 100
         },
@@ -17883,7 +17873,7 @@
           "source_id": "rate_flu",
           "id": "CDC RespNET",
           "name": "rate_flu",
-          "duplicates": 42311,
+          "duplicates": 42416,
           "info": {
             "id": "rate_flu",
             "short_name": "Number of laboratory confirmed cases of influenza per 100,000 people",
@@ -17910,12 +17900,12 @@
           },
           "time_range": [
             0,
-            406
+            407
           ],
           "type": "float",
-          "missing": 36525,
-          "mean": 1.395036,
-          "sd": 2.808235,
+          "missing": 36615,
+          "mean": 1.412094,
+          "sd": 2.823565,
           "min": 0,
           "max": 30.3
         },
@@ -18169,7 +18159,7 @@
           "source_id": "percent_visits_covid",
           "id": "CDC NSSP",
           "name": "percent_visits_covid",
-          "duplicates": 701475,
+          "duplicates": 704668,
           "info": {
             "full_name": "Percent of Emergency department visits coded as being caused by covid",
             "measure": "percent",
@@ -18194,12 +18184,12 @@
           },
           "time_range": [
             0,
-            219
+            220
           ],
           "type": "float",
-          "missing": 3302,
-          "mean": 1.083515,
-          "sd": 1.179314,
+          "missing": 3441,
+          "mean": 1.085688,
+          "sd": 1.179585,
           "min": 0,
           "max": 100
         },
@@ -18207,7 +18197,7 @@
           "source_id": "rate_covid",
           "id": "CDC RespNET",
           "name": "rate_covid",
-          "duplicates": 41746,
+          "duplicates": 41851,
           "info": {
             "id": "rate_covid",
             "short_name": "Number of laboratory confirmed cases of COVID-19 per 100,000 people",
@@ -18233,13 +18223,13 @@
             }
           },
           "time_range": [
-            406,
-            407
+            407,
+            408
           ],
           "type": "float",
           "missing": 86,
-          "mean": 4.785411,
-          "sd": 9.96415,
+          "mean": 4.7813,
+          "sd": 9.954596,
           "min": 0,
           "max": 189.2
         },
@@ -18446,7 +18436,7 @@
           "source_id": "rate_rsv",
           "id": "CDC RSV-NET (Hospitalization)",
           "name": "rate_rsv",
-          "duplicates": 41556,
+          "duplicates": 41660,
           "info": {
             "id": "rate_rsv",
             "short_name": "Number of laboratory confirmed cases of RSV per 100,000 people",
@@ -18472,13 +18462,13 @@
             }
           },
           "time_range": [
-            406,
-            407
+            407,
+            408
           ],
           "type": "float",
           "missing": 0,
-          "mean": 3.90909,
-          "sd": 18.299039,
+          "mean": 3.911521,
+          "sd": 18.283666,
           "min": 0,
           "max": 739.3
         }
@@ -18528,7 +18518,7 @@
           "source_id": "rate_flu",
           "id": "CDC RSV-NET (Hospitalization)",
           "name": "rate_flu",
-          "duplicates": 42311,
+          "duplicates": 42416,
           "info": {
             "id": "rate_flu",
             "short_name": "Number of laboratory confirmed cases of influenza per 100,000 people",
@@ -18555,12 +18545,12 @@
           },
           "time_range": [
             0,
-            406
+            407
           ],
           "type": "float",
-          "missing": 36525,
-          "mean": 1.395036,
-          "sd": 2.808235,
+          "missing": 36615,
+          "mean": 1.412094,
+          "sd": 2.823565,
           "min": 0,
           "max": 30.3
         }
@@ -18610,7 +18600,7 @@
           "source_id": "rate_covid",
           "id": "CDC RSV-NET (Hospitalization)",
           "name": "rate_covid",
-          "duplicates": 41746,
+          "duplicates": 41851,
           "info": {
             "id": "rate_covid",
             "short_name": "Number of laboratory confirmed cases of COVID-19 per 100,000 people",
@@ -18636,13 +18626,13 @@
             }
           },
           "time_range": [
-            406,
-            407
+            407,
+            408
           ],
           "type": "float",
           "missing": 86,
-          "mean": 4.785411,
-          "sd": 9.96415,
+          "mean": 4.7813,
+          "sd": 9.954596,
           "min": 0,
           "max": 189.2
         }
@@ -18656,7 +18646,7 @@
           "source_id": "percent_visits_rsv",
           "id": "CDC NSSP",
           "name": "percent_visits_rsv",
-          "duplicates": 701815,
+          "duplicates": 705008,
           "info": {
             "full_name": "Percent of Emergency department visits coded as being caused by RSV",
             "measure": "percent",
@@ -18681,12 +18671,12 @@
           },
           "time_range": [
             0,
-            219
+            220
           ],
           "type": "float",
-          "missing": 3302,
-          "mean": 0.282134,
-          "sd": 0.579947,
+          "missing": 3441,
+          "mean": 0.282415,
+          "sd": 0.579076,
           "min": 0,
           "max": 50
         }
@@ -18700,7 +18690,7 @@
           "source_id": "percent_visits_flu",
           "id": "CDC NSSP",
           "name": "percent_visits_flu",
-          "duplicates": 700540,
+          "duplicates": 703729,
           "info": {
             "full_name": "Percent of Emergency department visits coded as being caused by influenza",
             "measure": "percent",
@@ -18725,12 +18715,12 @@
           },
           "time_range": [
             0,
-            219
+            220
           ],
           "type": "float",
-          "missing": 3302,
-          "mean": 1.394691,
-          "sd": 2.470056,
+          "missing": 3441,
+          "mean": 1.407515,
+          "sd": 2.476945,
           "min": 0,
           "max": 100
         }
@@ -18744,7 +18734,7 @@
           "source_id": "percent_visits_covid",
           "id": "CDC NSSP",
           "name": "percent_visits_covid",
-          "duplicates": 701475,
+          "duplicates": 704668,
           "info": {
             "full_name": "Percent of Emergency department visits coded as being caused by covid",
             "measure": "percent",
@@ -18769,12 +18759,12 @@
           },
           "time_range": [
             0,
-            219
+            220
           ],
           "type": "float",
-          "missing": 3302,
-          "mean": 1.083515,
-          "sd": 1.179314,
+          "missing": 3441,
+          "mean": 1.085688,
+          "sd": 1.179585,
           "min": 0,
           "max": 100
         }
@@ -18791,39 +18781,7 @@
       "levels": {
         "Epic Cosmos, ED": {
           "source_id": "epic_pct_rsv_pos_tests",
-          "id": "Epic Cosmos, ED",
-          "name": "epic_pct_rsv_pos_tests",
-          "duplicates": 31419,
-          "info": {
-            "id": "epic_pct_rsv_pos_tests",
-            "short_name": "RSV Positive Tests Patients (%)",
-            "long_name": "RSV Positive Tests Emergency Room (ER) Encounters (%)",
-            "short_description": "Percentage of RSV Positive Tests patients among all ER encounters.",
-            "long_description": "Percentage of emergency room encounters attributable to RSV Positive Tests ICD-10-CM codes, calculated as the count divided by total all-cause ER encounters.",
-            "measure_type": "percent",
-            "unit": "%",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "category": "respiratory",
-            "source_file": {
-              "project": "epic_resp_infections",
-              "data_dir": "/data/epic_resp_infections/standard",
-              "file": "monthly_tests.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            105
-          ],
-          "type": "float",
-          "missing": 26918,
-          "mean": 6.751594,
-          "sd": 9.868024,
-          "min": 0.02,
-          "max": 67.31
+          "id": "Epic Cosmos, ED"
         }
       },
       "id": "bundle_respiratory/dist/rsv_testing_pct.parquet|source"
@@ -19046,7 +19004,7 @@
       "source_id": "percent_visits_rsv",
       "id": "bundle_respiratory/dist/rsv_ed_visits_by_county.parquet|percent_visits_rsv",
       "name": "percent_visits_rsv",
-      "duplicates": 701815,
+      "duplicates": 705008,
       "info": {
         "full_name": "Percent of Emergency department visits coded as being caused by RSV",
         "measure": "percent",
@@ -19071,12 +19029,12 @@
       },
       "time_range": [
         0,
-        219
+        220
       ],
       "type": "float",
-      "missing": 3302,
-      "mean": 0.282134,
-      "sd": 0.579947,
+      "missing": 3441,
+      "mean": 0.282415,
+      "sd": 0.579076,
       "min": 0,
       "max": 50
     },
@@ -19084,7 +19042,7 @@
       "source_id": "percent_visits_flu",
       "id": "bundle_respiratory/dist/flu_ed_visits_by_county.parquet|percent_visits_flu",
       "name": "percent_visits_flu",
-      "duplicates": 700540,
+      "duplicates": 703729,
       "info": {
         "full_name": "Percent of Emergency department visits coded as being caused by influenza",
         "measure": "percent",
@@ -19109,12 +19067,12 @@
       },
       "time_range": [
         0,
-        219
+        220
       ],
       "type": "float",
-      "missing": 3302,
-      "mean": 1.394691,
-      "sd": 2.470056,
+      "missing": 3441,
+      "mean": 1.407515,
+      "sd": 2.476945,
       "min": 0,
       "max": 100
     },
@@ -19122,7 +19080,7 @@
       "source_id": "percent_visits_covid",
       "id": "bundle_respiratory/dist/covid_ed_visits_by_county.parquet|percent_visits_covid",
       "name": "percent_visits_covid",
-      "duplicates": 701475,
+      "duplicates": 704668,
       "info": {
         "full_name": "Percent of Emergency department visits coded as being caused by covid",
         "measure": "percent",
@@ -19147,12 +19105,12 @@
       },
       "time_range": [
         0,
-        219
+        220
       ],
       "type": "float",
-      "missing": 3302,
-      "mean": 1.083515,
-      "sd": 1.179314,
+      "missing": 3441,
+      "mean": 1.085688,
+      "sd": 1.179585,
       "min": 0,
       "max": 100
     },
@@ -19160,7 +19118,7 @@
       "source_id": "is_state_estimate",
       "id": "bundle_respiratory/dist/rsv_ed_visits_by_county.parquet|is_state_estimate",
       "name": "is_state_estimate",
-      "duplicates": 702457,
+      "duplicates": 705650,
       "info": {
         "full_name": "Indicator that the county value was imputed from state-level data",
         "measure": "flag",
@@ -19186,12 +19144,12 @@
       },
       "time_range": [
         0,
-        219
+        220
       ],
       "type": "integer",
-      "missing": 11440,
-      "mean": 0.250363,
-      "sd": 0.433223,
+      "missing": 11492,
+      "mean": 0.250425,
+      "sd": 0.433258,
       "min": 0,
       "max": 1
     },
@@ -19199,7 +19157,7 @@
       "source_id": "is_state_estimate",
       "id": "bundle_respiratory/dist/flu_ed_visits_by_county.parquet|is_state_estimate",
       "name": "is_state_estimate",
-      "duplicates": 702457,
+      "duplicates": 705650,
       "info": {
         "full_name": "Indicator that the county value was imputed from state-level data",
         "measure": "flag",
@@ -19225,12 +19183,12 @@
       },
       "time_range": [
         0,
-        219
+        220
       ],
       "type": "integer",
-      "missing": 11440,
-      "mean": 0.250363,
-      "sd": 0.433223,
+      "missing": 11492,
+      "mean": 0.250425,
+      "sd": 0.433258,
       "min": 0,
       "max": 1
     },
@@ -19238,7 +19196,7 @@
       "source_id": "is_state_estimate",
       "id": "bundle_respiratory/dist/covid_ed_visits_by_county.parquet|is_state_estimate",
       "name": "is_state_estimate",
-      "duplicates": 702457,
+      "duplicates": 705650,
       "info": {
         "full_name": "Indicator that the county value was imputed from state-level data",
         "measure": "flag",
@@ -19264,12 +19222,12 @@
       },
       "time_range": [
         0,
-        219
+        220
       ],
       "type": "integer",
-      "missing": 11440,
-      "mean": 0.250363,
-      "sd": 0.433223,
+      "missing": 11492,
+      "mean": 0.250425,
+      "sd": 0.433258,
       "min": 0,
       "max": 1
     },
@@ -19491,111 +19449,15 @@
     },
     "bundle_respiratory/dist/rsv_testing_pct.parquet|epic_pct_rsv_pos_tests": {
       "source_id": "epic_pct_rsv_pos_tests",
-      "id": "bundle_respiratory/dist/rsv_testing_pct.parquet|epic_pct_rsv_pos_tests",
-      "name": "epic_pct_rsv_pos_tests",
-      "duplicates": 31419,
-      "info": {
-        "id": "epic_pct_rsv_pos_tests",
-        "short_name": "RSV Positive Tests Patients (%)",
-        "long_name": "RSV Positive Tests Emergency Room (ER) Encounters (%)",
-        "short_description": "Percentage of RSV Positive Tests patients among all ER encounters.",
-        "long_description": "Percentage of emergency room encounters attributable to RSV Positive Tests ICD-10-CM codes, calculated as the count divided by total all-cause ER encounters.",
-        "measure_type": "percent",
-        "unit": "%",
-        "sources": [
-          {
-            "id": "epic_cosmos"
-          }
-        ],
-        "category": "respiratory",
-        "source_file": {
-          "project": "epic_resp_infections",
-          "data_dir": "/data/epic_resp_infections/standard",
-          "file": "monthly_tests.csv.gz"
-        }
-      },
-      "time_range": [
-        0,
-        105
-      ],
-      "type": "float",
-      "missing": 26918,
-      "mean": 6.751594,
-      "sd": 9.868024,
-      "min": 0.02,
-      "max": 67.31
+      "id": "bundle_respiratory/dist/rsv_testing_pct.parquet|epic_pct_rsv_pos_tests"
     },
     "bundle_respiratory/dist/rsv_testing_pct.parquet|epic_pct_j12_j18_tested_rsv": {
       "source_id": "epic_pct_j12_j18_tested_rsv",
-      "id": "bundle_respiratory/dist/rsv_testing_pct.parquet|epic_pct_j12_j18_tested_rsv",
-      "name": "epic_pct_j12_j18_tested_rsv",
-      "duplicates": 26131,
-      "info": {
-        "id": "epic_pct_j12_j18_tested_rsv",
-        "short_name": "J12-J18 Tested RSV Patients (%)",
-        "long_name": "J12-J18 Tested RSV Emergency Room (ER) Encounters (%)",
-        "short_description": "Percentage of J12-J18 Tested RSV patients among all ER encounters.",
-        "long_description": "Percentage of emergency room encounters attributable to J12-J18 Tested RSV ICD-10-CM codes, calculated as the count divided by total all-cause ER encounters.",
-        "measure_type": "percent",
-        "unit": "%",
-        "sources": [
-          {
-            "id": "epic_cosmos"
-          }
-        ],
-        "category": "respiratory",
-        "source_file": {
-          "project": "epic_resp_infections",
-          "data_dir": "/data/epic_resp_infections/standard",
-          "file": "monthly_tests.csv.gz"
-        }
-      },
-      "time_range": [
-        0,
-        105
-      ],
-      "type": "float",
-      "missing": 7186,
-      "mean": 44.126813,
-      "sd": 19.868789,
-      "min": 0.87,
-      "max": 100
+      "id": "bundle_respiratory/dist/rsv_testing_pct.parquet|epic_pct_j12_j18_tested_rsv"
     },
     "bundle_respiratory/dist/rsv_testing_pct.parquet|epic_n_ed_j12_j18": {
       "source_id": "epic_n_ed_j12_j18",
-      "id": "bundle_respiratory/dist/rsv_testing_pct.parquet|epic_n_ed_j12_j18",
-      "name": "epic_n_ed_j12_j18",
-      "duplicates": 28131,
-      "info": {
-        "id": "epic_n_ed_j12_j18",
-        "short_name": "Pneumonia (J12-J18) Patients",
-        "long_name": "Pneumonia (J12-J18) Emergency Room (ER) Encounters",
-        "short_description": "Number of Pneumonia (J12-J18) patients.",
-        "long_description": "Number of emergency room (ER) encounters with Pneumonia (J12-J18) ICD-10-CM codes. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5.",
-        "measure_type": "integer",
-        "unit": "encounters",
-        "sources": [
-          {
-            "id": "epic_cosmos"
-          }
-        ],
-        "category": "respiratory",
-        "source_file": {
-          "project": "epic_resp_infections",
-          "data_dir": "/data/epic_resp_infections/standard",
-          "file": "monthly_tests.csv.gz"
-        }
-      },
-      "time_range": [
-        0,
-        105
-      ],
-      "type": "integer",
-      "missing": 0,
-      "mean": 1549.368801,
-      "sd": 8703.618186,
-      "min": 5,
-      "max": 206559
+      "id": "bundle_respiratory/dist/rsv_testing_pct.parquet|epic_n_ed_j12_j18"
     },
     "bundle_respiratory/dist/pneumococcus_serotype_trends.parquet|value": {
       "source_id": "N_IPD",
@@ -20100,33 +19962,7 @@
   },
   "change_report": {
     "covid_ed_visits_by_county.parquet": {
-      "state": "changed",
-      "variables": {
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "fips": {
-          "status": "present",
-          "same_type": true
-        },
-        "week_end": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "percent_visits_covid": {
-          "status": "present",
-          "same_type": true
-        },
-        "is_state_estimate": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "covid_overall_trends.parquet": {
       "state": "changed",
@@ -20140,7 +19976,7 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "2026-12-19",
           "dropped_levels": []
         },
         "value": {
@@ -20172,82 +20008,10 @@
       }
     },
     "covid_trends_by_age.parquet": {
-      "state": "changed",
-      "variables": {
-        "date": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "age": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_smooth": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_scale": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_smooth_scale": {
-          "status": "present",
-          "same_type": true
-        },
-        "suppressed_flag": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "flu_ed_visits_by_county.parquet": {
-      "state": "changed",
-      "variables": {
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "fips": {
-          "status": "present",
-          "same_type": true
-        },
-        "week_end": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "percent_visits_flu": {
-          "status": "present",
-          "same_type": true
-        },
-        "is_state_estimate": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "flu_overall_trends.parquet": {
       "state": "changed",
@@ -20261,7 +20025,7 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "2026-12-19",
           "dropped_levels": []
         },
         "value": {
@@ -20293,256 +20057,28 @@
       }
     },
     "flu_trends_by_age.parquet": {
-      "state": "changed",
-      "variables": {
-        "date": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "age": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_smooth": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_scale": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_smooth_scale": {
-          "status": "present",
-          "same_type": true
-        },
-        "suppressed_flag": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "other_measures_trends.parquet": {
-      "state": "changed",
-      "variables": {
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "date": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": "2026-12-19",
-          "dropped_levels": []
-        },
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "variable": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "pneumococcus_by_geography_year.parquet": {
-      "state": "changed",
-      "variables": {
-        "serotype": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "year": {
-          "status": "present",
-          "same_type": true
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_N": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_smooth": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "pneumococcus_by_geography.parquet": {
-      "state": "changed",
-      "variables": {
-        "serotype": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "year": {
-          "status": "present",
-          "same_type": true
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_N": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "pneumococcus_comparison.parquet": {
-      "state": "changed",
-      "variables": {
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "year": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "serotype": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "pneumonia": {
-          "status": "present",
-          "same_type": true
-        },
-        "ipd": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "pneumococcus_serotype_trends.parquet": {
-      "state": "changed",
-      "variables": {
-        "serotype": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "year": {
-          "status": "present",
-          "same_type": true
-        },
-        "age": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_incidence": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "rsv_ed_visits_by_county.parquet": {
-      "state": "changed",
-      "variables": {
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "fips": {
-          "status": "present",
-          "same_type": true
-        },
-        "week_end": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "percent_visits_rsv": {
-          "status": "present",
-          "same_type": true
-        },
-        "is_state_estimate": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "rsv_google_dma.parquet": {
-      "state": "changed",
-      "variables": {
-        "fips": {
-          "status": "present",
-          "same_type": true
-        },
-        "date": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "rsv_overall_trends.parquet": {
       "state": "changed",
@@ -20637,98 +20173,10 @@
       }
     },
     "rsv_testing_pct.parquet": {
-      "state": "changed",
-      "variables": {
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "age": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "date": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "epic_pct_rsv_pos_tests": {
-          "status": "present",
-          "same_type": true
-        },
-        "epic_pct_j12_j18_tested_rsv": {
-          "status": "present",
-          "same_type": true
-        },
-        "epic_n_ed_j12_j18": {
-          "status": "present",
-          "same_type": true
-        },
-        "suppressed_flag": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     },
     "rsv_trends_by_age.parquet": {
-      "state": "changed",
-      "variables": {
-        "date": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "age": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_smooth": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_scale": {
-          "status": "present",
-          "same_type": true
-        },
-        "value_smooth_scale": {
-          "status": "present",
-          "same_type": true
-        },
-        "suppressed_flag": {
-          "status": "present",
-          "same_type": true
-        }
-      }
+      "state": "unchanged"
     }
   }
 }

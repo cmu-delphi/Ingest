@@ -5,9 +5,9 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-15 18:14:09",
+      "last_run": "2026-12-25 18:10:53",
       "frequency": 0,
-      "run_time": 1.753,
+      "run_time": 0.981,
       "last_status": {
         "log": [
           "",
@@ -16,31 +16,26 @@
           "The following object is masked from ‘package:purrr’:",
           "",
           "    flatten",
-          ""
+          "",
+          "Warning: failed to download monthly_tests.csv.gz: cannot open URL 'https://raw.githubusercontent.com/PopHIVE/epic_preprocessing/main/data/cosmos_resp_infections/standard/monthly_tests.csv.gz'",
+          "Warning: failed to download no_geo.csv.gz: cannot open URL 'https://raw.githubusercontent.com/PopHIVE/epic_preprocessing/main/data/cosmos_resp_infections/standard/no_geo.csv.gz'",
+          "Warning: failed to download quarterly_gas.csv.gz: cannot open URL 'https://raw.githubusercontent.com/PopHIVE/epic_preprocessing/main/data/cosmos_gas/standard/data.csv.gz'",
+          "Warning: failed to merge measure_info.json: cannot open URL 'https://raw.githubusercontent.com/PopHIVE/epic_preprocessing/main/data/cosmos_resp_infections/measure_info.json'"
         ],
         "success": true
       }
     }
   ],
-  "checked": "2026-12-15 18:53:39",
+  "checked": "2026-12-25 18:38:43",
   "check_results": {
-    "data/epic_resp_infections/standard/monthly_tests.csv.gz": [],
-    "data/epic_resp_infections/standard/no_geo.csv.gz": [],
-    "data/epic_resp_infections/standard/quarterly_gas.csv.gz": [],
     "data/epic_resp_infections/standard/weekly.csv.gz": []
   },
   "standalone": true,
   "raw_state": {
-    "weekly.csv.gz": "18417021b965381219fc057ce551c3b3",
-    "monthly_tests.csv.gz": "453565e248deb1f3d10baa9dcd4a6e01",
-    "no_geo.csv.gz": "e4582b26d9bf8ec815d39de50065572d",
-    "quarterly_gas.csv.gz": "e4c628211a213d25b38fc561d40d4563"
+    "weekly.csv.gz": "18417021b965381219fc057ce551c3b3"
   },
   "standard_state": {
     "./data/epic_resp_infections/measure_info.json": "d54da8460e3949df7352ec5ad6123570",
-    "./data/epic_resp_infections/standard/monthly_tests.csv.gz": "453565e248deb1f3d10baa9dcd4a6e01",
-    "./data/epic_resp_infections/standard/no_geo.csv.gz": "e4582b26d9bf8ec815d39de50065572d",
-    "./data/epic_resp_infections/standard/quarterly_gas.csv.gz": "e4c628211a213d25b38fc561d40d4563",
     "./data/epic_resp_infections/standard/weekly.csv.gz": "18417021b965381219fc057ce551c3b3"
   }
 }

@@ -11,10 +11,26 @@
       "name": "county_chronic",
       "filename": "county_chronic.parquet",
       "versions": {
-        "hash": ["ebd39c1c35b81350a985854ad655968593242320", "9cdc8a5c02d6926f57b36332f706ef55cc493817", "5325b77c9218172d8b08c3cf3b4d4ae3fe16ff68"],
-        "author": ["GitHub Actions <actions@github.com>", "Callie Annas <callie.annas@yale.edu>", "Callie Annas <callie.annas@yale.edu>"],
-        "date": ["Fri Jun 19 20:16:40 2026 +0000", "Thu Jun 18 12:12:21 2026 -0400", "Wed Jun 17 10:38:41 2026 -0400"],
-        "message": ["scheduled data build", "Updates to CHR exploration (bundles and corrects data workflow)", "Creating new county-level chronic condition bundle"]
+        "hash": [
+          "ebd39c1c35b81350a985854ad655968593242320",
+          "9cdc8a5c02d6926f57b36332f706ef55cc493817",
+          "5325b77c9218172d8b08c3cf3b4d4ae3fe16ff68"
+        ],
+        "author": [
+          "GitHub Actions <actions@github.com>",
+          "Callie Annas <callie.annas@yale.edu>",
+          "Callie Annas <callie.annas@yale.edu>"
+        ],
+        "date": [
+          "Fri Jun 19 20:16:40 2026 +0000",
+          "Thu Jun 18 12:12:21 2026 -0400",
+          "Wed Jun 17 10:38:41 2026 -0400"
+        ],
+        "message": [
+          "scheduled data build",
+          "Updates to CHR exploration (bundles and corrects data workflow)",
+          "Creating new county-level chronic condition bundle"
+        ]
       },
       "source": [],
       "data_format": "tall",
@@ -26,8 +42,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-07-31 20:44:20.771874",
-      "last_modified": "2026-07-31 20:44:20.771874",
+      "created": "2026-12-25 18:08:38.888872",
+      "last_modified": "2026-12-25 18:08:38.888872",
       "vintage": {},
       "row_count": 401706,
       "entity_count": 3159,
@@ -3245,39 +3261,345 @@
               "levels": {
                 "chr_diabetes_prevalence": {
                   "source_id": "chr_diabetes_prevalence",
-                  "id": "chr_diabetes_prevalence"
+                  "id": "chr_diabetes_prevalence",
+                  "name": "chr_diabetes_prevalence",
+                  "duplicates": 50020,
+                  "info": {
+                    "id": "chr_diabetes_prevalence",
+                    "short_name": "Diabetes Prevalence",
+                    "long_name": "Diagnosed Diabetes Prevalence",
+                    "category": "chronic",
+                    "short_description": "Percentage of adults aged 18+ with diagnosed diabetes (age-adjusted).",
+                    "long_description": "Percentage of adults aged 18 and above with diagnosed diabetes (age-adjusted), from the CDC Division of Diabetes Translation.",
+                    "statement": "In {location}, {value}% of adults had diagnosed diabetes.",
+                    "measure_type": "Percent",
+                    "unit": "Percent",
+                    "time_resolution": "Year",
+                    "sources": [
+                      {
+                        "id": "chr"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "county_health_rankings",
+                      "data_dir": "/data/county_health_rankings/standard",
+                      "file": "data_county.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    1,
+                    15
+                  ],
+                  "type": "float",
+                  "missing": 3152,
+                  "mean": 0.110028,
+                  "sd": 0.026496,
+                  "min": 0.018,
+                  "max": 0.341
                 },
                 "chr_adult_obesity": {
                   "source_id": "chr_adult_obesity",
-                  "id": "chr_adult_obesity"
+                  "id": "chr_adult_obesity",
+                  "name": "chr_adult_obesity",
+                  "duplicates": 49865,
+                  "info": {
+                    "id": "chr_adult_obesity",
+                    "short_name": "Adult Obesity",
+                    "long_name": "Adult Obesity Prevalence",
+                    "category": "chronic",
+                    "short_description": "Percentage of adults with BMI ≥ 30 (age-adjusted).",
+                    "long_description": "Percentage of the adult population (age 18 and older) that reports a body mass index (BMI) greater than or equal to 30 kg/m2 (age-adjusted), from the BRFSS.",
+                    "statement": "In {location}, {value}% of adults were obese.",
+                    "measure_type": "Percent",
+                    "unit": "Percent",
+                    "time_resolution": "Year",
+                    "sources": [
+                      {
+                        "id": "chr"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "county_health_rankings",
+                      "data_dir": "/data/county_health_rankings/standard",
+                      "file": "data_county.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    0,
+                    15
+                  ],
+                  "type": "float",
+                  "missing": 10,
+                  "mean": 0.32385,
+                  "sd": 0.053549,
+                  "min": 0.107,
+                  "max": 0.589
                 },
                 "chr_poor_or_fair_health": {
                   "source_id": "chr_poor_or_fair_health",
-                  "id": "chr_poor_or_fair_health"
+                  "id": "chr_poor_or_fair_health",
+                  "name": "chr_poor_or_fair_health",
+                  "duplicates": 35953,
+                  "info": {
+                    "id": "chr_poor_or_fair_health",
+                    "short_name": "Poor or Fair Health",
+                    "long_name": "Adults Reporting Poor or Fair Health",
+                    "category": "chronic",
+                    "short_description": "Percentage of adults reporting fair or poor health (age-adjusted).",
+                    "long_description": "Percentage of adults reporting fair or poor health (age-adjusted), based on self-reported health status from the Behavioral Risk Factor Surveillance System (BRFSS).",
+                    "statement": "In {location}, {value}% of adults reported fair or poor health.",
+                    "measure_type": "Percent",
+                    "unit": "Percent",
+                    "time_resolution": "Year",
+                    "sources": [
+                      {
+                        "id": "chr"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "county_health_rankings",
+                      "data_dir": "/data/county_health_rankings/standard",
+                      "file": "data_county.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    0,
+                    15
+                  ],
+                  "type": "float",
+                  "missing": 2439,
+                  "mean": 0.176889,
+                  "sd": 0.05353,
+                  "min": 0.02,
+                  "max": 0.508
                 },
                 "chr_poor_physical_health_days": {
                   "source_id": "chr_poor_physical_health_days",
-                  "id": "chr_poor_physical_health_days"
+                  "id": "chr_poor_physical_health_days",
+                  "name": "chr_poor_physical_health_days",
+                  "duplicates": 24666,
+                  "info": {
+                    "id": "chr_poor_physical_health_days",
+                    "short_name": "Poor Physical Health Days",
+                    "long_name": "Average Physically Unhealthy Days per Month",
+                    "category": "chronic",
+                    "short_description": "Average number of physically unhealthy days reported in past 30 days (age-adjusted).",
+                    "long_description": "Average number of physically unhealthy days reported in past 30 days (age-adjusted), from the BRFSS.",
+                    "statement": "In {location}, adults reported an average of {value} physically unhealthy days per month.",
+                    "measure_type": "Count",
+                    "unit": "Days per month",
+                    "time_resolution": "Year",
+                    "sources": [
+                      {
+                        "id": "chr"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "county_health_rankings",
+                      "data_dir": "/data/county_health_rankings/standard",
+                      "file": "data_county.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    0,
+                    15
+                  ],
+                  "type": "float",
+                  "missing": 1542,
+                  "mean": 3.936851,
+                  "sd": 0.909677,
+                  "min": 0.6,
+                  "max": 11.2
                 },
                 "chr_poor_mental_health_days": {
                   "source_id": "chr_poor_mental_health_days",
-                  "id": "chr_poor_mental_health_days"
+                  "id": "chr_poor_mental_health_days",
+                  "name": "chr_poor_mental_health_days",
+                  "duplicates": 24688,
+                  "info": {
+                    "id": "chr_poor_mental_health_days",
+                    "short_name": "Poor Mental Health Days",
+                    "long_name": "Average Mentally Unhealthy Days per Month",
+                    "category": "chronic",
+                    "short_description": "Average number of mentally unhealthy days reported in past 30 days (age-adjusted).",
+                    "long_description": "Average number of mentally unhealthy days reported in past 30 days (age-adjusted), from the BRFSS.",
+                    "statement": "In {location}, adults reported an average of {value} mentally unhealthy days per month.",
+                    "measure_type": "Count",
+                    "unit": "Days per month",
+                    "time_resolution": "Year",
+                    "sources": [
+                      {
+                        "id": "chr"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "county_health_rankings",
+                      "data_dir": "/data/county_health_rankings/standard",
+                      "file": "data_county.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    0,
+                    15
+                  ],
+                  "type": "float",
+                  "missing": 2010,
+                  "mean": 4.128936,
+                  "sd": 1.048567,
+                  "min": 0.4,
+                  "max": 10.1
                 },
                 "chr_premature_death": {
                   "source_id": "chr_premature_death",
-                  "id": "chr_premature_death"
+                  "id": "chr_premature_death",
+                  "name": "chr_premature_death",
+                  "duplicates": 8307,
+                  "info": {
+                    "id": "chr_premature_death",
+                    "short_name": "Premature Death",
+                    "long_name": "Years of Potential Life Lost (YPLL)",
+                    "category": "chronic",
+                    "short_description": "Years of potential life lost before age 75 per 100,000 population.",
+                    "long_description": "Years of potential life lost before age 75 per 100,000 population (age-adjusted). This measure captures the burden of premature death by weighting deaths that occur at younger ages more heavily.",
+                    "statement": "In {location}, the premature death rate was {value} years of potential life lost per 100,000 population.",
+                    "measure_type": "Rate",
+                    "unit": "Years lost per 100,000 population",
+                    "time_resolution": "Year",
+                    "sources": [
+                      {
+                        "id": "chr"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "county_health_rankings",
+                      "data_dir": "/data/county_health_rankings/standard",
+                      "file": "data_county.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    0,
+                    15
+                  ],
+                  "type": "float",
+                  "missing": 1086,
+                  "mean": 8559.287104,
+                  "sd": 2834.350007,
+                  "min": 0,
+                  "max": 46417.851928
                 },
                 "chr_premature_age_adjusted_mortality": {
                   "source_id": "chr_premature_age_adjusted_mortality",
-                  "id": "chr_premature_age_adjusted_mortality"
+                  "id": "chr_premature_age_adjusted_mortality",
+                  "name": "chr_premature_age_adjusted_mortality",
+                  "duplicates": 30436,
+                  "info": {
+                    "id": "chr_premature_age_adjusted_mortality",
+                    "short_name": "Premature Age-Adjusted Mortality",
+                    "long_name": "Premature Age-Adjusted Mortality Rate",
+                    "category": "chronic",
+                    "short_description": "Number of deaths among residents under age 75 per 100,000 population (age-adjusted).",
+                    "long_description": "Number of deaths among residents under age 75 per 100,000 population (age-adjusted), from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+                    "statement": "In {location}, the premature age-adjusted mortality rate was {value} per 100,000 population.",
+                    "measure_type": "Rate",
+                    "unit": "Per 100,000 population",
+                    "time_resolution": "Year",
+                    "sources": [
+                      {
+                        "id": "chr"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "county_health_rankings",
+                      "data_dir": "/data/county_health_rankings/standard",
+                      "file": "data_county.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    3,
+                    15
+                  ],
+                  "type": "float",
+                  "missing": 10245,
+                  "mean": 416.932727,
+                  "sd": 123.674853,
+                  "min": 118.5,
+                  "max": 1948.611234
                 },
                 "chr_life_expectancy": {
                   "source_id": "chr_life_expectancy",
-                  "id": "chr_life_expectancy"
+                  "id": "chr_life_expectancy",
+                  "name": "chr_life_expectancy",
+                  "duplicates": 31844,
+                  "info": {
+                    "id": "chr_life_expectancy",
+                    "short_name": "Life Expectancy",
+                    "long_name": "Life Expectancy at Birth",
+                    "category": "chronic",
+                    "short_description": "Average number of years people are expected to live.",
+                    "long_description": "Average number of years a person born in a given area is expected to live, based on age-specific death rates, from the National Center for Health Statistics and CDC WONDER.",
+                    "statement": "In {location}, life expectancy at birth was {value} years.",
+                    "measure_type": "Count",
+                    "unit": "Years",
+                    "time_resolution": "Year",
+                    "sources": [
+                      {
+                        "id": "chr"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "county_health_rankings",
+                      "data_dir": "/data/county_health_rankings/standard",
+                      "file": "data_county.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    9,
+                    15
+                  ],
+                  "type": "float",
+                  "missing": 28773,
+                  "mean": 76.730568,
+                  "sd": 3.369253,
+                  "min": 53.980813,
+                  "max": 113.462137
                 },
                 "chr_preventable_hospital_stays": {
                   "source_id": "chr_preventable_hospital_stays",
-                  "id": "chr_preventable_hospital_stays"
+                  "id": "chr_preventable_hospital_stays",
+                  "name": "chr_preventable_hospital_stays",
+                  "duplicates": 23023,
+                  "info": {
+                    "id": "chr_preventable_hospital_stays",
+                    "short_name": "Preventable Hospital Stays",
+                    "long_name": "Preventable Hospital Stays Rate",
+                    "category": "chronic",
+                    "short_description": "Rate of hospital stays for ambulatory-care sensitive conditions per 100,000 Medicare enrollees.",
+                    "long_description": "Discharge rate for ambulatory care-sensitive (preventable) conditions per 100,000 Medicare enrollees, from the Dartmouth Atlas of Health Care.",
+                    "statement": "In {location}, there were {value} preventable hospital stays per 100,000 Medicare enrollees.",
+                    "measure_type": "Rate",
+                    "unit": "Per 100,000 Medicare enrollees",
+                    "time_resolution": "Year",
+                    "sources": [
+                      {
+                        "id": "chr"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "county_health_rankings",
+                      "data_dir": "/data/county_health_rankings/standard",
+                      "file": "data_county.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    0,
+                    15
+                  ],
+                  "type": "float",
+                  "missing": 1467,
+                  "mean": 1750.494796,
+                  "sd": 2212.640029,
+                  "min": 12.23,
+                  "max": 33333
                 }
               },
               "id": "outcome_name"
@@ -3345,39 +3667,345 @@
       "levels": {
         "chr_diabetes_prevalence": {
           "source_id": "chr_diabetes_prevalence",
-          "id": "chr_diabetes_prevalence"
+          "id": "chr_diabetes_prevalence",
+          "name": "chr_diabetes_prevalence",
+          "duplicates": 50020,
+          "info": {
+            "id": "chr_diabetes_prevalence",
+            "short_name": "Diabetes Prevalence",
+            "long_name": "Diagnosed Diabetes Prevalence",
+            "category": "chronic",
+            "short_description": "Percentage of adults aged 18+ with diagnosed diabetes (age-adjusted).",
+            "long_description": "Percentage of adults aged 18 and above with diagnosed diabetes (age-adjusted), from the CDC Division of Diabetes Translation.",
+            "statement": "In {location}, {value}% of adults had diagnosed diabetes.",
+            "measure_type": "Percent",
+            "unit": "Percent",
+            "time_resolution": "Year",
+            "sources": [
+              {
+                "id": "chr"
+              }
+            ],
+            "source_file": {
+              "project": "county_health_rankings",
+              "data_dir": "/data/county_health_rankings/standard",
+              "file": "data_county.csv.gz"
+            }
+          },
+          "time_range": [
+            1,
+            15
+          ],
+          "type": "float",
+          "missing": 3152,
+          "mean": 0.110028,
+          "sd": 0.026496,
+          "min": 0.018,
+          "max": 0.341
         },
         "chr_adult_obesity": {
           "source_id": "chr_adult_obesity",
-          "id": "chr_adult_obesity"
+          "id": "chr_adult_obesity",
+          "name": "chr_adult_obesity",
+          "duplicates": 49865,
+          "info": {
+            "id": "chr_adult_obesity",
+            "short_name": "Adult Obesity",
+            "long_name": "Adult Obesity Prevalence",
+            "category": "chronic",
+            "short_description": "Percentage of adults with BMI ≥ 30 (age-adjusted).",
+            "long_description": "Percentage of the adult population (age 18 and older) that reports a body mass index (BMI) greater than or equal to 30 kg/m2 (age-adjusted), from the BRFSS.",
+            "statement": "In {location}, {value}% of adults were obese.",
+            "measure_type": "Percent",
+            "unit": "Percent",
+            "time_resolution": "Year",
+            "sources": [
+              {
+                "id": "chr"
+              }
+            ],
+            "source_file": {
+              "project": "county_health_rankings",
+              "data_dir": "/data/county_health_rankings/standard",
+              "file": "data_county.csv.gz"
+            }
+          },
+          "time_range": [
+            0,
+            15
+          ],
+          "type": "float",
+          "missing": 10,
+          "mean": 0.32385,
+          "sd": 0.053549,
+          "min": 0.107,
+          "max": 0.589
         },
         "chr_poor_or_fair_health": {
           "source_id": "chr_poor_or_fair_health",
-          "id": "chr_poor_or_fair_health"
+          "id": "chr_poor_or_fair_health",
+          "name": "chr_poor_or_fair_health",
+          "duplicates": 35953,
+          "info": {
+            "id": "chr_poor_or_fair_health",
+            "short_name": "Poor or Fair Health",
+            "long_name": "Adults Reporting Poor or Fair Health",
+            "category": "chronic",
+            "short_description": "Percentage of adults reporting fair or poor health (age-adjusted).",
+            "long_description": "Percentage of adults reporting fair or poor health (age-adjusted), based on self-reported health status from the Behavioral Risk Factor Surveillance System (BRFSS).",
+            "statement": "In {location}, {value}% of adults reported fair or poor health.",
+            "measure_type": "Percent",
+            "unit": "Percent",
+            "time_resolution": "Year",
+            "sources": [
+              {
+                "id": "chr"
+              }
+            ],
+            "source_file": {
+              "project": "county_health_rankings",
+              "data_dir": "/data/county_health_rankings/standard",
+              "file": "data_county.csv.gz"
+            }
+          },
+          "time_range": [
+            0,
+            15
+          ],
+          "type": "float",
+          "missing": 2439,
+          "mean": 0.176889,
+          "sd": 0.05353,
+          "min": 0.02,
+          "max": 0.508
         },
         "chr_poor_physical_health_days": {
           "source_id": "chr_poor_physical_health_days",
-          "id": "chr_poor_physical_health_days"
+          "id": "chr_poor_physical_health_days",
+          "name": "chr_poor_physical_health_days",
+          "duplicates": 24666,
+          "info": {
+            "id": "chr_poor_physical_health_days",
+            "short_name": "Poor Physical Health Days",
+            "long_name": "Average Physically Unhealthy Days per Month",
+            "category": "chronic",
+            "short_description": "Average number of physically unhealthy days reported in past 30 days (age-adjusted).",
+            "long_description": "Average number of physically unhealthy days reported in past 30 days (age-adjusted), from the BRFSS.",
+            "statement": "In {location}, adults reported an average of {value} physically unhealthy days per month.",
+            "measure_type": "Count",
+            "unit": "Days per month",
+            "time_resolution": "Year",
+            "sources": [
+              {
+                "id": "chr"
+              }
+            ],
+            "source_file": {
+              "project": "county_health_rankings",
+              "data_dir": "/data/county_health_rankings/standard",
+              "file": "data_county.csv.gz"
+            }
+          },
+          "time_range": [
+            0,
+            15
+          ],
+          "type": "float",
+          "missing": 1542,
+          "mean": 3.936851,
+          "sd": 0.909677,
+          "min": 0.6,
+          "max": 11.2
         },
         "chr_poor_mental_health_days": {
           "source_id": "chr_poor_mental_health_days",
-          "id": "chr_poor_mental_health_days"
+          "id": "chr_poor_mental_health_days",
+          "name": "chr_poor_mental_health_days",
+          "duplicates": 24688,
+          "info": {
+            "id": "chr_poor_mental_health_days",
+            "short_name": "Poor Mental Health Days",
+            "long_name": "Average Mentally Unhealthy Days per Month",
+            "category": "chronic",
+            "short_description": "Average number of mentally unhealthy days reported in past 30 days (age-adjusted).",
+            "long_description": "Average number of mentally unhealthy days reported in past 30 days (age-adjusted), from the BRFSS.",
+            "statement": "In {location}, adults reported an average of {value} mentally unhealthy days per month.",
+            "measure_type": "Count",
+            "unit": "Days per month",
+            "time_resolution": "Year",
+            "sources": [
+              {
+                "id": "chr"
+              }
+            ],
+            "source_file": {
+              "project": "county_health_rankings",
+              "data_dir": "/data/county_health_rankings/standard",
+              "file": "data_county.csv.gz"
+            }
+          },
+          "time_range": [
+            0,
+            15
+          ],
+          "type": "float",
+          "missing": 2010,
+          "mean": 4.128936,
+          "sd": 1.048567,
+          "min": 0.4,
+          "max": 10.1
         },
         "chr_premature_death": {
           "source_id": "chr_premature_death",
-          "id": "chr_premature_death"
+          "id": "chr_premature_death",
+          "name": "chr_premature_death",
+          "duplicates": 8307,
+          "info": {
+            "id": "chr_premature_death",
+            "short_name": "Premature Death",
+            "long_name": "Years of Potential Life Lost (YPLL)",
+            "category": "chronic",
+            "short_description": "Years of potential life lost before age 75 per 100,000 population.",
+            "long_description": "Years of potential life lost before age 75 per 100,000 population (age-adjusted). This measure captures the burden of premature death by weighting deaths that occur at younger ages more heavily.",
+            "statement": "In {location}, the premature death rate was {value} years of potential life lost per 100,000 population.",
+            "measure_type": "Rate",
+            "unit": "Years lost per 100,000 population",
+            "time_resolution": "Year",
+            "sources": [
+              {
+                "id": "chr"
+              }
+            ],
+            "source_file": {
+              "project": "county_health_rankings",
+              "data_dir": "/data/county_health_rankings/standard",
+              "file": "data_county.csv.gz"
+            }
+          },
+          "time_range": [
+            0,
+            15
+          ],
+          "type": "float",
+          "missing": 1086,
+          "mean": 8559.287104,
+          "sd": 2834.350007,
+          "min": 0,
+          "max": 46417.851928
         },
         "chr_premature_age_adjusted_mortality": {
           "source_id": "chr_premature_age_adjusted_mortality",
-          "id": "chr_premature_age_adjusted_mortality"
+          "id": "chr_premature_age_adjusted_mortality",
+          "name": "chr_premature_age_adjusted_mortality",
+          "duplicates": 30436,
+          "info": {
+            "id": "chr_premature_age_adjusted_mortality",
+            "short_name": "Premature Age-Adjusted Mortality",
+            "long_name": "Premature Age-Adjusted Mortality Rate",
+            "category": "chronic",
+            "short_description": "Number of deaths among residents under age 75 per 100,000 population (age-adjusted).",
+            "long_description": "Number of deaths among residents under age 75 per 100,000 population (age-adjusted), from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+            "statement": "In {location}, the premature age-adjusted mortality rate was {value} per 100,000 population.",
+            "measure_type": "Rate",
+            "unit": "Per 100,000 population",
+            "time_resolution": "Year",
+            "sources": [
+              {
+                "id": "chr"
+              }
+            ],
+            "source_file": {
+              "project": "county_health_rankings",
+              "data_dir": "/data/county_health_rankings/standard",
+              "file": "data_county.csv.gz"
+            }
+          },
+          "time_range": [
+            3,
+            15
+          ],
+          "type": "float",
+          "missing": 10245,
+          "mean": 416.932727,
+          "sd": 123.674853,
+          "min": 118.5,
+          "max": 1948.611234
         },
         "chr_life_expectancy": {
           "source_id": "chr_life_expectancy",
-          "id": "chr_life_expectancy"
+          "id": "chr_life_expectancy",
+          "name": "chr_life_expectancy",
+          "duplicates": 31844,
+          "info": {
+            "id": "chr_life_expectancy",
+            "short_name": "Life Expectancy",
+            "long_name": "Life Expectancy at Birth",
+            "category": "chronic",
+            "short_description": "Average number of years people are expected to live.",
+            "long_description": "Average number of years a person born in a given area is expected to live, based on age-specific death rates, from the National Center for Health Statistics and CDC WONDER.",
+            "statement": "In {location}, life expectancy at birth was {value} years.",
+            "measure_type": "Count",
+            "unit": "Years",
+            "time_resolution": "Year",
+            "sources": [
+              {
+                "id": "chr"
+              }
+            ],
+            "source_file": {
+              "project": "county_health_rankings",
+              "data_dir": "/data/county_health_rankings/standard",
+              "file": "data_county.csv.gz"
+            }
+          },
+          "time_range": [
+            9,
+            15
+          ],
+          "type": "float",
+          "missing": 28773,
+          "mean": 76.730568,
+          "sd": 3.369253,
+          "min": 53.980813,
+          "max": 113.462137
         },
         "chr_preventable_hospital_stays": {
           "source_id": "chr_preventable_hospital_stays",
-          "id": "chr_preventable_hospital_stays"
+          "id": "chr_preventable_hospital_stays",
+          "name": "chr_preventable_hospital_stays",
+          "duplicates": 23023,
+          "info": {
+            "id": "chr_preventable_hospital_stays",
+            "short_name": "Preventable Hospital Stays",
+            "long_name": "Preventable Hospital Stays Rate",
+            "category": "chronic",
+            "short_description": "Rate of hospital stays for ambulatory-care sensitive conditions per 100,000 Medicare enrollees.",
+            "long_description": "Discharge rate for ambulatory care-sensitive (preventable) conditions per 100,000 Medicare enrollees, from the Dartmouth Atlas of Health Care.",
+            "statement": "In {location}, there were {value} preventable hospital stays per 100,000 Medicare enrollees.",
+            "measure_type": "Rate",
+            "unit": "Per 100,000 Medicare enrollees",
+            "time_resolution": "Year",
+            "sources": [
+              {
+                "id": "chr"
+              }
+            ],
+            "source_file": {
+              "project": "county_health_rankings",
+              "data_dir": "/data/county_health_rankings/standard",
+              "file": "data_county.csv.gz"
+            }
+          },
+          "time_range": [
+            0,
+            15
+          ],
+          "type": "float",
+          "missing": 1467,
+          "mean": 1750.494796,
+          "sd": 2212.640029,
+          "min": 12.23,
+          "max": 33333
         }
       },
       "id": "bundle_county_chronic/dist/county_chronic.parquet|outcome_name"

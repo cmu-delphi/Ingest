@@ -273,8 +273,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-09-15 18:15:13.236204",
-      "last_modified": "2026-09-15 18:15:13.236204",
+      "created": "2026-12-25 18:36:47.521312",
+      "last_modified": "2026-12-25 18:36:47.521312",
       "vintage": {},
       "row_count": 5306,
       "entity_count": 55,
@@ -764,8 +764,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-09-15 18:15:13.240204",
-      "last_modified": "2026-09-15 18:15:13.240204",
+      "created": "2026-12-25 18:08:38.862872",
+      "last_modified": "2026-12-25 18:08:38.862872",
       "vintage": {},
       "row_count": 88714,
       "entity_count": 3257,
@@ -4076,75 +4076,11 @@
               "levels": {
                 "Epic Cosmos: BMI": {
                   "source_id": "obesity_bmi",
-                  "id": "Epic Cosmos: BMI",
-                  "name": "obesity_bmi",
-                  "duplicates": 1602,
-                  "info": {
-                    "id": "obesity_bmi",
-                    "short_name": "BMI >= 30",
-                    "long_name": "Body Mass Index (BMI) 30 or more",
-                    "short_description": "Percent of sample with a BMI of 30 or more in the past 2 years.",
-                    "long_description": "Percent of sample with a Body Mass Index (BMI) measurement of 30 or more in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-                    "measure_type": "percent",
-                    "unit": "%",
-                    "time_resolution": "Year",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_chronic",
-                      "data_dir": "/data/epic_chronic/standard",
-                      "file": "state_year.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    9
-                  ],
-                  "type": "float",
-                  "missing": 0,
-                  "mean": 33.544171,
-                  "sd": 13.535966,
-                  "min": 2.66,
-                  "max": 60.25
+                  "id": "Epic Cosmos: BMI"
                 },
                 "Epic Cosmos: HbA1c": {
                   "source_id": "diabetes_a1c_6_5",
-                  "id": "Epic Cosmos: HbA1c",
-                  "name": "diabetes_a1c_6_5",
-                  "duplicates": 2720,
-                  "info": {
-                    "id": "diabetes_a1c_6_5",
-                    "short_name": "Elevated hemoglobin A1c > 6.5%",
-                    "long_name": "Prevalence of diabetes based on elevated Hemoglobin A1c in the previous 2 years",
-                    "short_description": "Percent of sample with Hemoglobin A1c greater than 6.5%.",
-                    "long_description": "Percent of sample with a measurement of Hemoglobin A1c greater than 6.5% in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-                    "measure_type": "percent",
-                    "unit": "%",
-                    "time_resolution": "Year",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_chronic",
-                      "data_dir": "/data/epic_chronic/standard",
-                      "file": "state_year.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    9
-                  ],
-                  "type": "float",
-                  "missing": 0,
-                  "mean": 5.833695,
-                  "sd": 4.745256,
-                  "min": 0.08,
-                  "max": 19.46
+                  "id": "Epic Cosmos: HbA1c"
                 },
                 "Medicare FFS": {
                   "source_id": "cms_diabetes",
@@ -4494,8 +4430,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-09-15 18:15:13.241204",
-      "last_modified": "2026-09-15 18:15:13.241204",
+      "created": "2026-12-25 18:08:38.862872",
+      "last_modified": "2026-12-25 18:08:38.862872",
       "vintage": {},
       "row_count": 16640,
       "entity_count": 52,
@@ -4702,111 +4638,15 @@
               "levels": {
                 "Epic Cosmos: BMI": {
                   "source_id": "obesity_bmi",
-                  "id": "Epic Cosmos: BMI",
-                  "name": "obesity_bmi",
-                  "duplicates": 1602,
-                  "info": {
-                    "id": "obesity_bmi",
-                    "short_name": "BMI >= 30",
-                    "long_name": "Body Mass Index (BMI) 30 or more",
-                    "short_description": "Percent of sample with a BMI of 30 or more in the past 2 years.",
-                    "long_description": "Percent of sample with a Body Mass Index (BMI) measurement of 30 or more in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-                    "measure_type": "percent",
-                    "unit": "%",
-                    "time_resolution": "Year",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_chronic",
-                      "data_dir": "/data/epic_chronic/standard",
-                      "file": "state_year.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    9
-                  ],
-                  "type": "float",
-                  "missing": 0,
-                  "mean": 33.544171,
-                  "sd": 13.535966,
-                  "min": 2.66,
-                  "max": 60.25
+                  "id": "Epic Cosmos: BMI"
                 },
                 "Epic Cosmos: HbA1c": {
                   "source_id": "diabetes_a1c_6_5",
-                  "id": "Epic Cosmos: HbA1c",
-                  "name": "diabetes_a1c_6_5",
-                  "duplicates": 2720,
-                  "info": {
-                    "id": "diabetes_a1c_6_5",
-                    "short_name": "Elevated hemoglobin A1c > 6.5%",
-                    "long_name": "Prevalence of diabetes based on elevated Hemoglobin A1c in the previous 2 years",
-                    "short_description": "Percent of sample with Hemoglobin A1c greater than 6.5%.",
-                    "long_description": "Percent of sample with a measurement of Hemoglobin A1c greater than 6.5% in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-                    "measure_type": "percent",
-                    "unit": "%",
-                    "time_resolution": "Year",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_chronic",
-                      "data_dir": "/data/epic_chronic/standard",
-                      "file": "state_year.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    9
-                  ],
-                  "type": "float",
-                  "missing": 0,
-                  "mean": 5.833695,
-                  "sd": 4.745256,
-                  "min": 0.08,
-                  "max": 19.46
+                  "id": "Epic Cosmos: HbA1c"
                 },
                 "Epic Cosmos: ICD10": {
                   "source_id": "diabetes_dx_ccw",
-                  "id": "Epic Cosmos: ICD10",
-                  "name": "diabetes_dx_ccw",
-                  "duplicates": 2231,
-                  "info": {
-                    "id": "diabetes_dx_ccw",
-                    "short_name": "Diabetes CCW definition",
-                    "long_name": "Diabetes based on the CCW definition",
-                    "short_description": "Percent of sample with a diagnostic code for diabetes based on the CCW definition.",
-                    "long_description": "Percent of sample with a diagnostic code for diabetes on an encounter in the past 2 years, similar to the CCW definition: https://www2.ccwdata.org/web/guest/condition-categories-chronic. Data accessed via Epic Cosmos SlicerDicer.",
-                    "measure_type": "percent",
-                    "unit": "%",
-                    "time_resolution": "Year",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_chronic",
-                      "data_dir": "/data/epic_chronic/standard",
-                      "file": "state_year.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    9
-                  ],
-                  "type": "float",
-                  "missing": 0,
-                  "mean": 9.927077,
-                  "sd": 8.063694,
-                  "min": 0.178891,
-                  "max": 33.12
+                  "id": "Epic Cosmos: ICD10"
                 }
               },
               "id": "source"
@@ -4970,8 +4810,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-09-15 18:15:13.242204",
-      "last_modified": "2026-09-15 18:15:13.242204",
+      "created": "2026-12-25 18:08:38.863872",
+      "last_modified": "2026-12-25 18:08:38.863872",
       "vintage": {},
       "row_count": 2140,
       "entity_count": 51,
@@ -5308,8 +5148,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-09-15 18:15:13.244204",
-      "last_modified": "2026-09-15 18:15:13.244204",
+      "created": "2026-12-25 18:08:38.865872",
+      "last_modified": "2026-12-25 18:08:38.865872",
       "vintage": {},
       "row_count": 23112,
       "entity_count": 51,
@@ -5525,111 +5365,15 @@
                 },
                 "Epic Cosmos: BMI": {
                   "source_id": "obesity_bmi",
-                  "id": "Epic Cosmos: BMI",
-                  "name": "obesity_bmi",
-                  "duplicates": 1602,
-                  "info": {
-                    "id": "obesity_bmi",
-                    "short_name": "BMI >= 30",
-                    "long_name": "Body Mass Index (BMI) 30 or more",
-                    "short_description": "Percent of sample with a BMI of 30 or more in the past 2 years.",
-                    "long_description": "Percent of sample with a Body Mass Index (BMI) measurement of 30 or more in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-                    "measure_type": "percent",
-                    "unit": "%",
-                    "time_resolution": "Year",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_chronic",
-                      "data_dir": "/data/epic_chronic/standard",
-                      "file": "state_year.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    9
-                  ],
-                  "type": "float",
-                  "missing": 0,
-                  "mean": 33.544171,
-                  "sd": 13.535966,
-                  "min": 2.66,
-                  "max": 60.25
+                  "id": "Epic Cosmos: BMI"
                 },
                 "Epic Cosmos: HbA1c": {
                   "source_id": "diabetes_a1c_6_5",
-                  "id": "Epic Cosmos: HbA1c",
-                  "name": "diabetes_a1c_6_5",
-                  "duplicates": 2720,
-                  "info": {
-                    "id": "diabetes_a1c_6_5",
-                    "short_name": "Elevated hemoglobin A1c > 6.5%",
-                    "long_name": "Prevalence of diabetes based on elevated Hemoglobin A1c in the previous 2 years",
-                    "short_description": "Percent of sample with Hemoglobin A1c greater than 6.5%.",
-                    "long_description": "Percent of sample with a measurement of Hemoglobin A1c greater than 6.5% in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-                    "measure_type": "percent",
-                    "unit": "%",
-                    "time_resolution": "Year",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_chronic",
-                      "data_dir": "/data/epic_chronic/standard",
-                      "file": "state_year.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    9
-                  ],
-                  "type": "float",
-                  "missing": 0,
-                  "mean": 5.833695,
-                  "sd": 4.745256,
-                  "min": 0.08,
-                  "max": 19.46
+                  "id": "Epic Cosmos: HbA1c"
                 },
                 "Epic Cosmos: ICD10": {
                   "source_id": "diabetes_dx_ccw",
-                  "id": "Epic Cosmos: ICD10",
-                  "name": "diabetes_dx_ccw",
-                  "duplicates": 2231,
-                  "info": {
-                    "id": "diabetes_dx_ccw",
-                    "short_name": "Diabetes CCW definition",
-                    "long_name": "Diabetes based on the CCW definition",
-                    "short_description": "Percent of sample with a diagnostic code for diabetes based on the CCW definition.",
-                    "long_description": "Percent of sample with a diagnostic code for diabetes on an encounter in the past 2 years, similar to the CCW definition: https://www2.ccwdata.org/web/guest/condition-categories-chronic. Data accessed via Epic Cosmos SlicerDicer.",
-                    "measure_type": "percent",
-                    "unit": "%",
-                    "time_resolution": "Year",
-                    "sources": [
-                      {
-                        "id": "epic_cosmos"
-                      }
-                    ],
-                    "source_file": {
-                      "project": "epic_chronic",
-                      "data_dir": "/data/epic_chronic/standard",
-                      "file": "state_year.csv.gz"
-                    }
-                  },
-                  "time_range": [
-                    0,
-                    9
-                  ],
-                  "type": "float",
-                  "missing": 0,
-                  "mean": 9.927077,
-                  "sd": 8.063694,
-                  "min": 0.178891,
-                  "max": 33.12
+                  "id": "Epic Cosmos: ICD10"
                 },
                 "Medicare FFS": {
                   "source_id": "cms_diabetes",
@@ -6014,111 +5758,15 @@
       "levels": {
         "Epic Cosmos: BMI": {
           "source_id": "obesity_bmi",
-          "id": "Epic Cosmos: BMI",
-          "name": "obesity_bmi",
-          "duplicates": 1602,
-          "info": {
-            "id": "obesity_bmi",
-            "short_name": "BMI >= 30",
-            "long_name": "Body Mass Index (BMI) 30 or more",
-            "short_description": "Percent of sample with a BMI of 30 or more in the past 2 years.",
-            "long_description": "Percent of sample with a Body Mass Index (BMI) measurement of 30 or more in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-            "measure_type": "percent",
-            "unit": "%",
-            "time_resolution": "Year",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_chronic",
-              "data_dir": "/data/epic_chronic/standard",
-              "file": "state_year.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            9
-          ],
-          "type": "float",
-          "missing": 0,
-          "mean": 33.544171,
-          "sd": 13.535966,
-          "min": 2.66,
-          "max": 60.25
+          "id": "Epic Cosmos: BMI"
         },
         "Epic Cosmos: HbA1c": {
           "source_id": "diabetes_a1c_6_5",
-          "id": "Epic Cosmos: HbA1c",
-          "name": "diabetes_a1c_6_5",
-          "duplicates": 2720,
-          "info": {
-            "id": "diabetes_a1c_6_5",
-            "short_name": "Elevated hemoglobin A1c > 6.5%",
-            "long_name": "Prevalence of diabetes based on elevated Hemoglobin A1c in the previous 2 years",
-            "short_description": "Percent of sample with Hemoglobin A1c greater than 6.5%.",
-            "long_description": "Percent of sample with a measurement of Hemoglobin A1c greater than 6.5% in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-            "measure_type": "percent",
-            "unit": "%",
-            "time_resolution": "Year",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_chronic",
-              "data_dir": "/data/epic_chronic/standard",
-              "file": "state_year.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            9
-          ],
-          "type": "float",
-          "missing": 0,
-          "mean": 5.833695,
-          "sd": 4.745256,
-          "min": 0.08,
-          "max": 19.46
+          "id": "Epic Cosmos: HbA1c"
         },
         "Epic Cosmos: ICD10": {
           "source_id": "diabetes_dx_ccw",
-          "id": "Epic Cosmos: ICD10",
-          "name": "diabetes_dx_ccw",
-          "duplicates": 2231,
-          "info": {
-            "id": "diabetes_dx_ccw",
-            "short_name": "Diabetes CCW definition",
-            "long_name": "Diabetes based on the CCW definition",
-            "short_description": "Percent of sample with a diagnostic code for diabetes based on the CCW definition.",
-            "long_description": "Percent of sample with a diagnostic code for diabetes on an encounter in the past 2 years, similar to the CCW definition: https://www2.ccwdata.org/web/guest/condition-categories-chronic. Data accessed via Epic Cosmos SlicerDicer.",
-            "measure_type": "percent",
-            "unit": "%",
-            "time_resolution": "Year",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_chronic",
-              "data_dir": "/data/epic_chronic/standard",
-              "file": "state_year.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            9
-          ],
-          "type": "float",
-          "missing": 0,
-          "mean": 9.927077,
-          "sd": 8.063694,
-          "min": 0.178891,
-          "max": 33.12
+          "id": "Epic Cosmos: ICD10"
         }
       },
       "id": "bundle_chronic_diseases/dist/epic_prevalence_by_geography_year.parquet|source"
@@ -6273,111 +5921,15 @@
         },
         "Epic Cosmos: BMI": {
           "source_id": "obesity_bmi",
-          "id": "Epic Cosmos: BMI",
-          "name": "obesity_bmi",
-          "duplicates": 1602,
-          "info": {
-            "id": "obesity_bmi",
-            "short_name": "BMI >= 30",
-            "long_name": "Body Mass Index (BMI) 30 or more",
-            "short_description": "Percent of sample with a BMI of 30 or more in the past 2 years.",
-            "long_description": "Percent of sample with a Body Mass Index (BMI) measurement of 30 or more in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-            "measure_type": "percent",
-            "unit": "%",
-            "time_resolution": "Year",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_chronic",
-              "data_dir": "/data/epic_chronic/standard",
-              "file": "state_year.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            9
-          ],
-          "type": "float",
-          "missing": 0,
-          "mean": 33.544171,
-          "sd": 13.535966,
-          "min": 2.66,
-          "max": 60.25
+          "id": "Epic Cosmos: BMI"
         },
         "Epic Cosmos: HbA1c": {
           "source_id": "diabetes_a1c_6_5",
-          "id": "Epic Cosmos: HbA1c",
-          "name": "diabetes_a1c_6_5",
-          "duplicates": 2720,
-          "info": {
-            "id": "diabetes_a1c_6_5",
-            "short_name": "Elevated hemoglobin A1c > 6.5%",
-            "long_name": "Prevalence of diabetes based on elevated Hemoglobin A1c in the previous 2 years",
-            "short_description": "Percent of sample with Hemoglobin A1c greater than 6.5%.",
-            "long_description": "Percent of sample with a measurement of Hemoglobin A1c greater than 6.5% in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-            "measure_type": "percent",
-            "unit": "%",
-            "time_resolution": "Year",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_chronic",
-              "data_dir": "/data/epic_chronic/standard",
-              "file": "state_year.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            9
-          ],
-          "type": "float",
-          "missing": 0,
-          "mean": 5.833695,
-          "sd": 4.745256,
-          "min": 0.08,
-          "max": 19.46
+          "id": "Epic Cosmos: HbA1c"
         },
         "Epic Cosmos: ICD10": {
           "source_id": "diabetes_dx_ccw",
-          "id": "Epic Cosmos: ICD10",
-          "name": "diabetes_dx_ccw",
-          "duplicates": 2231,
-          "info": {
-            "id": "diabetes_dx_ccw",
-            "short_name": "Diabetes CCW definition",
-            "long_name": "Diabetes based on the CCW definition",
-            "short_description": "Percent of sample with a diagnostic code for diabetes based on the CCW definition.",
-            "long_description": "Percent of sample with a diagnostic code for diabetes on an encounter in the past 2 years, similar to the CCW definition: https://www2.ccwdata.org/web/guest/condition-categories-chronic. Data accessed via Epic Cosmos SlicerDicer.",
-            "measure_type": "percent",
-            "unit": "%",
-            "time_resolution": "Year",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_chronic",
-              "data_dir": "/data/epic_chronic/standard",
-              "file": "state_year.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            9
-          ],
-          "type": "float",
-          "missing": 0,
-          "mean": 9.927077,
-          "sd": 8.063694,
-          "min": 0.178891,
-          "max": 33.12
+          "id": "Epic Cosmos: ICD10"
         },
         "Medicare FFS": {
           "source_id": "cms_diabetes",
@@ -6539,75 +6091,11 @@
       "levels": {
         "Epic Cosmos: BMI": {
           "source_id": "obesity_bmi",
-          "id": "Epic Cosmos: BMI",
-          "name": "obesity_bmi",
-          "duplicates": 1602,
-          "info": {
-            "id": "obesity_bmi",
-            "short_name": "BMI >= 30",
-            "long_name": "Body Mass Index (BMI) 30 or more",
-            "short_description": "Percent of sample with a BMI of 30 or more in the past 2 years.",
-            "long_description": "Percent of sample with a Body Mass Index (BMI) measurement of 30 or more in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-            "measure_type": "percent",
-            "unit": "%",
-            "time_resolution": "Year",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_chronic",
-              "data_dir": "/data/epic_chronic/standard",
-              "file": "state_year.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            9
-          ],
-          "type": "float",
-          "missing": 0,
-          "mean": 33.544171,
-          "sd": 13.535966,
-          "min": 2.66,
-          "max": 60.25
+          "id": "Epic Cosmos: BMI"
         },
         "Epic Cosmos: HbA1c": {
           "source_id": "diabetes_a1c_6_5",
-          "id": "Epic Cosmos: HbA1c",
-          "name": "diabetes_a1c_6_5",
-          "duplicates": 2720,
-          "info": {
-            "id": "diabetes_a1c_6_5",
-            "short_name": "Elevated hemoglobin A1c > 6.5%",
-            "long_name": "Prevalence of diabetes based on elevated Hemoglobin A1c in the previous 2 years",
-            "short_description": "Percent of sample with Hemoglobin A1c greater than 6.5%.",
-            "long_description": "Percent of sample with a measurement of Hemoglobin A1c greater than 6.5% in the past 2 years. Data accessed via Epic Cosmos SlicerDicer.",
-            "measure_type": "percent",
-            "unit": "%",
-            "time_resolution": "Year",
-            "sources": [
-              {
-                "id": "epic_cosmos"
-              }
-            ],
-            "source_file": {
-              "project": "epic_chronic",
-              "data_dir": "/data/epic_chronic/standard",
-              "file": "state_year.csv.gz"
-            }
-          },
-          "time_range": [
-            0,
-            9
-          ],
-          "type": "float",
-          "missing": 0,
-          "mean": 5.833695,
-          "sd": 4.745256,
-          "min": 0.08,
-          "max": 19.46
+          "id": "Epic Cosmos: HbA1c"
         },
         "Medicare FFS": {
           "source_id": "cms_diabetes",
