@@ -12,6 +12,7 @@
       "filename": "enteric_diseases.parquet",
       "versions": {
         "hash": [
+          "09ed3cfe70866f4ce678839e38719f64157f2a46",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "8411c7dafb7832119944a8ee3b0ddc6fba3e43f3",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
@@ -72,6 +73,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -82,6 +84,7 @@
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Fri Dec 25 18:39:02 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Tue Dec 15 18:54:13 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
@@ -142,6 +145,7 @@
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
+          "scheduled data build",
           "add epic to enterics bundle",
           "scheduled data build",
           "scheduled data build",
@@ -162,8 +166,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-25 18:36:50.10335",
-      "last_modified": "2026-12-25 18:36:50.10335",
+      "created": "2026-12-29 18:36:10.500518",
+      "last_modified": "2026-12-29 18:36:10.500518",
       "vintage": {},
       "row_count": 218125,
       "entity_count": 52,
@@ -1672,8 +1676,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-25 18:08:38.901872",
-      "last_modified": "2026-12-25 18:08:38.901872",
+      "created": "2026-12-29 18:36:14.277596",
+      "last_modified": "2026-12-29 18:36:14.277596",
       "vintage": {},
       "row_count": 481899,
       "entity_count": 51,
@@ -2013,13 +2017,109 @@
             "info": {
               "levels": {
                 "epic_n_ed_diarrhea": {
-                  "id": "epic_n_ed_diarrhea"
+                  "id": "epic_n_ed_diarrhea",
+                  "name": "epic_n_ed_diarrhea",
+                  "duplicates": 79313,
+                  "info": {
+                    "id": "epic_n_ed_diarrhea",
+                    "short_name": "Diarrhea ED Encounters (Weekly)",
+                    "long_name": "All-Cause Diarrhea Emergency Room (ER) Encounters (Weekly)",
+                    "short_description": "Number of ED encounters with all-cause diarrhea diagnoses, weekly.",
+                    "long_description": "Number of emergency department encounters with all-cause diarrhea ICD-10-CM codes (A00-A09, R19.7), weekly. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5. Named with an 'ed_' prefix to distinguish it from epic_n_all_diarrhea, which covers all encounter types (not ED-specific) in the same file.",
+                    "measure_type": "Count",
+                    "unit": "encounters",
+                    "time_resolution": "Week",
+                    "sources": [
+                      {
+                        "id": "epic_cosmos"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "epic_diarrhea",
+                      "data_dir": "/data/epic_diarrhea/standard",
+                      "file": "data_weekly.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    0,
+                    230
+                  ],
+                  "type": "integer",
+                  "missing": 0,
+                  "mean": 279.215233,
+                  "sd": 1501.445697,
+                  "min": 5,
+                  "max": 38243
                 },
                 "epic_pct_ed_diarrhea": {
-                  "id": "epic_pct_ed_diarrhea"
+                  "id": "epic_pct_ed_diarrhea",
+                  "name": "epic_pct_ed_diarrhea",
+                  "duplicates": 28643,
+                  "info": {
+                    "id": "epic_pct_ed_diarrhea",
+                    "short_name": "Diarrhea ED Encounters (%, Weekly)",
+                    "long_name": "All-Cause Diarrhea Emergency Room (ER) Encounters (%, Weekly)",
+                    "short_description": "Percentage of ED encounters attributable to all-cause diarrhea, weekly.",
+                    "long_description": "Percentage of emergency department encounters attributable to all-cause diarrhea ICD-10-CM codes (A00-A09, R19.7), calculated as epic_n_ed_diarrhea divided by epic_n_ed_encounters_weekly for the same geography, age, and week.",
+                    "measure_type": "Percent",
+                    "unit": "%",
+                    "time_resolution": "Week",
+                    "sources": [
+                      {
+                        "id": "epic_cosmos"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "epic_diarrhea",
+                      "data_dir": "/data/epic_diarrhea/standard",
+                      "file": "data_weekly.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    0,
+                    230
+                  ],
+                  "type": "float",
+                  "missing": 0,
+                  "mean": 2.810923,
+                  "sd": 4.132017,
+                  "min": 0.160979,
+                  "max": 100
                 },
                 "epic_n_ed_encounters_weekly": {
-                  "id": "epic_n_ed_encounters_weekly"
+                  "id": "epic_n_ed_encounters_weekly",
+                  "name": "epic_n_ed_encounters_weekly",
+                  "duplicates": 59205,
+                  "info": {
+                    "id": "epic_n_ed_encounters_weekly",
+                    "short_name": "All-Cause ED Encounters (Weekly)",
+                    "long_name": "Total Weekly Emergency Department Encounters (All Causes)",
+                    "short_description": "Total number of weekly emergency department encounters for any cause.",
+                    "long_description": "Total count of weekly emergency department encounters for any cause, used as the denominator for epic_pct_ed_diarrhea. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5. Distinct from epic_n_encounters_total_weekly, which counts encounters of any type (not just ED).",
+                    "measure_type": "Count",
+                    "unit": "encounters",
+                    "time_resolution": "Week",
+                    "sources": [
+                      {
+                        "id": "epic_cosmos"
+                      }
+                    ],
+                    "source_file": {
+                      "project": "epic_diarrhea",
+                      "data_dir": "/data/epic_diarrhea/standard",
+                      "file": "data_weekly.csv.gz"
+                    }
+                  },
+                  "time_range": [
+                    0,
+                    230
+                  ],
+                  "type": "integer",
+                  "missing": 0,
+                  "mean": 14346.40883,
+                  "sd": 76902.041773,
+                  "min": 5,
+                  "max": 1586973
                 },
                 "epic_n_all_diarrhea": {
                   "id": "epic_n_all_diarrhea",
@@ -2256,8 +2356,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-25 18:36:53.6804",
-      "last_modified": "2026-12-25 18:36:53.6804",
+      "created": "2026-12-29 18:36:12.383557",
+      "last_modified": "2026-12-29 18:36:12.383557",
       "vintage": {},
       "row_count": 1142032,
       "entity_count": 52,
@@ -3564,8 +3664,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-25 18:36:55.499422",
-      "last_modified": "2026-12-25 18:36:55.499422",
+      "created": "2026-12-29 18:36:13.872587",
+      "last_modified": "2026-12-29 18:36:13.872587",
       "vintage": {},
       "row_count": 1144329,
       "entity_count": 52,
@@ -4811,13 +4911,109 @@
     "bundle_enteric_diseases/dist/epic_diarrhea.parquet|measure": {
       "levels": {
         "epic_n_ed_diarrhea": {
-          "id": "epic_n_ed_diarrhea"
+          "id": "epic_n_ed_diarrhea",
+          "name": "epic_n_ed_diarrhea",
+          "duplicates": 79313,
+          "info": {
+            "id": "epic_n_ed_diarrhea",
+            "short_name": "Diarrhea ED Encounters (Weekly)",
+            "long_name": "All-Cause Diarrhea Emergency Room (ER) Encounters (Weekly)",
+            "short_description": "Number of ED encounters with all-cause diarrhea diagnoses, weekly.",
+            "long_description": "Number of emergency department encounters with all-cause diarrhea ICD-10-CM codes (A00-A09, R19.7), weekly. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5. Named with an 'ed_' prefix to distinguish it from epic_n_all_diarrhea, which covers all encounter types (not ED-specific) in the same file.",
+            "measure_type": "Count",
+            "unit": "encounters",
+            "time_resolution": "Week",
+            "sources": [
+              {
+                "id": "epic_cosmos"
+              }
+            ],
+            "source_file": {
+              "project": "epic_diarrhea",
+              "data_dir": "/data/epic_diarrhea/standard",
+              "file": "data_weekly.csv.gz"
+            }
+          },
+          "time_range": [
+            0,
+            230
+          ],
+          "type": "integer",
+          "missing": 0,
+          "mean": 279.215233,
+          "sd": 1501.445697,
+          "min": 5,
+          "max": 38243
         },
         "epic_pct_ed_diarrhea": {
-          "id": "epic_pct_ed_diarrhea"
+          "id": "epic_pct_ed_diarrhea",
+          "name": "epic_pct_ed_diarrhea",
+          "duplicates": 28643,
+          "info": {
+            "id": "epic_pct_ed_diarrhea",
+            "short_name": "Diarrhea ED Encounters (%, Weekly)",
+            "long_name": "All-Cause Diarrhea Emergency Room (ER) Encounters (%, Weekly)",
+            "short_description": "Percentage of ED encounters attributable to all-cause diarrhea, weekly.",
+            "long_description": "Percentage of emergency department encounters attributable to all-cause diarrhea ICD-10-CM codes (A00-A09, R19.7), calculated as epic_n_ed_diarrhea divided by epic_n_ed_encounters_weekly for the same geography, age, and week.",
+            "measure_type": "Percent",
+            "unit": "%",
+            "time_resolution": "Week",
+            "sources": [
+              {
+                "id": "epic_cosmos"
+              }
+            ],
+            "source_file": {
+              "project": "epic_diarrhea",
+              "data_dir": "/data/epic_diarrhea/standard",
+              "file": "data_weekly.csv.gz"
+            }
+          },
+          "time_range": [
+            0,
+            230
+          ],
+          "type": "float",
+          "missing": 0,
+          "mean": 2.810923,
+          "sd": 4.132017,
+          "min": 0.160979,
+          "max": 100
         },
         "epic_n_ed_encounters_weekly": {
-          "id": "epic_n_ed_encounters_weekly"
+          "id": "epic_n_ed_encounters_weekly",
+          "name": "epic_n_ed_encounters_weekly",
+          "duplicates": 59205,
+          "info": {
+            "id": "epic_n_ed_encounters_weekly",
+            "short_name": "All-Cause ED Encounters (Weekly)",
+            "long_name": "Total Weekly Emergency Department Encounters (All Causes)",
+            "short_description": "Total number of weekly emergency department encounters for any cause.",
+            "long_description": "Total count of weekly emergency department encounters for any cause, used as the denominator for epic_pct_ed_diarrhea. Data from Epic Cosmos, which contains de-identified data from 300M+ patients across 1,600+ hospitals. Counts fewer than 10 are suppressed and imputed as 5. Distinct from epic_n_encounters_total_weekly, which counts encounters of any type (not just ED).",
+            "measure_type": "Count",
+            "unit": "encounters",
+            "time_resolution": "Week",
+            "sources": [
+              {
+                "id": "epic_cosmos"
+              }
+            ],
+            "source_file": {
+              "project": "epic_diarrhea",
+              "data_dir": "/data/epic_diarrhea/standard",
+              "file": "data_weekly.csv.gz"
+            }
+          },
+          "time_range": [
+            0,
+            230
+          ],
+          "type": "integer",
+          "missing": 0,
+          "mean": 14346.40883,
+          "sd": 76902.041773,
+          "min": 5,
+          "max": 1586973
         },
         "epic_n_all_diarrhea": {
           "id": "epic_n_all_diarrhea",
@@ -5172,37 +5368,7 @@
   },
   "change_report": {
     "enteric_diseases.parquet": {
-      "state": "changed",
-      "variables": {
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "date": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": "2026-12-19",
-          "dropped_levels": []
-        },
-        "measure": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        },
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        }
-      }
+      "state": "unchanged"
     },
     "epic_diarrhea.parquet": {
       "state": "unchanged"

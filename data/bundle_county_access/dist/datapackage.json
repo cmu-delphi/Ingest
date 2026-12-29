@@ -42,8 +42,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-25 18:08:38.877872",
-      "last_modified": "2026-12-25 18:08:38.877872",
+      "created": "2026-12-29 18:08:10.064155",
+      "last_modified": "2026-12-29 18:08:10.064155",
       "vintage": {},
       "row_count": 356788,
       "entity_count": 3159,
@@ -3263,7 +3263,7 @@
                   "source_id": "chr_primary_care_physicians",
                   "id": "chr_primary_care_physicians",
                   "name": "chr_primary_care_physicians",
-                  "duplicates": 12299,
+                  "duplicates": 108,
                   "info": {
                     "id": "chr_primary_care_physicians",
                     "short_name": "Primary Care Physicians",
@@ -3283,7 +3283,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3291,17 +3291,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 2038,
-                  "mean": 3.809771,
-                  "sd": 18.481591,
-                  "min": 0,
-                  "max": 604.894144
+                  "missing": 6,
+                  "mean": 5.827331,
+                  "sd": 23.523678,
+                  "min": 0.000521,
+                  "max": 213.72771
                 },
                 "chr_other_primary_care_providers": {
                   "source_id": "chr_other_primary_care_providers",
                   "id": "chr_other_primary_care_providers",
                   "name": "chr_other_primary_care_providers",
-                  "duplicates": 19108,
+                  "duplicates": 262,
                   "info": {
                     "id": "chr_other_primary_care_providers",
                     "short_name": "Other Primary Care Providers",
@@ -3321,7 +3321,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3329,17 +3329,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 15995,
-                  "mean": 0.000846,
-                  "sd": 0.000665,
-                  "min": 0,
-                  "max": 0.019205
+                  "missing": 262,
+                  "mean": 0.001093,
+                  "sd": 0.000359,
+                  "min": 0.000348,
+                  "max": 0.002371
                 },
                 "chr_mental_health_providers": {
                   "source_id": "chr_mental_health_providers",
                   "id": "chr_mental_health_providers",
                   "name": "chr_mental_health_providers",
-                  "duplicates": 17245,
+                  "duplicates": 160,
                   "info": {
                     "id": "chr_mental_health_providers",
                     "short_name": "Mental Health Providers",
@@ -3359,7 +3359,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3367,17 +3367,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 9944,
-                  "mean": 0.001316,
-                  "sd": 0.001743,
-                  "min": 0,
-                  "max": 0.037126
+                  "missing": 106,
+                  "mean": 0.002226,
+                  "sd": 0.001506,
+                  "min": 0.000051,
+                  "max": 0.007686
                 },
                 "chr_dentists": {
                   "source_id": "chr_dentists",
                   "id": "chr_dentists",
                   "name": "chr_dentists",
-                  "duplicates": 15300,
+                  "duplicates": 160,
                   "info": {
                     "id": "chr_dentists",
                     "short_name": "Dentists",
@@ -3397,7 +3397,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3405,17 +3405,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 7393,
-                  "mean": 0.000438,
-                  "sd": 0.000304,
-                  "min": 0,
-                  "max": 0.008179
+                  "missing": 108,
+                  "mean": 0.000655,
+                  "sd": 0.000159,
+                  "min": 0.000286,
+                  "max": 0.001291
                 },
                 "chr_uninsured": {
                   "source_id": "chr_uninsured",
                   "id": "chr_uninsured",
                   "name": "chr_uninsured",
-                  "duplicates": 12441,
+                  "duplicates": 128,
                   "info": {
                     "id": "chr_uninsured",
                     "short_name": "Uninsured",
@@ -3435,7 +3435,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3443,17 +3443,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 6304,
-                  "mean": 0.140225,
-                  "sd": 0.060848,
-                  "min": 0.020682,
-                  "max": 0.463235
+                  "missing": 109,
+                  "mean": 0.119403,
+                  "sd": 0.049427,
+                  "min": 0.028712,
+                  "max": 0.263
                 },
                 "chr_uninsured_adults": {
                   "source_id": "chr_uninsured_adults",
                   "id": "chr_uninsured_adults",
                   "name": "chr_uninsured_adults",
-                  "duplicates": 12459,
+                  "duplicates": 79,
                   "info": {
                     "id": "chr_uninsured_adults",
                     "short_name": "Uninsured Adults",
@@ -3473,7 +3473,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3481,17 +3481,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 24,
-                  "mean": 0.17019,
-                  "sd": 0.073024,
-                  "min": 0.024813,
-                  "max": 0.543
+                  "missing": 5,
+                  "mean": 0.146879,
+                  "sd": 0.059424,
+                  "min": 0.032889,
+                  "max": 0.316
                 },
                 "chr_uninsured_children": {
                   "source_id": "chr_uninsured_children",
                   "id": "chr_uninsured_children",
                   "name": "chr_uninsured_children",
-                  "duplicates": 14001,
+                  "duplicates": 167,
                   "info": {
                     "id": "chr_uninsured_children",
                     "short_name": "Uninsured Children",
@@ -3511,7 +3511,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3519,22 +3519,22 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 9444,
-                  "mean": 0.071806,
-                  "sd": 0.038883,
-                  "min": 0,
-                  "max": 0.416667
+                  "missing": 160,
+                  "mean": 0.056171,
+                  "sd": 0.027158,
+                  "min": 0.009959,
+                  "max": 0.178
                 },
                 "chr_could_not_see_doctor_due_to_cost": {
                   "source_id": "chr_could_not_see_doctor_due_to_cost",
                   "id": "chr_could_not_see_doctor_due_to_cost",
                   "name": "chr_could_not_see_doctor_due_to_cost",
-                  "duplicates": 49949,
+                  "duplicates": 745,
                   "info": {
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3542,39 +3542,36 @@
                     5
                   ],
                   "type": "float",
-                  "missing": 40167,
-                  "mean": 0.145927,
-                  "sd": 0.054805,
-                  "min": 0.006,
-                  "max": 0.414
+                  "missing": 626,
+                  "mean": 0.130252,
+                  "sd": 0.03287,
+                  "min": 0.064,
+                  "max": 0.199
                 },
                 "chr_did_not_get_needed_health_care": {
                   "source_id": "chr_did_not_get_needed_health_care",
                   "id": "chr_did_not_get_needed_health_care",
                   "name": "chr_did_not_get_needed_health_care",
-                  "duplicates": 50268,
+                  "duplicates": 831,
                   "info": {
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
-                    0,
-                    6
+                    -1,
+                    -1
                   ],
-                  "type": "string",
-                  "missing": 50223,
-                  "table": {
-                    "FALSE": 47
-                  }
+                  "type": "unknown",
+                  "missing": 832
                 },
                 "chr_mammography_screening": {
                   "source_id": "chr_mammography_screening",
                   "id": "chr_mammography_screening",
                   "name": "chr_mammography_screening",
-                  "duplicates": 38095,
+                  "duplicates": 476,
                   "info": {
                     "id": "chr_mammography_screening",
                     "short_name": "Mammography Screening",
@@ -3594,7 +3591,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3602,11 +3599,11 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 4380,
-                  "mean": 0.516401,
-                  "sd": 0.133749,
-                  "min": 0.03,
-                  "max": 1
+                  "missing": 54,
+                  "mean": 0.539232,
+                  "sd": 0.118014,
+                  "min": 0.26,
+                  "max": 0.760154
                 }
               },
               "id": "outcome_name"
@@ -3677,7 +3674,7 @@
           "source_id": "chr_primary_care_physicians",
           "id": "chr_primary_care_physicians",
           "name": "chr_primary_care_physicians",
-          "duplicates": 12299,
+          "duplicates": 108,
           "info": {
             "id": "chr_primary_care_physicians",
             "short_name": "Primary Care Physicians",
@@ -3697,7 +3694,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3705,17 +3702,17 @@
             15
           ],
           "type": "float",
-          "missing": 2038,
-          "mean": 3.809771,
-          "sd": 18.481591,
-          "min": 0,
-          "max": 604.894144
+          "missing": 6,
+          "mean": 5.827331,
+          "sd": 23.523678,
+          "min": 0.000521,
+          "max": 213.72771
         },
         "chr_other_primary_care_providers": {
           "source_id": "chr_other_primary_care_providers",
           "id": "chr_other_primary_care_providers",
           "name": "chr_other_primary_care_providers",
-          "duplicates": 19108,
+          "duplicates": 262,
           "info": {
             "id": "chr_other_primary_care_providers",
             "short_name": "Other Primary Care Providers",
@@ -3735,7 +3732,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3743,17 +3740,17 @@
             15
           ],
           "type": "float",
-          "missing": 15995,
-          "mean": 0.000846,
-          "sd": 0.000665,
-          "min": 0,
-          "max": 0.019205
+          "missing": 262,
+          "mean": 0.001093,
+          "sd": 0.000359,
+          "min": 0.000348,
+          "max": 0.002371
         },
         "chr_mental_health_providers": {
           "source_id": "chr_mental_health_providers",
           "id": "chr_mental_health_providers",
           "name": "chr_mental_health_providers",
-          "duplicates": 17245,
+          "duplicates": 160,
           "info": {
             "id": "chr_mental_health_providers",
             "short_name": "Mental Health Providers",
@@ -3773,7 +3770,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3781,17 +3778,17 @@
             15
           ],
           "type": "float",
-          "missing": 9944,
-          "mean": 0.001316,
-          "sd": 0.001743,
-          "min": 0,
-          "max": 0.037126
+          "missing": 106,
+          "mean": 0.002226,
+          "sd": 0.001506,
+          "min": 0.000051,
+          "max": 0.007686
         },
         "chr_dentists": {
           "source_id": "chr_dentists",
           "id": "chr_dentists",
           "name": "chr_dentists",
-          "duplicates": 15300,
+          "duplicates": 160,
           "info": {
             "id": "chr_dentists",
             "short_name": "Dentists",
@@ -3811,7 +3808,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3819,17 +3816,17 @@
             15
           ],
           "type": "float",
-          "missing": 7393,
-          "mean": 0.000438,
-          "sd": 0.000304,
-          "min": 0,
-          "max": 0.008179
+          "missing": 108,
+          "mean": 0.000655,
+          "sd": 0.000159,
+          "min": 0.000286,
+          "max": 0.001291
         },
         "chr_uninsured": {
           "source_id": "chr_uninsured",
           "id": "chr_uninsured",
           "name": "chr_uninsured",
-          "duplicates": 12441,
+          "duplicates": 128,
           "info": {
             "id": "chr_uninsured",
             "short_name": "Uninsured",
@@ -3849,7 +3846,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3857,17 +3854,17 @@
             15
           ],
           "type": "float",
-          "missing": 6304,
-          "mean": 0.140225,
-          "sd": 0.060848,
-          "min": 0.020682,
-          "max": 0.463235
+          "missing": 109,
+          "mean": 0.119403,
+          "sd": 0.049427,
+          "min": 0.028712,
+          "max": 0.263
         },
         "chr_uninsured_adults": {
           "source_id": "chr_uninsured_adults",
           "id": "chr_uninsured_adults",
           "name": "chr_uninsured_adults",
-          "duplicates": 12459,
+          "duplicates": 79,
           "info": {
             "id": "chr_uninsured_adults",
             "short_name": "Uninsured Adults",
@@ -3887,7 +3884,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3895,17 +3892,17 @@
             15
           ],
           "type": "float",
-          "missing": 24,
-          "mean": 0.17019,
-          "sd": 0.073024,
-          "min": 0.024813,
-          "max": 0.543
+          "missing": 5,
+          "mean": 0.146879,
+          "sd": 0.059424,
+          "min": 0.032889,
+          "max": 0.316
         },
         "chr_uninsured_children": {
           "source_id": "chr_uninsured_children",
           "id": "chr_uninsured_children",
           "name": "chr_uninsured_children",
-          "duplicates": 14001,
+          "duplicates": 167,
           "info": {
             "id": "chr_uninsured_children",
             "short_name": "Uninsured Children",
@@ -3925,7 +3922,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3933,22 +3930,22 @@
             15
           ],
           "type": "float",
-          "missing": 9444,
-          "mean": 0.071806,
-          "sd": 0.038883,
-          "min": 0,
-          "max": 0.416667
+          "missing": 160,
+          "mean": 0.056171,
+          "sd": 0.027158,
+          "min": 0.009959,
+          "max": 0.178
         },
         "chr_could_not_see_doctor_due_to_cost": {
           "source_id": "chr_could_not_see_doctor_due_to_cost",
           "id": "chr_could_not_see_doctor_due_to_cost",
           "name": "chr_could_not_see_doctor_due_to_cost",
-          "duplicates": 49949,
+          "duplicates": 745,
           "info": {
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3956,39 +3953,36 @@
             5
           ],
           "type": "float",
-          "missing": 40167,
-          "mean": 0.145927,
-          "sd": 0.054805,
-          "min": 0.006,
-          "max": 0.414
+          "missing": 626,
+          "mean": 0.130252,
+          "sd": 0.03287,
+          "min": 0.064,
+          "max": 0.199
         },
         "chr_did_not_get_needed_health_care": {
           "source_id": "chr_did_not_get_needed_health_care",
           "id": "chr_did_not_get_needed_health_care",
           "name": "chr_did_not_get_needed_health_care",
-          "duplicates": 50268,
+          "duplicates": 831,
           "info": {
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
-            0,
-            6
+            -1,
+            -1
           ],
-          "type": "string",
-          "missing": 50223,
-          "table": {
-            "FALSE": 47
-          }
+          "type": "unknown",
+          "missing": 832
         },
         "chr_mammography_screening": {
           "source_id": "chr_mammography_screening",
           "id": "chr_mammography_screening",
           "name": "chr_mammography_screening",
-          "duplicates": 38095,
+          "duplicates": 476,
           "info": {
             "id": "chr_mammography_screening",
             "short_name": "Mammography Screening",
@@ -4008,7 +4002,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -4016,11 +4010,11 @@
             15
           ],
           "type": "float",
-          "missing": 4380,
-          "mean": 0.516401,
-          "sd": 0.133749,
-          "min": 0.03,
-          "max": 1
+          "missing": 54,
+          "mean": 0.539232,
+          "sd": 0.118014,
+          "min": 0.26,
+          "max": 0.760154
         }
       },
       "id": "bundle_county_access/dist/county_access.parquet|outcome_name"

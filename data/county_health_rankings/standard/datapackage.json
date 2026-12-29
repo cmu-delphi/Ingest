@@ -1,7 +1,12 @@
 {
   "name": "county_health_rankings",
   "title": "County Health Rankings",
-  "licenses": [],
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
   "resources": [
     {
       "bytes": 21206446,
@@ -26,8 +31,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-25 18:10:41.122263",
-      "last_modified": "2026-12-25 18:10:41.122263",
+      "created": "2026-12-29 18:10:34.984192",
+      "last_modified": "2026-12-29 18:10:34.984192",
       "vintage": {},
       "row_count": 50270,
       "entity_count": 3159,
@@ -6580,6 +6585,3382 @@
         ]
       },
       "sha512": "38ab8b7d90c61b5657d0b1b75aaf33d2f87422978a1a4683a6b80724b0b01f31fe6b45048f4cb19d7d80c4586909b0383ce80eafe25323f61adc4058ecc1fd18"
+    },
+    {
+      "bytes": 396818,
+      "encoding": "windows-1252",
+      "md5": "1469d75da0154fa7c014054bffe9cf0d",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["09ed3cfe70866f4ce678839e38719f64157f2a46", "c9b6f850e1d56b64ff7e064b54d24c977f203906", "9cdc8a5c02d6926f57b36332f706ef55cc493817", "5325b77c9218172d8b08c3cf3b4d4ae3fe16ff68"],
+        "author": ["GitHub Actions <actions@github.com>", "Callie Annas <callie.annas@yale.edu>", "Callie Annas <callie.annas@yale.edu>", "Callie Annas <callie.annas@yale.edu>"],
+        "date": ["Fri Dec 25 18:39:02 2026 +0000", "Tue Jul 7 10:35:00 2026 -0400", "Thu Jun 18 12:12:21 2026 -0400", "Wed Jun 17 10:38:41 2026 -0400"],
+        "message": ["scheduled data build", "Fixing incorrect scale on 2013 CHR data", "Updates to CHR exploration (bundles and corrects data workflow)", "Creating new county-level chronic condition bundle"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-29 18:10:35.090194",
+      "last_modified": "2026-12-29 18:10:35.090194",
+      "vintage": {},
+      "row_count": 832,
+      "entity_count": 52,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 780,
+            "info": [],
+            "time_range": [0, 15],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "00": 16,
+              "01": 16,
+              "02": 16,
+              "04": 16,
+              "05": 16,
+              "06": 16,
+              "08": 16,
+              "09": 16,
+              "10": 16,
+              "11": 16,
+              "12": 16,
+              "13": 16,
+              "15": 16,
+              "16": 16,
+              "17": 16,
+              "18": 16,
+              "19": 16,
+              "20": 16,
+              "21": 16,
+              "22": 16,
+              "23": 16,
+              "24": 16,
+              "25": 16,
+              "26": 16,
+              "27": 16,
+              "28": 16,
+              "29": 16,
+              "30": 16,
+              "31": 16,
+              "32": 16,
+              "33": 16,
+              "34": 16,
+              "35": 16,
+              "36": 16,
+              "37": 16,
+              "38": 16,
+              "39": 16,
+              "40": 16,
+              "41": 16,
+              "42": 16,
+              "44": 16,
+              "45": 16,
+              "46": 16,
+              "47": 16,
+              "48": 16,
+              "49": 16,
+              "50": 16,
+              "51": 16,
+              "53": 16,
+              "54": 16,
+              "55": 16,
+              "56": 16
+            }
+          },
+          {
+            "name": "time",
+            "duplicates": 816,
+            "info": [],
+            "time_range": [0, 15],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2010-12-31": 52,
+              "2011-12-31": 52,
+              "2012-12-31": 52,
+              "2013-12-31": 52,
+              "2014-12-31": 52,
+              "2015-12-31": 52,
+              "2016-12-31": 52,
+              "2017-12-31": 52,
+              "2018-12-31": 52,
+              "2019-12-31": 52,
+              "2020-12-31": 52,
+              "2021-12-31": 52,
+              "2022-12-31": 52,
+              "2023-12-31": 52,
+              "2024-12-31": 52,
+              "2025-12-31": 52
+            }
+          },
+          {
+            "name": "chr_premature_death",
+            "duplicates": 105,
+            "info": {
+              "id": "chr_premature_death",
+              "short_name": "Premature Death",
+              "long_name": "Years of Potential Life Lost (YPLL)",
+              "category": "chronic",
+              "short_description": "Years of potential life lost before age 75 per 100,000 population.",
+              "long_description": "Years of potential life lost before age 75 per 100,000 population (age-adjusted). This measure captures the burden of premature death by weighting deaths that occur at younger ages more heavily.",
+              "statement": "In {location}, the premature death rate was {value} years of potential life lost per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Years lost per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 0,
+            "mean": 7393.455128,
+            "sd": 1544.945878,
+            "min": 5038.05,
+            "max": 13327.665964
+          },
+          {
+            "name": "chr_poor_or_fair_health",
+            "duplicates": 419,
+            "info": {
+              "id": "chr_poor_or_fair_health",
+              "short_name": "Poor or Fair Health",
+              "long_name": "Adults Reporting Poor or Fair Health",
+              "category": "chronic",
+              "short_description": "Percentage of adults reporting fair or poor health (age-adjusted).",
+              "long_description": "Percentage of adults reporting fair or poor health (age-adjusted), based on self-reported health status from the Behavioral Risk Factor Surveillance System (BRFSS).",
+              "statement": "In {location}, {value}% of adults reported fair or poor health.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 7,
+            "mean": 0.157342,
+            "sd": 0.031861,
+            "min": 0.1,
+            "max": 0.244723
+          },
+          {
+            "name": "chr_uninsured_adults",
+            "duplicates": 79,
+            "info": {
+              "id": "chr_uninsured_adults",
+              "short_name": "Uninsured Adults",
+              "long_name": "Adults Without Health Insurance",
+              "category": "chronic",
+              "short_description": "Percentage of adults under age 65 without health insurance.",
+              "long_description": "Percentage of adults under age 65 without health insurance, from the Small Area Health Insurance Estimates (SAHIE) program.",
+              "statement": "In {location}, {value}% of adults under 65 lacked health insurance.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 5,
+            "mean": 0.146879,
+            "sd": 0.059424,
+            "min": 0.032889,
+            "max": 0.316
+          },
+          {
+            "name": "chr_primary_care_physicians",
+            "duplicates": 108,
+            "info": {
+              "id": "chr_primary_care_physicians",
+              "short_name": "Primary Care Physicians",
+              "long_name": "Primary Care Physician Availability",
+              "category": "chronic",
+              "short_description": "Ratio of population to primary care physicians.",
+              "long_description": "Ratio of the county population to the number of primary care physicians practicing in the county, based on data from the American Medical Association Physician Masterfile.",
+              "statement": "In {location}, the primary care physician ratio was {value} residents per physician.",
+              "measure_type": "Rate",
+              "unit": "Population per physician",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 6,
+            "mean": 5.827331,
+            "sd": 23.523678,
+            "min": 0.000521,
+            "max": 213.72771
+          },
+          {
+            "name": "chr_preventable_hospital_stays",
+            "duplicates": 18,
+            "info": {
+              "id": "chr_preventable_hospital_stays",
+              "short_name": "Preventable Hospital Stays",
+              "long_name": "Preventable Hospital Stays Rate",
+              "category": "chronic",
+              "short_description": "Rate of hospital stays for ambulatory-care sensitive conditions per 100,000 Medicare enrollees.",
+              "long_description": "Discharge rate for ambulatory care-sensitive (preventable) conditions per 100,000 Medicare enrollees, from the Dartmouth Atlas of Health Care.",
+              "statement": "In {location}, there were {value} preventable hospital stays per 100,000 Medicare enrollees.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 Medicare enrollees",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 1,
+            "mean": 1560.648149,
+            "sd": 1856.112198,
+            "min": 23.32,
+            "max": 6168
+          },
+          {
+            "name": "chr_diabetes_monitoring",
+            "duplicates": 420,
+            "info": [],
+            "time_range": [0, 8],
+            "type": "float",
+            "missing": 364,
+            "mean": 0.832362,
+            "sd": 0.042515,
+            "min": 0.6732,
+            "max": 0.905396
+          },
+          {
+            "name": "chr_adult_smoking",
+            "duplicates": 374,
+            "info": {
+              "id": "chr_adult_smoking",
+              "short_name": "Adult Smoking",
+              "long_name": "Current Adult Smokers",
+              "category": "chronic",
+              "short_description": "Percentage of adults who are current smokers (age-adjusted).",
+              "long_description": "Percentage of adults who are current smokers (age-adjusted), from the Behavioral Risk Factor Surveillance System (BRFSS).",
+              "statement": "In {location}, {value}% of adults were current smokers.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 7,
+            "mean": 0.178009,
+            "sd": 0.037396,
+            "min": 0.069,
+            "max": 0.2874
+          },
+          {
+            "name": "chr_adult_obesity",
+            "duplicates": 409,
+            "info": {
+              "id": "chr_adult_obesity",
+              "short_name": "Adult Obesity",
+              "long_name": "Adult Obesity Prevalence",
+              "category": "chronic",
+              "short_description": "Percentage of adults with BMI ≥ 30 (age-adjusted).",
+              "long_description": "Percentage of the adult population (age 18 and older) that reports a body mass index (BMI) greater than or equal to 30 kg/m2 (age-adjusted), from the BRFSS.",
+              "statement": "In {location}, {value}% of adults were obese.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 3,
+            "mean": 0.294841,
+            "sd": 0.04286,
+            "min": 0.187,
+            "max": 0.415
+          },
+          {
+            "name": "chr_binge_drinking",
+            "duplicates": 741,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 729,
+            "mean": 0.15267,
+            "sd": 0.02984,
+            "min": 0.084,
+            "max": 0.2334
+          },
+          {
+            "name": "chr_teen_births",
+            "duplicates": 77,
+            "info": {
+              "id": "chr_teen_births",
+              "short_name": "Teen Births",
+              "long_name": "Teen Birth Rate",
+              "category": "chronic",
+              "short_description": "Number of births per 1,000 female population ages 15-19.",
+              "long_description": "Number of births per 1,000 female population ages 15-19, from the National Center for Health Statistics (NCHS) Natality files.",
+              "statement": "In {location}, there were {value} births per 1,000 females ages 15-19.",
+              "measure_type": "Rate",
+              "unit": "Per 1,000 females ages 15-19",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 0,
+            "mean": 29.555549,
+            "sd": 12.997375,
+            "min": 6.328632,
+            "max": 65.1
+          },
+          {
+            "name": "chr_homicides",
+            "duplicates": 329,
+            "info": {
+              "id": "chr_homicides",
+              "short_name": "Homicides",
+              "long_name": "Homicide Mortality Rate",
+              "category": "injury",
+              "short_description": "Number of deaths due to homicide per 100,000 population.",
+              "long_description": "Number of deaths due to homicide per 100,000 population, from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+              "statement": "In {location}, the homicide rate was {value} per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 57,
+            "mean": 5.564255,
+            "sd": 3.573395,
+            "min": 1.3,
+            "max": 31.5
+          },
+          {
+            "name": "chr_high_school_graduation",
+            "duplicates": 175,
+            "info": {
+              "id": "chr_high_school_graduation",
+              "short_name": "High School Graduation",
+              "long_name": "High School Graduation Rate",
+              "category": "demographic",
+              "short_description": "Percentage of ninth-grade cohort that graduates in four years.",
+              "long_description": "Percentage of ninth-grade cohort that graduates in four years (on-time graduation rate), from EDFacts, U.S. Department of Education.",
+              "statement": "In {location}, {value}% of ninth-graders graduated within four years.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 19,
+            "mean": 0.820207,
+            "sd": 0.066753,
+            "min": 0.52,
+            "max": 0.95
+          },
+          {
+            "name": "chr_college_degrees",
+            "duplicates": 779,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 780,
+            "mean": 0.26064,
+            "sd": 0.055602,
+            "min": 0.166606,
+            "max": 0.453871
+          },
+          {
+            "name": "chr_unemployment",
+            "duplicates": 122,
+            "info": {
+              "id": "chr_unemployment",
+              "short_name": "Unemployment",
+              "long_name": "Unemployment Rate",
+              "category": "demographic",
+              "short_description": "Percentage of population ages 16+ unemployed but seeking work.",
+              "long_description": "Percentage of population ages 16 and older unemployed but seeking work, from the Bureau of Labor Statistics Local Area Unemployment Statistics.",
+              "statement": "In {location}, {value}% of the labor force was unemployed.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 4,
+            "mean": 0.05681,
+            "sd": 0.022863,
+            "min": 0.018763,
+            "max": 0.149
+          },
+          {
+            "name": "chr_children_in_poverty",
+            "duplicates": 623,
+            "info": {
+              "id": "chr_children_in_poverty",
+              "short_name": "Children in Poverty",
+              "long_name": "Child Poverty Rate",
+              "category": "demographic",
+              "short_description": "Percentage of people under age 18 in poverty.",
+              "long_description": "Percentage of people under age 18 in poverty, from the U.S. Census Bureau Small Area Income and Poverty Estimates (SAIPE).",
+              "statement": "In {location}, {value}% of children lived in poverty.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.181496,
+            "sd": 0.051379,
+            "min": 0.075,
+            "max": 0.34
+          },
+          {
+            "name": "chr_single_parent_households",
+            "duplicates": 779,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 780,
+            "mean": 0.093548,
+            "sd": 0.011721,
+            "min": 0.071751,
+            "max": 0.128807
+          },
+          {
+            "name": "chr_air_pollution_ozone_days",
+            "duplicates": 780,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 682,
+            "mean": 6.362667,
+            "sd": 8.405579,
+            "min": 0,
+            "max": 51
+          },
+          {
+            "name": "chr_access_to_healthy_foods",
+            "duplicates": 686,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 676,
+            "mean": 0.511043,
+            "sd": 0.145742,
+            "min": 0.07554,
+            "max": 0.838
+          },
+          {
+            "name": "chr_poor_physical_health_days",
+            "duplicates": 361,
+            "info": {
+              "id": "chr_poor_physical_health_days",
+              "short_name": "Poor Physical Health Days",
+              "long_name": "Average Physically Unhealthy Days per Month",
+              "category": "chronic",
+              "short_description": "Average number of physically unhealthy days reported in past 30 days (age-adjusted).",
+              "long_description": "Average number of physically unhealthy days reported in past 30 days (age-adjusted), from the BRFSS.",
+              "statement": "In {location}, adults reported an average of {value} physically unhealthy days per month.",
+              "measure_type": "Count",
+              "unit": "Days per month",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 7,
+            "mean": 3.61684,
+            "sd": 0.537857,
+            "min": 2.275738,
+            "max": 5.34421
+          },
+          {
+            "name": "chr_low_birth_weight",
+            "duplicates": 188,
+            "info": {
+              "id": "chr_low_birth_weight",
+              "short_name": "Low Birth Weight",
+              "long_name": "Low Birth Weight Prevalence",
+              "category": "chronic",
+              "short_description": "Percentage of live births with low birth weight (< 2,500 grams).",
+              "long_description": "Percentage of live births with low birth weight (< 2,500 grams), from the National Center for Health Statistics (NCHS) Natality files.",
+              "statement": "In {location}, {value}% of live births had low birth weight.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 0,
+            "mean": 0.081202,
+            "sd": 0.012578,
+            "min": 0.058046,
+            "max": 0.121901
+          },
+          {
+            "name": "chr_hospice_use",
+            "duplicates": 779,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "float",
+            "missing": 780,
+            "mean": 0.29379,
+            "sd": 0.077404,
+            "min": 0.099595,
+            "max": 0.501297
+          },
+          {
+            "name": "chr_motor_vehicle_crash_deaths",
+            "duplicates": 134,
+            "info": {
+              "id": "chr_motor_vehicle_crash_deaths",
+              "short_name": "Motor Vehicle Crash Deaths",
+              "long_name": "Motor Vehicle Crash Mortality Rate",
+              "category": "injury",
+              "short_description": "Number of motor vehicle crash deaths per 100,000 population.",
+              "long_description": "Number of motor vehicle crash deaths per 100,000 population, from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+              "statement": "In {location}, the motor vehicle crash death rate was {value} per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 1,
+            "mean": 13.518949,
+            "sd": 4.942897,
+            "min": 5.419125,
+            "max": 31.7
+          },
+          {
+            "name": "chr_inadequate_social_support",
+            "duplicates": 722,
+            "info": [],
+            "time_range": [0, 4],
+            "type": "float",
+            "missing": 576,
+            "mean": 0.195609,
+            "sd": 0.027094,
+            "min": 0.1362,
+            "max": 0.2573
+          },
+          {
+            "name": "chr_liquor_store_density",
+            "duplicates": 759,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "float",
+            "missing": 728,
+            "mean": 5.952582,
+            "sd": 6.806626,
+            "min": 0.205017,
+            "max": 29
+          },
+          {
+            "name": "chr_poor_mental_health_days",
+            "duplicates": 360,
+            "info": {
+              "id": "chr_poor_mental_health_days",
+              "short_name": "Poor Mental Health Days",
+              "long_name": "Average Mentally Unhealthy Days per Month",
+              "category": "chronic",
+              "short_description": "Average number of mentally unhealthy days reported in past 30 days (age-adjusted).",
+              "long_description": "Average number of mentally unhealthy days reported in past 30 days (age-adjusted), from the BRFSS.",
+              "statement": "In {location}, adults reported an average of {value} mentally unhealthy days per month.",
+              "measure_type": "Count",
+              "unit": "Days per month",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 7,
+            "mean": 3.931107,
+            "sd": 0.770168,
+            "min": 2.4,
+            "max": 6.728684
+          },
+          {
+            "name": "chr_violent_crime",
+            "duplicates": 466,
+            "info": [],
+            "time_range": [0, 12],
+            "type": "float",
+            "missing": 207,
+            "mean": 390.777164,
+            "sd": 190.960587,
+            "min": 115.218951,
+            "max": 1431.199453
+          },
+          {
+            "name": "chr_income_inequality",
+            "duplicates": 223,
+            "info": {
+              "id": "chr_income_inequality",
+              "short_name": "Income Inequality",
+              "long_name": "Income Inequality (80/20 Ratio)",
+              "category": "demographic",
+              "short_description": "Ratio of household income at the 80th percentile to income at the 20th percentile.",
+              "long_description": "Ratio of household income at the 80th percentile to income at the 20th percentile, from the American Community Survey (ACS).",
+              "statement": "In {location}, the income inequality ratio was {value} (80th/20th percentile).",
+              "measure_type": "Rate",
+              "unit": "Ratio",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 210,
+            "mean": 8.077571,
+            "sd": 11.16689,
+            "min": 3.710142,
+            "max": 54.3
+          },
+          {
+            "name": "chr_sexually_transmitted_infections",
+            "duplicates": 66,
+            "info": {
+              "id": "chr_sexually_transmitted_infections",
+              "short_name": "Sexually Transmitted Infections",
+              "long_name": "Chlamydia Incidence Rate",
+              "category": "chronic",
+              "short_description": "Number of newly diagnosed chlamydia cases per 100,000 population.",
+              "long_description": "Number of newly diagnosed chlamydia cases per 100,000 population, from the CDC National Center for HIV/AIDS, Viral Hepatitis, STD, and TB Prevention.",
+              "statement": "In {location}, there were {value} new chlamydia cases per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "float",
+            "missing": 5,
+            "mean": 460.929633,
+            "sd": 155.114792,
+            "min": 141,
+            "max": 1321.6
+          },
+          {
+            "name": "chr_air_pollution_particulate_matter_days",
+            "duplicates": 789,
+            "info": [],
+            "time_range": [0, 2],
+            "type": "float",
+            "missing": 682,
+            "mean": 2.890667,
+            "sd": 3.207674,
+            "min": 0,
+            "max": 16
+          },
+          {
+            "name": "chr_no_recent_dental_visit",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_smoking_during_pregnancy",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_motor_vehicle_crash_occupancy_rate",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_on_road_motor_vehicle_crash_related_er_visits",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_off_road_motor_vehicle_crash_related_er_visits",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_municipal_water_wi",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_lead_poisoned_children",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_did_not_get_needed_health_care",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_contaminants_in_municipal_water_wi",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_excessive_drinking",
+            "duplicates": 324,
+            "info": {
+              "id": "chr_excessive_drinking",
+              "short_name": "Excessive Drinking",
+              "long_name": "Adults Reporting Excessive Drinking",
+              "category": "chronic",
+              "short_description": "Percentage of adults reporting binge or heavy drinking (age-adjusted).",
+              "long_description": "Percentage of adults reporting binge or heavy drinking (age-adjusted), from the BRFSS. Binge drinking is defined as consuming 4+ drinks for women or 5+ drinks for men on a single occasion.",
+              "statement": "In {location}, {value}% of adults reported excessive drinking.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 59,
+            "mean": 0.18016,
+            "sd": 0.032574,
+            "min": 0.093,
+            "max": 0.280047
+          },
+          {
+            "name": "chr_mammography_screening",
+            "duplicates": 476,
+            "info": {
+              "id": "chr_mammography_screening",
+              "short_name": "Mammography Screening",
+              "long_name": "Mammography Screening Rate",
+              "category": "immunization",
+              "short_description": "Percentage of female Medicare enrollees ages 65-74 receiving annual mammography screening.",
+              "long_description": "Percentage of female Medicare enrollees ages 65-74 who received an annual mammography screening, from the Dartmouth Atlas of Health Care.",
+              "statement": "In {location}, {value}% of eligible female Medicare enrollees received mammography screening.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 54,
+            "mean": 0.539232,
+            "sd": 0.118014,
+            "min": 0.26,
+            "max": 0.760154
+          },
+          {
+            "name": "chr_population",
+            "duplicates": 108,
+            "info": {
+              "id": "chr_population",
+              "short_name": "Population",
+              "long_name": "Total Resident Population",
+              "category": "demographic",
+              "short_description": "Resident population.",
+              "long_description": "Total resident population, from the U.S. Census Bureau and American Community Survey (ACS).",
+              "statement": "In {location}, the total population was {value}.",
+              "measure_type": "Count",
+              "unit": "Persons",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "integer",
+            "missing": 58,
+            "mean": 10058153.152455,
+            "sd": 35268138.580789,
+            "min": 544270,
+            "max": 334914895
+          },
+          {
+            "name": "chr_below_18_years_of_age",
+            "duplicates": 124,
+            "info": {
+              "id": "chr_below_18_years_of_age",
+              "short_name": "% Under 18",
+              "long_name": "Percentage of Population Under 18",
+              "category": "demographic",
+              "short_description": "Percentage of population below 18 years of age.",
+              "long_description": "Percentage of population below 18 years of age, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of the population was under 18 years old.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.226677,
+            "sd": 0.021247,
+            "min": 0.170444,
+            "max": 0.312474
+          },
+          {
+            "name": "chr_65_and_older",
+            "duplicates": 123,
+            "info": {
+              "id": "chr_65_and_older",
+              "short_name": "% 65 and Older",
+              "long_name": "Percentage of Population Ages 65 and Older",
+              "category": "demographic",
+              "short_description": "Percentage of population ages 65 and older.",
+              "long_description": "Percentage of population ages 65 and older, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of the population was 65 or older.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.155637,
+            "sd": 0.024956,
+            "min": 0.074,
+            "max": 0.229875
+          },
+          {
+            "name": "chr_non_hispanic_black",
+            "duplicates": 112,
+            "info": {
+              "id": "chr_non_hispanic_black",
+              "short_name": "% Non-Hispanic Black",
+              "long_name": "Percentage Non-Hispanic Black or African American",
+              "category": "demographic",
+              "short_description": "Percentage of population identifying as non-Hispanic Black or African American.",
+              "long_description": "Percentage of population identifying as non-Hispanic Black or African American, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of the population identified as non-Hispanic Black or African American.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.111363,
+            "sd": 0.105194,
+            "min": 0.003,
+            "max": 0.54
+          },
+          {
+            "name": "chr_american_indian_or_alaska_native",
+            "duplicates": 138,
+            "info": {
+              "id": "chr_american_indian_or_alaska_native",
+              "short_name": "% AI/AN",
+              "long_name": "Percentage American Indian or Alaska Native",
+              "category": "demographic",
+              "short_description": "Percentage of population identifying as American Indian or Alaska Native.",
+              "long_description": "Percentage of population identifying as American Indian or Alaska Native, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of the population identified as American Indian or Alaska Native.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.019188,
+            "sd": 0.029616,
+            "min": 0.001,
+            "max": 0.157029
+          },
+          {
+            "name": "chr_hispanic",
+            "duplicates": 115,
+            "info": {
+              "id": "chr_hispanic",
+              "short_name": "% Hispanic",
+              "long_name": "Percentage Hispanic",
+              "category": "demographic",
+              "short_description": "Percentage of population identifying as Hispanic.",
+              "long_description": "Percentage of population identifying as Hispanic, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of the population identified as Hispanic.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.11764,
+            "sd": 0.100929,
+            "min": 0.012,
+            "max": 0.501511
+          },
+          {
+            "name": "chr_female",
+            "duplicates": 134,
+            "info": {
+              "id": "chr_female",
+              "short_name": "% Female",
+              "long_name": "Percentage Female",
+              "category": "demographic",
+              "short_description": "Percentage of population identifying as female.",
+              "long_description": "Percentage of population identifying as female, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of the population identified as female.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.505616,
+            "sd": 0.008346,
+            "min": 0.473174,
+            "max": 0.528
+          },
+          {
+            "name": "chr_rural",
+            "duplicates": 678,
+            "info": {
+              "id": "chr_rural",
+              "short_name": "% Rural",
+              "long_name": "Percentage Living in Rural Areas",
+              "category": "demographic",
+              "short_description": "Percentage of population living in a census-defined rural area.",
+              "long_description": "Percentage of population living in a census-defined rural area, from the U.S. Census Bureau.",
+              "statement": "In {location}, {value}% of the population lived in rural areas.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 59,
+            "mean": 0.262304,
+            "sd": 0.147902,
+            "min": 0,
+            "max": 0.648798
+          },
+          {
+            "name": "chr_not_proficient_in_english",
+            "duplicates": 64,
+            "info": {
+              "id": "chr_not_proficient_in_english",
+              "short_name": "% Not Proficient in English",
+              "long_name": "Percentage Not Proficient in English",
+              "category": "demographic",
+              "short_description": "Percentage of population aged 5+ who reported speaking English less than well.",
+              "long_description": "Percentage of population aged 5 and over who reported speaking English less than well, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of residents ages 5+ reported limited English proficiency.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 57,
+            "mean": 0.03135,
+            "sd": 0.026428,
+            "min": 0.00251,
+            "max": 0.198547
+          },
+          {
+            "name": "chr_diabetes_prevalence",
+            "duplicates": 542,
+            "info": {
+              "id": "chr_diabetes_prevalence",
+              "short_name": "Diabetes Prevalence",
+              "long_name": "Diagnosed Diabetes Prevalence",
+              "category": "chronic",
+              "short_description": "Percentage of adults aged 18+ with diagnosed diabetes (age-adjusted).",
+              "long_description": "Percentage of adults aged 18 and above with diagnosed diabetes (age-adjusted), from the CDC Division of Diabetes Translation.",
+              "statement": "In {location}, {value}% of adults had diagnosed diabetes.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.09675,
+            "sd": 0.017851,
+            "min": 0.048,
+            "max": 0.151
+          },
+          {
+            "name": "chr_hiv_prevalence",
+            "duplicates": 255,
+            "info": {
+              "id": "chr_hiv_prevalence",
+              "short_name": "HIV Prevalence",
+              "long_name": "HIV Prevalence Rate",
+              "category": "chronic",
+              "short_description": "People aged 13+ living with diagnosed HIV per 100,000 population.",
+              "long_description": "Number of people aged 13 years and older living with a diagnosis of HIV infection per 100,000 population, from the CDC National Center for HIV/AIDS, Viral Hepatitis, STD, and TB Prevention.",
+              "statement": "In {location}, there were {value} people living with diagnosed HIV per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [2, 15],
+            "type": "float",
+            "missing": 126,
+            "mean": 299.849047,
+            "sd": 334.606411,
+            "min": 30.9,
+            "max": 2812.473925
+          },
+          {
+            "name": "chr_mental_health_providers",
+            "duplicates": 160,
+            "info": {
+              "id": "chr_mental_health_providers",
+              "short_name": "Mental Health Providers",
+              "long_name": "Mental Health Provider Availability",
+              "category": "chronic",
+              "short_description": "Ratio of population to mental health providers.",
+              "long_description": "Ratio of the county population to the number of mental health providers practicing in the county, from the National Provider Identifier (NPI) registry.",
+              "statement": "In {location}, the mental health provider ratio was {value} residents per provider.",
+              "measure_type": "Rate",
+              "unit": "Population per provider",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 106,
+            "mean": 0.002226,
+            "sd": 0.001506,
+            "min": 0.000051,
+            "max": 0.007686
+          },
+          {
+            "name": "chr_median_household_income",
+            "duplicates": 61,
+            "info": {
+              "id": "chr_median_household_income",
+              "short_name": "Median Household Income",
+              "long_name": "Median Household Income",
+              "category": "demographic",
+              "short_description": "The income where half of households earn more and half earn less.",
+              "long_description": "The income where half of households in a county earn more and half of households earn less, from the U.S. Census Bureau Small Area Income and Poverty Estimates (SAIPE).",
+              "statement": "In {location}, the median household income was ${value}.",
+              "measure_type": "Count",
+              "unit": "Dollars",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "integer",
+            "missing": 52,
+            "mean": 60217.544872,
+            "sd": 13096.271159,
+            "min": 36963,
+            "max": 104643
+          },
+          {
+            "name": "chr_high_housing_costs",
+            "duplicates": 682,
+            "info": [],
+            "time_range": [1, 3],
+            "type": "float",
+            "missing": 678,
+            "mean": 0.336497,
+            "sd": 0.057213,
+            "min": 0.225346,
+            "max": 0.476
+          },
+          {
+            "name": "chr_children_eligible_for_free_or_reduced_price_lunch",
+            "duplicates": 204,
+            "info": {
+              "id": "chr_children_eligible_for_free_or_reduced_price_lunch",
+              "short_name": "Free/Reduced Lunch Eligible",
+              "long_name": "Children Eligible for Free or Reduced Price Lunch",
+              "category": "demographic",
+              "short_description": "Percentage of children enrolled in public schools eligible for free or reduced price lunch.",
+              "long_description": "Percentage of children enrolled in public schools that are eligible for free or reduced price lunch, from the National Center for Education Statistics (NCES).",
+              "statement": "In {location}, {value}% of public school children were eligible for free or reduced price lunch.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 101,
+            "mean": 0.45097,
+            "sd": 0.119211,
+            "min": 0.181,
+            "max": 0.996979
+          },
+          {
+            "name": "chr_illiteracy",
+            "duplicates": 785,
+            "info": [],
+            "time_range": [1, 2],
+            "type": "float",
+            "missing": 732,
+            "mean": 0.1168,
+            "sd": 0.042347,
+            "min": 0.058,
+            "max": 0.231
+          },
+          {
+            "name": "chr_driving_alone_to_work",
+            "duplicates": 63,
+            "info": {
+              "id": "chr_driving_alone_to_work",
+              "short_name": "Driving Alone to Work",
+              "long_name": "Workers Who Drive Alone to Work",
+              "category": "demographic",
+              "short_description": "Percentage of the workforce that drives alone to work.",
+              "long_description": "Percentage of the workforce that drives alone to work, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of workers drove alone to work.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 57,
+            "mean": 0.761116,
+            "sd": 0.082761,
+            "min": 0.281521,
+            "max": 0.858685
+          },
+          {
+            "name": "chr_access_to_recreational_facilities",
+            "duplicates": 717,
+            "info": [],
+            "time_range": [1, 3],
+            "type": "float",
+            "missing": 677,
+            "mean": 10.507185,
+            "sd": 2.43769,
+            "min": 5.86786,
+            "max": 16.078186
+          },
+          {
+            "name": "chr_some_college",
+            "duplicates": 63,
+            "info": {
+              "id": "chr_some_college",
+              "short_name": "Some College",
+              "long_name": "Adults with Some Post-Secondary Education",
+              "category": "demographic",
+              "short_description": "Percentage of adults ages 25-44 with some post-secondary education.",
+              "long_description": "Percentage of adults ages 25-44 with some post-secondary education, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of adults ages 25-44 had some post-secondary education.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 57,
+            "mean": 0.652185,
+            "sd": 0.055588,
+            "min": 0.482,
+            "max": 0.852275
+          },
+          {
+            "name": "chr_physical_inactivity",
+            "duplicates": 426,
+            "info": {
+              "id": "chr_physical_inactivity",
+              "short_name": "Physical Inactivity",
+              "long_name": "Adults Reporting Physical Inactivity",
+              "category": "chronic",
+              "short_description": "Percentage of adults reporting no leisure-time physical activity (age-adjusted).",
+              "long_description": "Percentage of adults age 18 and over reporting no leisure-time physical activity (age-adjusted), from the BRFSS.",
+              "statement": "In {location}, {value}% of adults reported no leisure-time physical activity.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 56,
+            "mean": 0.233987,
+            "sd": 0.040109,
+            "min": 0.14,
+            "max": 0.369
+          },
+          {
+            "name": "chr_native_hawaiian_or_other_pacific_islander",
+            "duplicates": 152,
+            "info": {
+              "id": "chr_native_hawaiian_or_other_pacific_islander",
+              "short_name": "% NH/PI",
+              "long_name": "Percentage Native Hawaiian or Other Pacific Islander",
+              "category": "demographic",
+              "short_description": "Percentage of population identifying as Native Hawaiian or Other Pacific Islander.",
+              "long_description": "Percentage of population identifying as Native Hawaiian or Other Pacific Islander, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of the population identified as Native Hawaiian or Other Pacific Islander.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.003775,
+            "sd": 0.013784,
+            "min": 0,
+            "max": 0.104767
+          },
+          {
+            "name": "chr_asian",
+            "duplicates": 125,
+            "info": {
+              "id": "chr_asian",
+              "short_name": "% Asian",
+              "long_name": "Percentage Asian",
+              "category": "demographic",
+              "short_description": "Percentage of population identifying as Asian.",
+              "long_description": "Percentage of population identifying as Asian, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of the population identified as Asian.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 58,
+            "mean": 0.042815,
+            "sd": 0.054196,
+            "min": 0.005,
+            "max": 0.387389
+          },
+          {
+            "name": "chr_children_in_single_parent_households",
+            "duplicates": 60,
+            "info": {
+              "id": "chr_children_in_single_parent_households",
+              "short_name": "Children in Single-Parent Households",
+              "long_name": "Children in Single-Parent Households",
+              "category": "demographic",
+              "short_description": "Percentage of children living in a household headed by a single parent.",
+              "long_description": "Percentage of children that live in a household headed by a single parent, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of children lived in single-parent households.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [1, 15],
+            "type": "float",
+            "missing": 57,
+            "mean": 0.300514,
+            "sd": 0.067764,
+            "min": 0.141405,
+            "max": 0.617567
+          },
+          {
+            "name": "chr_excessive_drinking_fl",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_adequate_social_emotional_support_fl",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_adult_smoking_fl",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_overweight_or_obese_adults_fl",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_fruit_and_vegetable_consumption_fl",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_adults_who_have_a_personal_doctor_fl",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_adults_engaging_in_moderate_physical_activity_fl",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_insured_adults_fl",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_binge_drinking_ny",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_dental_visit_within_the_past_year_ny",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_fair_or_poor_health_ny",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_excessive_drinking_ny",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_no_leisure_time_physical_activity_ny",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_obese_adults_ny",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_adult_smoking_ny",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_limited_access_to_healthy_foods",
+            "duplicates": 627,
+            "info": {
+              "id": "chr_limited_access_to_healthy_foods",
+              "short_name": "Limited Access to Healthy Foods",
+              "long_name": "Limited Access to Healthy Foods",
+              "category": "chronic",
+              "short_description": "Percentage of population who are low-income and do not live close to a grocery store.",
+              "long_description": "Percentage of population who are low-income and do not live close to a grocery store, from the USDA Food Access Research Atlas.",
+              "statement": "In {location}, {value}% of the population had limited access to healthy foods.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [2, 15],
+            "type": "float",
+            "missing": 107,
+            "mean": 0.064548,
+            "sd": 0.024639,
+            "min": 0.007859,
+            "max": 0.1476
+          },
+          {
+            "name": "chr_fast_food_restaurants",
+            "duplicates": 728,
+            "info": [],
+            "time_range": [2, 3],
+            "type": "float",
+            "missing": 729,
+            "mean": 0.479775,
+            "sd": 0.052267,
+            "min": 0.313131,
+            "max": 0.596306
+          },
+          {
+            "name": "chr_uninsured",
+            "duplicates": 128,
+            "info": {
+              "id": "chr_uninsured",
+              "short_name": "Uninsured",
+              "long_name": "Population Without Health Insurance",
+              "category": "chronic",
+              "short_description": "Percentage of population under age 65 without health insurance.",
+              "long_description": "Percentage of population under age 65 without health insurance, from the Small Area Health Insurance Estimates (SAHIE) program.",
+              "statement": "In {location}, {value}% of the population under 65 lacked health insurance.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [2, 15],
+            "type": "float",
+            "missing": 109,
+            "mean": 0.119403,
+            "sd": 0.049427,
+            "min": 0.028712,
+            "max": 0.263
+          },
+          {
+            "name": "chr_health_care_costs",
+            "duplicates": 468,
+            "info": [],
+            "time_range": [2, 8],
+            "type": "float",
+            "missing": 469,
+            "mean": 9078.757533,
+            "sd": 1082.708728,
+            "min": 6000.867784,
+            "max": 11669.62
+          },
+          {
+            "name": "chr_could_not_see_doctor_due_to_cost",
+            "duplicates": 745,
+            "info": [],
+            "time_range": [2, 5],
+            "type": "float",
+            "missing": 626,
+            "mean": 0.130252,
+            "sd": 0.03287,
+            "min": 0.064,
+            "max": 0.199
+          },
+          {
+            "name": "chr_dentists",
+            "duplicates": 160,
+            "info": {
+              "id": "chr_dentists",
+              "short_name": "Dentists",
+              "long_name": "Dentist Availability",
+              "category": "chronic",
+              "short_description": "Ratio of population to dentists.",
+              "long_description": "Ratio of the county population to the number of dentists practicing in the county, from the American Dental Association.",
+              "statement": "In {location}, the dentist ratio was {value} residents per dentist.",
+              "measure_type": "Rate",
+              "unit": "Population per dentist",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [2, 15],
+            "type": "float",
+            "missing": 108,
+            "mean": 0.000655,
+            "sd": 0.000159,
+            "min": 0.000286,
+            "max": 0.001291
+          },
+          {
+            "name": "chr_uninsured_children",
+            "duplicates": 167,
+            "info": {
+              "id": "chr_uninsured_children",
+              "short_name": "Uninsured Children",
+              "long_name": "Children Without Health Insurance",
+              "category": "chronic",
+              "short_description": "Percentage of children under age 19 without health insurance.",
+              "long_description": "Percentage of children under age 19 without health insurance, from the Small Area Health Insurance Estimates (SAHIE) program.",
+              "statement": "In {location}, {value}% of children under 19 lacked health insurance.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [3, 15],
+            "type": "float",
+            "missing": 160,
+            "mean": 0.056171,
+            "sd": 0.027158,
+            "min": 0.009959,
+            "max": 0.178
+          },
+          {
+            "name": "chr_drinking_water_violations",
+            "duplicates": 392,
+            "info": {
+              "id": "chr_drinking_water_violations",
+              "short_name": "Drinking Water Violations",
+              "long_name": "Health-Related Drinking Water Violations",
+              "category": "chronic",
+              "short_description": "Indicator of the presence of health-related drinking water violations.",
+              "long_description": "Indicator of the presence of health-related drinking water violations, from the EPA Safe Drinking Water Information System (SDWIS).",
+              "statement": "In {location}, health-related drinking water violations were present: {value}.",
+              "measure_type": "Count",
+              "unit": "Indicator (Yes/No)",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [3, 15],
+            "type": "float",
+            "missing": 181,
+            "mean": 0.376023,
+            "sd": 0.277762,
+            "min": 0,
+            "max": 1
+          },
+          {
+            "name": "chr_air_pollution_particulate_matter",
+            "duplicates": 649,
+            "info": {
+              "id": "chr_air_pollution_particulate_matter",
+              "short_name": "Air Pollution: Particulate Matter",
+              "long_name": "Fine Particulate Matter Air Pollution (PM2.5)",
+              "category": "chronic",
+              "short_description": "Average daily density of fine particulate matter in micrograms per cubic meter (PM2.5).",
+              "long_description": "Average daily density of fine particulate matter in micrograms per cubic meter (PM2.5), from the EPA and NASA satellite data.",
+              "statement": "In {location}, the average PM2.5 concentration was {value} micrograms per cubic meter.",
+              "measure_type": "Count",
+              "unit": "Micrograms per cubic meter",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [3, 15],
+            "type": "float",
+            "missing": 179,
+            "mean": 8.813675,
+            "sd": 2.326147,
+            "min": 3.6,
+            "max": 13.89
+          },
+          {
+            "name": "chr_non_hispanic_white",
+            "duplicates": 159,
+            "info": {
+              "id": "chr_non_hispanic_white",
+              "short_name": "% Non-Hispanic White",
+              "long_name": "Percentage Non-Hispanic White",
+              "category": "demographic",
+              "short_description": "Percentage of population identifying as non-Hispanic white.",
+              "long_description": "Percentage of population identifying as non-Hispanic white, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of the population identified as non-Hispanic white.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [3, 15],
+            "type": "float",
+            "missing": 160,
+            "mean": 0.68212,
+            "sd": 0.160025,
+            "min": 0.212881,
+            "max": 0.943145
+          },
+          {
+            "name": "chr_premature_age_adjusted_mortality",
+            "duplicates": 285,
+            "info": {
+              "id": "chr_premature_age_adjusted_mortality",
+              "short_name": "Premature Age-Adjusted Mortality",
+              "long_name": "Premature Age-Adjusted Mortality Rate",
+              "category": "chronic",
+              "short_description": "Number of deaths among residents under age 75 per 100,000 population (age-adjusted).",
+              "long_description": "Number of deaths among residents under age 75 per 100,000 population (age-adjusted), from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+              "statement": "In {location}, the premature age-adjusted mortality rate was {value} per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [3, 15],
+            "type": "float",
+            "missing": 156,
+            "mean": 362.140273,
+            "sd": 69.616698,
+            "min": 262.2,
+            "max": 629.291493
+          },
+          {
+            "name": "chr_child_mortality",
+            "duplicates": 259,
+            "info": {
+              "id": "chr_child_mortality",
+              "short_name": "Child Mortality",
+              "long_name": "Child Mortality Rate",
+              "category": "chronic",
+              "short_description": "Number of deaths among residents under age 20 per 100,000 population.",
+              "long_description": "Number of deaths among residents under age 20 per 100,000 population, from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+              "statement": "In {location}, the child mortality rate was {value} per 100,000 population under 20.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [3, 15],
+            "type": "float",
+            "missing": 156,
+            "mean": 54.146455,
+            "sd": 12.232962,
+            "min": 30.377067,
+            "max": 132.422501
+          },
+          {
+            "name": "chr_infant_mortality",
+            "duplicates": 270,
+            "info": {
+              "id": "chr_infant_mortality",
+              "short_name": "Infant Mortality",
+              "long_name": "Infant Mortality Rate",
+              "category": "chronic",
+              "short_description": "Number of infant deaths (within 1 year) per 1,000 live births.",
+              "long_description": "Number of infant deaths (within 1 year) per 1,000 live births, from the National Center for Health Statistics (NCHS) Linked Birth/Infant Death data.",
+              "statement": "In {location}, the infant mortality rate was {value} per 1,000 live births.",
+              "measure_type": "Rate",
+              "unit": "Per 1,000 live births",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [3, 15],
+            "type": "float",
+            "missing": 156,
+            "mean": 6.251827,
+            "sd": 1.284814,
+            "min": 3.718048,
+            "max": 12.548186
+          },
+          {
+            "name": "chr_access_to_parks",
+            "duplicates": 727,
+            "info": {
+              "id": "chr_access_to_parks",
+              "short_name": "Access to Parks",
+              "long_name": "Population with Access to Parks",
+              "category": "demographic",
+              "short_description": "Percentage of the population living within a half mile of a park.",
+              "long_description": "Percentage of the population living within a half mile of a park, from the Trust for Public Land ParkScore.",
+              "statement": "In {location}, {value}% of the population lived within half a mile of a park.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [3, 15],
+            "type": "float",
+            "missing": 728,
+            "mean": 0.413714,
+            "sd": 0.182753,
+            "min": 0.089768,
+            "max": 0.984594
+          },
+          {
+            "name": "chr_male_population_0_17",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_male_population_18_44",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_male_population_45_64",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_male_population_65",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_total_male_population",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_female_population_0_17",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_female_population_18_44",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_female_population_45_64",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_female_population_65",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_total_female_population",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_population_growth",
+            "duplicates": 830,
+            "info": [],
+            "time_range": [5, 5],
+            "type": "string",
+            "missing": 831,
+            "table": {
+              "FALSE": 1
+            }
+          },
+          {
+            "name": "chr_cancer_incidence",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_coronary_heart_disease_hospitalizations",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_cerebrovascular_disease_hospitalizations",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_influenza_immunizations_65",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_childhood_immunizations",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_communicable_disease",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_self_inflicted_injury_hospitalizations",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_injury_hospitalizations",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_fall_fatalities_65",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_drug_arrests",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_alcohol_related_hospitalizations",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_breastfeeding",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_dental_utilization",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_local_health_department_staffing",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_cervical_cancer_screening",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_colon_cancer_screening",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_cholesterol_screening",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_reading_proficiency",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_w_2_enrollment",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_poverty",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_child_abuse",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_older_adults_living_alone",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_hate_crimes",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_year_structure_built",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_other_primary_care_providers",
+            "duplicates": 262,
+            "info": {
+              "id": "chr_other_primary_care_providers",
+              "short_name": "Other Primary Care Providers",
+              "long_name": "Other Primary Care Provider Availability",
+              "category": "chronic",
+              "short_description": "Ratio of population to primary care providers other than physicians.",
+              "long_description": "Ratio of the county population to the number of primary care providers other than physicians (e.g., nurse practitioners, physician assistants), from the National Provider Identifier (NPI) registry.",
+              "statement": "In {location}, the other primary care provider ratio was {value} residents per provider.",
+              "measure_type": "Rate",
+              "unit": "Population per provider",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [5, 15],
+            "type": "float",
+            "missing": 262,
+            "mean": 0.001093,
+            "sd": 0.000359,
+            "min": 0.000348,
+            "max": 0.002371
+          },
+          {
+            "name": "chr_access_to_exercise_opportunities",
+            "duplicates": 319,
+            "info": {
+              "id": "chr_access_to_exercise_opportunities",
+              "short_name": "Access to Exercise Opportunities",
+              "long_name": "Access to Locations for Physical Activity",
+              "category": "chronic",
+              "short_description": "Percentage of population with adequate access to locations for physical activity.",
+              "long_description": "Percentage of population with adequate access to locations for physical activity (parks, recreation centers, fitness facilities), from the Esri and InfoUSA business listings.",
+              "statement": "In {location}, {value}% of the population had access to exercise opportunities.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [4, 15],
+            "type": "float",
+            "missing": 208,
+            "mean": 0.797187,
+            "sd": 0.10813,
+            "min": 0.460803,
+            "max": 1
+          },
+          {
+            "name": "chr_food_environment_index",
+            "duplicates": 723,
+            "info": {
+              "id": "chr_food_environment_index",
+              "short_name": "Food Environment Index",
+              "long_name": "Healthy Food Environment Index",
+              "category": "chronic",
+              "short_description": "Index of factors that contribute to a healthy food environment, from 0 (worst) to 10 (best).",
+              "long_description": "Index of factors that contribute to a healthy food environment (0=worst, 10=best), incorporating food access and food insecurity data from the USDA Food Access Research Atlas and Map the Meal Gap.",
+              "statement": "In {location}, the food environment index score was {value} (out of 10).",
+              "measure_type": "Count",
+              "unit": "Index (0-10)",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [4, 15],
+            "type": "float",
+            "missing": 212,
+            "mean": 7.438926,
+            "sd": 1.137599,
+            "min": 3.6,
+            "max": 9.5
+          },
+          {
+            "name": "chr_alcohol_impaired_driving_deaths",
+            "duplicates": 261,
+            "info": {
+              "id": "chr_alcohol_impaired_driving_deaths",
+              "short_name": "Alcohol-Impaired Driving Deaths",
+              "long_name": "Alcohol-Impaired Driving Death Proportion",
+              "category": "injury",
+              "short_description": "Percentage of driving deaths with alcohol involvement.",
+              "long_description": "Percentage of driving deaths with alcohol involvement, from the Fatality Analysis Reporting System (FARS).",
+              "statement": "In {location}, {value}% of driving deaths involved alcohol.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [4, 15],
+            "type": "float",
+            "missing": 208,
+            "mean": 0.304619,
+            "sd": 0.058424,
+            "min": 0.178853,
+            "max": 0.480631
+          },
+          {
+            "name": "chr_injury_deaths",
+            "duplicates": 264,
+            "info": {
+              "id": "chr_injury_deaths",
+              "short_name": "Injury Deaths",
+              "long_name": "Injury Mortality Rate",
+              "category": "injury",
+              "short_description": "Number of deaths due to injury per 100,000 population.",
+              "long_description": "Number of deaths due to injury per 100,000 population, from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+              "statement": "In {location}, the injury death rate was {value} per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [4, 15],
+            "type": "float",
+            "missing": 208,
+            "mean": 75.973314,
+            "sd": 16.424019,
+            "min": 39.2,
+            "max": 146.216016
+          },
+          {
+            "name": "chr_severe_housing_problems",
+            "duplicates": 211,
+            "info": {
+              "id": "chr_severe_housing_problems",
+              "short_name": "Severe Housing Problems",
+              "long_name": "Households with Severe Housing Problems",
+              "category": "demographic",
+              "short_description": "Percentage of households with at least 1 of 4 severe housing problems.",
+              "long_description": "Percentage of households with at least 1 of 4 housing problems: overcrowding, high housing costs, lack of kitchen facilities, or lack of plumbing facilities, from the U.S. Census Bureau American Housing Survey.",
+              "statement": "In {location}, {value}% of households had severe housing problems.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [4, 15],
+            "type": "float",
+            "missing": 212,
+            "mean": 0.16314,
+            "sd": 0.035957,
+            "min": 0.108096,
+            "max": 0.285119
+          },
+          {
+            "name": "chr_long_commute_driving_alone",
+            "duplicates": 560,
+            "info": {
+              "id": "chr_long_commute_driving_alone",
+              "short_name": "Long Commute - Driving Alone",
+              "long_name": "Long Commuters Who Drive Alone",
+              "category": "demographic",
+              "short_description": "Among solo car commuters, the percentage commuting more than 30 minutes.",
+              "long_description": "Among workers who commute in their car alone, the percentage that commute more than 30 minutes, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of solo car commuters had commutes longer than 30 minutes.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [4, 15],
+            "type": "float",
+            "missing": 211,
+            "mean": 0.315254,
+            "sd": 0.082594,
+            "min": 0.124,
+            "max": 0.507
+          },
+          {
+            "name": "chr_drug_overdose_deaths",
+            "duplicates": 259,
+            "info": {
+              "id": "chr_drug_overdose_deaths",
+              "short_name": "Drug Overdose Deaths",
+              "long_name": "Drug Overdose Mortality Rate",
+              "category": "injury",
+              "short_description": "Number of drug poisoning deaths per 100,000 population.",
+              "long_description": "Number of drug poisoning deaths per 100,000 population, from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+              "statement": "In {location}, the drug overdose death rate was {value} per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [4, 15],
+            "type": "float",
+            "missing": 208,
+            "mean": 20.508207,
+            "sd": 10.451584,
+            "min": 3.726979,
+            "max": 77.972607
+          },
+          {
+            "name": "chr_food_insecurity",
+            "duplicates": 562,
+            "info": {
+              "id": "chr_food_insecurity",
+              "short_name": "Food Insecurity",
+              "long_name": "Food Insecurity Prevalence",
+              "category": "chronic",
+              "short_description": "Percentage of population who lack adequate access to food.",
+              "long_description": "Percentage of population who lack adequate access to food, from the USDA Economic Research Service Map the Meal Gap data.",
+              "statement": "In {location}, {value}% of the population experienced food insecurity.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [4, 15],
+            "type": "float",
+            "missing": 210,
+            "mean": 0.13108,
+            "sd": 0.029792,
+            "min": 0.048,
+            "max": 0.227249
+          },
+          {
+            "name": "chr_social_associations",
+            "duplicates": 261,
+            "info": {
+              "id": "chr_social_associations",
+              "short_name": "Social Associations",
+              "long_name": "Social Association Rate",
+              "category": "demographic",
+              "short_description": "Number of membership associations per 10,000 population.",
+              "long_description": "Number of membership associations per 10,000 population, from the County Business Patterns data.",
+              "statement": "In {location}, there were {value} social associations per 10,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 10,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [5, 15],
+            "type": "float",
+            "missing": 262,
+            "mean": 10.788134,
+            "sd": 3.699741,
+            "min": 3.418308,
+            "max": 29.624655
+          },
+          {
+            "name": "chr_residential_segregation_black_white",
+            "duplicates": 317,
+            "info": {
+              "id": "chr_residential_segregation_black_white",
+              "short_name": "Residential Segregation (Black/White)",
+              "long_name": "Residential Segregation Index (Black/White)",
+              "category": "demographic",
+              "short_description": "Index of dissimilarity measuring residential segregation between Black and White residents.",
+              "long_description": "Index of dissimilarity where higher values indicate greater residential segregation between Black and White county residents, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, the Black/White residential segregation index was {value}.",
+              "measure_type": "Count",
+              "unit": "Index (0-100)",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [6, 15],
+            "type": "float",
+            "missing": 316,
+            "mean": 61.820428,
+            "sd": 8.420568,
+            "min": 41.4454,
+            "max": 83.686747
+          },
+          {
+            "name": "chr_residential_segregation_non_white_white",
+            "duplicates": 473,
+            "info": [],
+            "time_range": [6, 12],
+            "type": "float",
+            "missing": 472,
+            "mean": 46.222452,
+            "sd": 8.558763,
+            "min": 27.606242,
+            "max": 64.528542
+          },
+          {
+            "name": "chr_insufficient_sleep",
+            "duplicates": 607,
+            "info": {
+              "id": "chr_insufficient_sleep",
+              "short_name": "Insufficient Sleep",
+              "long_name": "Adults Reporting Insufficient Sleep",
+              "category": "chronic",
+              "short_description": "Percentage of adults who report fewer than 7 hours of sleep on average (age-adjusted).",
+              "long_description": "Percentage of adults who report fewer than 7 hours of sleep on average (age-adjusted), from the BRFSS.",
+              "statement": "In {location}, {value}% of adults reported getting fewer than 7 hours of sleep.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [6, 15],
+            "type": "float",
+            "missing": 314,
+            "mean": 0.344188,
+            "sd": 0.035012,
+            "min": 0.261176,
+            "max": 0.459
+          },
+          {
+            "name": "chr_frequent_physical_distress",
+            "duplicates": 423,
+            "info": {
+              "id": "chr_frequent_physical_distress",
+              "short_name": "Frequent Physical Distress",
+              "long_name": "Adults Reporting Frequent Physical Distress",
+              "category": "chronic",
+              "short_description": "Percentage of adults reporting 14+ days of poor physical health per month (age-adjusted).",
+              "long_description": "Percentage of adults reporting 14 or more days of poor physical health per month (age-adjusted), from the BRFSS.",
+              "statement": "In {location}, {value}% of adults reported frequent physical distress.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [6, 15],
+            "type": "float",
+            "missing": 315,
+            "mean": 0.113434,
+            "sd": 0.020228,
+            "min": 0.066622,
+            "max": 0.174414
+          },
+          {
+            "name": "chr_frequent_mental_distress",
+            "duplicates": 405,
+            "info": {
+              "id": "chr_frequent_mental_distress",
+              "short_name": "Frequent Mental Distress",
+              "long_name": "Adults Reporting Frequent Mental Distress",
+              "category": "chronic",
+              "short_description": "Percentage of adults reporting 14+ days of poor mental health per month (age-adjusted).",
+              "long_description": "Percentage of adults reporting 14 or more days of poor mental health per month (age-adjusted), from the BRFSS.",
+              "statement": "In {location}, {value}% of adults reported frequent mental distress.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [6, 15],
+            "type": "float",
+            "missing": 315,
+            "mean": 0.134178,
+            "sd": 0.026076,
+            "min": 0.074201,
+            "max": 0.225
+          },
+          {
+            "name": "chr_drug_overdose_deaths_modeled",
+            "duplicates": 731,
+            "info": [],
+            "time_range": [6, 8],
+            "type": "float",
+            "missing": 728,
+            "mean": 18.662581,
+            "sd": 8.204886,
+            "min": 6.3,
+            "max": 52.0211
+          },
+          {
+            "name": "chr_firearm_fatalities",
+            "duplicates": 450,
+            "info": {
+              "id": "chr_firearm_fatalities",
+              "short_name": "Firearm Fatalities",
+              "long_name": "Firearm Fatality Rate",
+              "category": "injury",
+              "short_description": "Number of deaths due to firearms per 100,000 population.",
+              "long_description": "Number of deaths due to firearms per 100,000 population, from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+              "statement": "In {location}, the firearm fatality rate was {value} per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [7, 15],
+            "type": "float",
+            "missing": 364,
+            "mean": 13.374729,
+            "sd": 5.043359,
+            "min": 3.3,
+            "max": 27.119697
+          },
+          {
+            "name": "chr_disconnected_youth",
+            "duplicates": 365,
+            "info": {
+              "id": "chr_disconnected_youth",
+              "short_name": "Disconnected Youth",
+              "long_name": "Disconnected Youth (Not Working or In School)",
+              "category": "demographic",
+              "short_description": "Percentage of teens and young adults ages 16-19 neither working nor in school.",
+              "long_description": "Percentage of teens and young adults ages 16-19 who are neither working nor in school, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of youth ages 16-19 were disconnected (not working or in school).",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [7, 15],
+            "type": "float",
+            "missing": 366,
+            "mean": 0.08257,
+            "sd": 0.033774,
+            "min": 0.035958,
+            "max": 0.198156
+          },
+          {
+            "name": "chr_life_expectancy",
+            "duplicates": 519,
+            "info": {
+              "id": "chr_life_expectancy",
+              "short_name": "Life Expectancy",
+              "long_name": "Life Expectancy at Birth",
+              "category": "chronic",
+              "short_description": "Average number of years people are expected to live.",
+              "long_description": "Average number of years a person born in a given area is expected to live, based on age-specific death rates, from the National Center for Health Statistics and CDC WONDER.",
+              "statement": "In {location}, life expectancy at birth was {value} years.",
+              "measure_type": "Count",
+              "unit": "Years",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [9, 15],
+            "type": "float",
+            "missing": 468,
+            "mean": 78.080964,
+            "sd": 1.983766,
+            "min": 71.920238,
+            "max": 82.290383
+          },
+          {
+            "name": "chr_homeownership",
+            "duplicates": 467,
+            "info": {
+              "id": "chr_homeownership",
+              "short_name": "Homeownership",
+              "long_name": "Homeownership Rate",
+              "category": "demographic",
+              "short_description": "Percentage of owner-occupied housing units.",
+              "long_description": "Percentage of owner-occupied housing units, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of housing units were owner-occupied.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [9, 15],
+            "type": "float",
+            "missing": 468,
+            "mean": 0.660477,
+            "sd": 0.053952,
+            "min": 0.4114,
+            "max": 0.743064
+          },
+          {
+            "name": "chr_severe_housing_cost_burden",
+            "duplicates": 467,
+            "info": {
+              "id": "chr_severe_housing_cost_burden",
+              "short_name": "Severe Housing Cost Burden",
+              "long_name": "Households with Severe Housing Cost Burden",
+              "category": "demographic",
+              "short_description": "Percentage of households spending 50%+ of household income on housing.",
+              "long_description": "Percentage of households that spend 50% or more of their household income on housing, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of households spent more than half their income on housing.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [9, 15],
+            "type": "float",
+            "missing": 468,
+            "mean": 0.133523,
+            "sd": 0.025326,
+            "min": 0.091359,
+            "max": 0.205352
+          },
+          {
+            "name": "chr_flu_vaccinations",
+            "duplicates": 804,
+            "info": {
+              "id": "chr_flu_vaccinations",
+              "short_name": "Flu Vaccinations",
+              "long_name": "Flu Vaccination Coverage (Medicare)",
+              "category": "immunization",
+              "short_description": "Percentage of fee-for-service Medicare enrollees who received an annual flu vaccination.",
+              "long_description": "Percentage of fee-for-service (FFS) Medicare enrollees who had an annual flu vaccination, from the Dartmouth Atlas of Health Care.",
+              "statement": "In {location}, {value}% of Medicare enrollees received a flu vaccination.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [9, 15],
+            "type": "float",
+            "missing": 469,
+            "mean": 0.469835,
+            "sd": 0.050099,
+            "min": 0.32,
+            "max": 0.59
+          },
+          {
+            "name": "chr_opioid_hospital_visits",
+            "duplicates": 831,
+            "info": [],
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 832
+          },
+          {
+            "name": "chr_traffic_volume",
+            "duplicates": 624,
+            "info": {
+              "id": "chr_traffic_volume",
+              "short_name": "Traffic Volume",
+              "long_name": "Average Traffic Volume on Major Roadways",
+              "category": "demographic",
+              "short_description": "Average traffic volume per meter of major roadways in the county.",
+              "long_description": "Average traffic volume per meter of major roadways in the county, from the U.S. Department of Transportation Federal Highway Administration.",
+              "statement": "In {location}, the average traffic volume was {value} vehicles per meter of roadway.",
+              "measure_type": "Count",
+              "unit": "Vehicles per meter",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [10, 15],
+            "type": "float",
+            "missing": 522,
+            "mean": 401.784731,
+            "sd": 501.947639,
+            "min": 41.115107,
+            "max": 3656.282143
+          },
+          {
+            "name": "chr_juvenile_arrests",
+            "duplicates": 719,
+            "info": [],
+            "time_range": [10, 14],
+            "type": "float",
+            "missing": 694,
+            "mean": 22.142,
+            "sd": 9.939723,
+            "min": 5.225145,
+            "max": 50.399568
+          },
+          {
+            "name": "chr_reading_scores",
+            "duplicates": 688,
+            "info": {
+              "id": "chr_reading_scores",
+              "short_name": "Reading Scores",
+              "long_name": "3rd Grade Reading Test Scores",
+              "category": "demographic",
+              "short_description": "Average grade level performance for 3rd graders on English Language Arts standardized tests.",
+              "long_description": "Average grade level performance for 3rd graders on English Language Arts standardized tests, from the Stanford Education Data Archive (SEDA).",
+              "statement": "In {location}, 3rd graders performed at grade level {value} on reading tests.",
+              "measure_type": "Count",
+              "unit": "Grade level",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [10, 15],
+            "type": "float",
+            "missing": 554,
+            "mean": 3.056665,
+            "sd": 0.120638,
+            "min": 2.688331,
+            "max": 3.439386
+          },
+          {
+            "name": "chr_math_scores",
+            "duplicates": 687,
+            "info": {
+              "id": "chr_math_scores",
+              "short_name": "Math Scores",
+              "long_name": "3rd Grade Math Test Scores",
+              "category": "demographic",
+              "short_description": "Average grade level performance for 3rd graders on math standardized tests.",
+              "long_description": "Average grade level performance for 3rd graders on math standardized tests, from the Stanford Education Data Archive (SEDA).",
+              "statement": "In {location}, 3rd graders performed at grade level {value} on math tests.",
+              "measure_type": "Count",
+              "unit": "Grade level",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [10, 15],
+            "type": "float",
+            "missing": 553,
+            "mean": 3.001845,
+            "sd": 0.154038,
+            "min": 2.648874,
+            "max": 3.312789
+          },
+          {
+            "name": "chr_suicides",
+            "duplicates": 571,
+            "info": {
+              "id": "chr_suicides",
+              "short_name": "Suicides",
+              "long_name": "Suicide Mortality Rate",
+              "category": "injury",
+              "short_description": "Number of deaths due to suicide per 100,000 population (age-adjusted).",
+              "long_description": "Number of deaths due to suicide per 100,000 population (age-adjusted), from the National Center for Health Statistics (NCHS) Multiple Cause of Death files.",
+              "statement": "In {location}, the suicide rate was {value} per 100,000 population.",
+              "measure_type": "Rate",
+              "unit": "Per 100,000 population",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [10, 15],
+            "type": "float",
+            "missing": 520,
+            "mean": 16.038766,
+            "sd": 4.747655,
+            "min": 6.085767,
+            "max": 28.878217
+          },
+          {
+            "name": "chr_broadband_access",
+            "duplicates": 571,
+            "info": {
+              "id": "chr_broadband_access",
+              "short_name": "Broadband Access",
+              "long_name": "Household Broadband Internet Access",
+              "category": "demographic",
+              "short_description": "Percentage of households with broadband internet connection.",
+              "long_description": "Percentage of households with broadband internet connection, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of households had broadband internet access.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [11, 15],
+            "type": "float",
+            "missing": 572,
+            "mean": 0.860001,
+            "sd": 0.039167,
+            "min": 0.715358,
+            "max": 0.929603
+          },
+          {
+            "name": "chr_high_school_completion",
+            "duplicates": 571,
+            "info": {
+              "id": "chr_high_school_completion",
+              "short_name": "High School Completion",
+              "long_name": "Adults with High School Diploma",
+              "category": "demographic",
+              "short_description": "Percentage of adults ages 25+ with a high school diploma or equivalent.",
+              "long_description": "Percentage of adults ages 25 and over with a high school diploma or equivalent, from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of adults ages 25+ had a high school diploma or equivalent.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [11, 15],
+            "type": "float",
+            "missing": 572,
+            "mean": 0.902676,
+            "sd": 0.025782,
+            "min": 0.833078,
+            "max": 0.945709
+          },
+          {
+            "name": "chr_gender_pay_gap",
+            "duplicates": 623,
+            "info": {
+              "id": "chr_gender_pay_gap",
+              "short_name": "Gender Pay Gap",
+              "long_name": "Women's Median Earnings as a Fraction of Men's",
+              "category": "demographic",
+              "short_description": "Ratio of women's to men's median earnings for full-time, year-round workers.",
+              "long_description": "Ratio of women's median earnings to men's median earnings for all full-time, year-round workers (cents on the dollar), from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, women earned {value} cents for every dollar earned by men.",
+              "measure_type": "Rate",
+              "unit": "Cents per dollar",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [12, 15],
+            "type": "float",
+            "missing": 624,
+            "mean": 0.803384,
+            "sd": 0.040357,
+            "min": 0.684245,
+            "max": 0.899257
+          },
+          {
+            "name": "chr_school_segregation",
+            "duplicates": 624,
+            "info": {
+              "id": "chr_school_segregation",
+              "short_name": "School Segregation",
+              "long_name": "School Segregation Index",
+              "category": "demographic",
+              "short_description": "Extent to which students of different race/ethnicity groups are unevenly distributed across schools.",
+              "long_description": "Index of dissimilarity measuring the extent to which students within different race and ethnicity groups are unevenly distributed across schools compared to the racial/ethnic composition of the local population (0=no segregation, 1=complete segregation), from the National Center for Education Statistics (NCES).",
+              "statement": "In {location}, the school segregation index was {value}.",
+              "measure_type": "Count",
+              "unit": "Index (0-1)",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [12, 15],
+            "type": "float",
+            "missing": 624,
+            "mean": 0.229081,
+            "sd": 0.062329,
+            "min": 0.102354,
+            "max": 0.366845
+          },
+          {
+            "name": "chr_school_funding_adequacy",
+            "duplicates": 633,
+            "info": {
+              "id": "chr_school_funding_adequacy",
+              "short_name": "School Funding Adequacy",
+              "long_name": "School Funding Adequacy Gap",
+              "category": "demographic",
+              "short_description": "Average gap in dollars between actual and required spending per pupil in public school districts.",
+              "long_description": "The average gap in dollars between actual and required spending per pupil among public school districts. Required spending is an estimate of dollars needed to achieve U.S. average test scores in each district, from EdBuild.",
+              "statement": "In {location}, the school funding adequacy gap was ${value} per pupil.",
+              "measure_type": "Count",
+              "unit": "Dollars per pupil",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [12, 15],
+            "type": "float",
+            "missing": 633,
+            "mean": 836.917672,
+            "sd": 4305.574271,
+            "min": -11395.64,
+            "max": 12745.37
+          },
+          {
+            "name": "chr_living_wage",
+            "duplicates": 632,
+            "info": {
+              "id": "chr_living_wage",
+              "short_name": "Living Wage",
+              "long_name": "Living Wage (Family of One Adult, Two Children)",
+              "category": "demographic",
+              "short_description": "Hourly wage needed to cover basic household expenses for one adult and two children.",
+              "long_description": "The hourly wage needed to cover basic household expenses plus all relevant taxes for a household of one adult and two children, from the MIT Living Wage Calculator.",
+              "statement": "In {location}, the living wage for one adult and two children was ${value} per hour.",
+              "measure_type": "Count",
+              "unit": "Dollars per hour",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [12, 15],
+            "type": "float",
+            "missing": 628,
+            "mean": 46.307787,
+            "sd": 7.907239,
+            "min": 32.94,
+            "max": 70.22
+          },
+          {
+            "name": "chr_child_care_cost_burden",
+            "duplicates": 623,
+            "info": {
+              "id": "chr_child_care_cost_burden",
+              "short_name": "Child Care Cost Burden",
+              "long_name": "Child Care Cost as Percentage of Income",
+              "category": "demographic",
+              "short_description": "Child care costs for a household with two children as a percent of median household income.",
+              "long_description": "Child care costs for a household with two children as a percent of median household income, from the National Database of Childcare Prices.",
+              "statement": "In {location}, child care for two children cost {value}% of median household income.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [12, 15],
+            "type": "float",
+            "missing": 624,
+            "mean": 0.278383,
+            "sd": 0.054313,
+            "min": 0.163274,
+            "max": 0.500981
+          },
+          {
+            "name": "chr_child_care_centers",
+            "duplicates": 728,
+            "info": {
+              "id": "chr_child_care_centers",
+              "short_name": "Child Care Centers",
+              "long_name": "Child Care Centers per 1,000 Children Under 5",
+              "category": "demographic",
+              "short_description": "Number of child care centers per 1,000 population under 5 years old.",
+              "long_description": "Number of child care centers per 1,000 population under 5 years old, from the National Center on Early Childhood Quality Assurance.",
+              "statement": "In {location}, there were {value} child care centers per 1,000 children under 5.",
+              "measure_type": "Rate",
+              "unit": "Per 1,000 children under 5",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [12, 15],
+            "type": "float",
+            "missing": 624,
+            "mean": 7.372437,
+            "sd": 3.381504,
+            "min": 1.398315,
+            "max": 23.8342
+          },
+          {
+            "name": "chr_covid_19_age_adjusted_mortality",
+            "duplicates": 779,
+            "info": [],
+            "time_range": [12, 12],
+            "type": "float",
+            "missing": 780,
+            "mean": 81.096095,
+            "sd": 30.072768,
+            "min": 15.982229,
+            "max": 141.556201
+          },
+          {
+            "name": "chr_voter_turnout",
+            "duplicates": 779,
+            "info": {
+              "id": "chr_voter_turnout",
+              "short_name": "Voter Turnout",
+              "long_name": "2020 Presidential Election Voter Turnout",
+              "category": "demographic",
+              "short_description": "Percentage of citizen population aged 18+ who voted in the 2020 U.S. Presidential election.",
+              "long_description": "Percentage of citizen population aged 18 or older who voted in the 2020 U.S. Presidential election, from the MIT Election Data + Science Lab.",
+              "statement": "In {location}, {value}% of eligible citizens voted in the 2020 presidential election.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [13, 15],
+            "type": "float",
+            "missing": 676,
+            "mean": 0.677279,
+            "sd": 0.061786,
+            "min": 0.546502,
+            "max": 0.796696
+          },
+          {
+            "name": "chr_census_participation",
+            "duplicates": 829,
+            "info": {
+              "id": "chr_census_participation",
+              "short_name": "Census Participation",
+              "long_name": "2020 Census Self-Response Rate",
+              "category": "demographic",
+              "short_description": "Percentage of households that self-responded to the 2020 census.",
+              "long_description": "Percentage of all households that self-responded to the 2020 census (by internet, paper questionnaire or telephone), from the U.S. Census Bureau.",
+              "statement": "In {location}, {value}% of households self-responded to the 2020 census.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [13, 15],
+            "type": "float",
+            "missing": 826,
+            "mean": 0.6325,
+            "sd": 0.021361,
+            "min": 0.613,
+            "max": 0.652
+          },
+          {
+            "name": "chr_disability_functional_limitations",
+            "duplicates": 787,
+            "info": {
+              "id": "chr_disability_functional_limitations",
+              "short_name": "% Disability",
+              "long_name": "Adults with Functional Limitations Due to Disability",
+              "category": "demographic",
+              "short_description": "Percentage of adults reporting any of six specific functional limitations.",
+              "long_description": "Percentage of adults reporting any of six specific functional limitations (hearing, vision, cognitive, ambulatory, self-care, or independent living difficulties), from the U.S. Census Bureau American Community Survey (ACS).",
+              "statement": "In {location}, {value}% of adults reported functional limitations.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [15, 15],
+            "type": "float",
+            "missing": 780,
+            "mean": 0.286981,
+            "sd": 0.03977,
+            "min": 0.207,
+            "max": 0.381
+          },
+          {
+            "name": "chr_library_access",
+            "duplicates": 779,
+            "info": {
+              "id": "chr_library_access",
+              "short_name": "Library Access",
+              "long_name": "Library Visits per Person",
+              "category": "demographic",
+              "short_description": "Library visits per person living within the library service area per year.",
+              "long_description": "Library visits per person living within the library service area per year, from the Institute of Museum and Library Services Public Libraries Survey.",
+              "statement": "In {location}, there were {value} library visits per person per year.",
+              "measure_type": "Rate",
+              "unit": "Visits per person per year",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [15, 15],
+            "type": "float",
+            "missing": 780,
+            "mean": 2.323334,
+            "sd": 0.715962,
+            "min": 0.599345,
+            "max": 3.81561
+          },
+          {
+            "name": "chr_adverse_climate_events",
+            "duplicates": 830,
+            "info": {
+              "id": "chr_adverse_climate_events",
+              "short_name": "Adverse Climate Events",
+              "long_name": "Adverse Climate and Weather Events Indicator",
+              "category": "demographic",
+              "short_description": "Indicator of thresholds met for extreme heat, drought, and disaster events over five years.",
+              "long_description": "Indicator of thresholds met for the following adverse climate and weather-related event categories: extreme heat (300+ days above 90°F), moderate or greater drought (65+ weeks), and disaster (2+ presidential disaster declarations) over the five-year period. From NOAA and FEMA.",
+              "statement": "In {location}, the adverse climate events indicator was {value}.",
+              "measure_type": "Count",
+              "unit": "Count of thresholds met",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [15, 15],
+            "type": "string",
+            "missing": 831,
+            "table": {
+              "FALSE": 1
+            }
+          },
+          {
+            "name": "chr_feelings_of_loneliness",
+            "duplicates": 799,
+            "info": {
+              "id": "chr_feelings_of_loneliness",
+              "short_name": "Feelings of Loneliness",
+              "long_name": "Adults Reporting Feelings of Loneliness",
+              "category": "chronic",
+              "short_description": "Percentage of adults reporting that they always, usually or sometimes feel lonely.",
+              "long_description": "Percentage of adults reporting that they always, usually or sometimes feel lonely, from the CDC BRFSS.",
+              "statement": "In {location}, {value}% of adults reported feelings of loneliness.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [15, 15],
+            "type": "float",
+            "missing": 791,
+            "mean": 0.329024,
+            "sd": 0.02138,
+            "min": 0.273,
+            "max": 0.376
+          },
+          {
+            "name": "chr_lack_of_social_and_emotional_support",
+            "duplicates": 795,
+            "info": {
+              "id": "chr_lack_of_social_and_emotional_support",
+              "short_name": "Lack of Social/Emotional Support",
+              "long_name": "Adults Lacking Social and Emotional Support",
+              "category": "chronic",
+              "short_description": "Percentage of adults reporting they sometimes, rarely, or never get needed social and emotional support.",
+              "long_description": "Percentage of adults reporting that they sometimes, rarely, or never get the social and emotional support they need, from the CDC BRFSS.",
+              "statement": "In {location}, {value}% of adults reported lacking adequate social and emotional support.",
+              "measure_type": "Percent",
+              "unit": "Percent",
+              "time_resolution": "Year",
+              "sources": [
+                {
+                  "id": "chr"
+                }
+              ]
+            },
+            "time_range": [15, 15],
+            "type": "float",
+            "missing": 791,
+            "mean": 0.252037,
+            "sd": 0.028299,
+            "min": 0.21,
+            "max": 0.328
+          }
+        ]
+      },
+      "sha512": "b09f7c09dc1848584502e464bf8a99ffc256eb467a5e659f1f7d8c4929e9a98876f798f91b4ef8f74d246ef770c0e08f1353b58cd597dc70da521ffb0c10561b"
     }
   ],
   "measure_info": {
@@ -8198,6 +11579,9 @@
   },
   "change_report": {
     "data_county.csv.gz": {
+      "state": "new file"
+    },
+    "data_state.csv.gz": {
       "state": "new file"
     }
   }

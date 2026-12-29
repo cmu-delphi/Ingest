@@ -42,8 +42,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-25 18:08:38.888872",
-      "last_modified": "2026-12-25 18:08:38.888872",
+      "created": "2026-12-29 18:08:10.075155",
+      "last_modified": "2026-12-29 18:08:10.075155",
       "vintage": {},
       "row_count": 401706,
       "entity_count": 3159,
@@ -3263,7 +3263,7 @@
                   "source_id": "chr_diabetes_prevalence",
                   "id": "chr_diabetes_prevalence",
                   "name": "chr_diabetes_prevalence",
-                  "duplicates": 50020,
+                  "duplicates": 542,
                   "info": {
                     "id": "chr_diabetes_prevalence",
                     "short_name": "Diabetes Prevalence",
@@ -3283,7 +3283,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3291,17 +3291,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 3152,
-                  "mean": 0.110028,
-                  "sd": 0.026496,
-                  "min": 0.018,
-                  "max": 0.341
+                  "missing": 58,
+                  "mean": 0.09675,
+                  "sd": 0.017851,
+                  "min": 0.048,
+                  "max": 0.151
                 },
                 "chr_adult_obesity": {
                   "source_id": "chr_adult_obesity",
                   "id": "chr_adult_obesity",
                   "name": "chr_adult_obesity",
-                  "duplicates": 49865,
+                  "duplicates": 409,
                   "info": {
                     "id": "chr_adult_obesity",
                     "short_name": "Adult Obesity",
@@ -3321,7 +3321,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3329,17 +3329,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 10,
-                  "mean": 0.32385,
-                  "sd": 0.053549,
-                  "min": 0.107,
-                  "max": 0.589
+                  "missing": 3,
+                  "mean": 0.294841,
+                  "sd": 0.04286,
+                  "min": 0.187,
+                  "max": 0.415
                 },
                 "chr_poor_or_fair_health": {
                   "source_id": "chr_poor_or_fair_health",
                   "id": "chr_poor_or_fair_health",
                   "name": "chr_poor_or_fair_health",
-                  "duplicates": 35953,
+                  "duplicates": 419,
                   "info": {
                     "id": "chr_poor_or_fair_health",
                     "short_name": "Poor or Fair Health",
@@ -3359,7 +3359,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3367,17 +3367,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 2439,
-                  "mean": 0.176889,
-                  "sd": 0.05353,
-                  "min": 0.02,
-                  "max": 0.508
+                  "missing": 7,
+                  "mean": 0.157342,
+                  "sd": 0.031861,
+                  "min": 0.1,
+                  "max": 0.244723
                 },
                 "chr_poor_physical_health_days": {
                   "source_id": "chr_poor_physical_health_days",
                   "id": "chr_poor_physical_health_days",
                   "name": "chr_poor_physical_health_days",
-                  "duplicates": 24666,
+                  "duplicates": 361,
                   "info": {
                     "id": "chr_poor_physical_health_days",
                     "short_name": "Poor Physical Health Days",
@@ -3397,7 +3397,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3405,17 +3405,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 1542,
-                  "mean": 3.936851,
-                  "sd": 0.909677,
-                  "min": 0.6,
-                  "max": 11.2
+                  "missing": 7,
+                  "mean": 3.61684,
+                  "sd": 0.537857,
+                  "min": 2.275738,
+                  "max": 5.34421
                 },
                 "chr_poor_mental_health_days": {
                   "source_id": "chr_poor_mental_health_days",
                   "id": "chr_poor_mental_health_days",
                   "name": "chr_poor_mental_health_days",
-                  "duplicates": 24688,
+                  "duplicates": 360,
                   "info": {
                     "id": "chr_poor_mental_health_days",
                     "short_name": "Poor Mental Health Days",
@@ -3435,7 +3435,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3443,17 +3443,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 2010,
-                  "mean": 4.128936,
-                  "sd": 1.048567,
-                  "min": 0.4,
-                  "max": 10.1
+                  "missing": 7,
+                  "mean": 3.931107,
+                  "sd": 0.770168,
+                  "min": 2.4,
+                  "max": 6.728684
                 },
                 "chr_premature_death": {
                   "source_id": "chr_premature_death",
                   "id": "chr_premature_death",
                   "name": "chr_premature_death",
-                  "duplicates": 8307,
+                  "duplicates": 105,
                   "info": {
                     "id": "chr_premature_death",
                     "short_name": "Premature Death",
@@ -3473,7 +3473,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3481,17 +3481,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 1086,
-                  "mean": 8559.287104,
-                  "sd": 2834.350007,
-                  "min": 0,
-                  "max": 46417.851928
+                  "missing": 0,
+                  "mean": 7393.455128,
+                  "sd": 1544.945878,
+                  "min": 5038.05,
+                  "max": 13327.665964
                 },
                 "chr_premature_age_adjusted_mortality": {
                   "source_id": "chr_premature_age_adjusted_mortality",
                   "id": "chr_premature_age_adjusted_mortality",
                   "name": "chr_premature_age_adjusted_mortality",
-                  "duplicates": 30436,
+                  "duplicates": 285,
                   "info": {
                     "id": "chr_premature_age_adjusted_mortality",
                     "short_name": "Premature Age-Adjusted Mortality",
@@ -3511,7 +3511,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3519,17 +3519,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 10245,
-                  "mean": 416.932727,
-                  "sd": 123.674853,
-                  "min": 118.5,
-                  "max": 1948.611234
+                  "missing": 156,
+                  "mean": 362.140273,
+                  "sd": 69.616698,
+                  "min": 262.2,
+                  "max": 629.291493
                 },
                 "chr_life_expectancy": {
                   "source_id": "chr_life_expectancy",
                   "id": "chr_life_expectancy",
                   "name": "chr_life_expectancy",
-                  "duplicates": 31844,
+                  "duplicates": 519,
                   "info": {
                     "id": "chr_life_expectancy",
                     "short_name": "Life Expectancy",
@@ -3549,7 +3549,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3557,17 +3557,17 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 28773,
-                  "mean": 76.730568,
-                  "sd": 3.369253,
-                  "min": 53.980813,
-                  "max": 113.462137
+                  "missing": 468,
+                  "mean": 78.080964,
+                  "sd": 1.983766,
+                  "min": 71.920238,
+                  "max": 82.290383
                 },
                 "chr_preventable_hospital_stays": {
                   "source_id": "chr_preventable_hospital_stays",
                   "id": "chr_preventable_hospital_stays",
                   "name": "chr_preventable_hospital_stays",
-                  "duplicates": 23023,
+                  "duplicates": 18,
                   "info": {
                     "id": "chr_preventable_hospital_stays",
                     "short_name": "Preventable Hospital Stays",
@@ -3587,7 +3587,7 @@
                     "source_file": {
                       "project": "county_health_rankings",
                       "data_dir": "/data/county_health_rankings/standard",
-                      "file": "data_county.csv.gz"
+                      "file": "data_state.csv.gz"
                     }
                   },
                   "time_range": [
@@ -3595,11 +3595,11 @@
                     15
                   ],
                   "type": "float",
-                  "missing": 1467,
-                  "mean": 1750.494796,
-                  "sd": 2212.640029,
-                  "min": 12.23,
-                  "max": 33333
+                  "missing": 1,
+                  "mean": 1560.648149,
+                  "sd": 1856.112198,
+                  "min": 23.32,
+                  "max": 6168
                 }
               },
               "id": "outcome_name"
@@ -3669,7 +3669,7 @@
           "source_id": "chr_diabetes_prevalence",
           "id": "chr_diabetes_prevalence",
           "name": "chr_diabetes_prevalence",
-          "duplicates": 50020,
+          "duplicates": 542,
           "info": {
             "id": "chr_diabetes_prevalence",
             "short_name": "Diabetes Prevalence",
@@ -3689,7 +3689,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3697,17 +3697,17 @@
             15
           ],
           "type": "float",
-          "missing": 3152,
-          "mean": 0.110028,
-          "sd": 0.026496,
-          "min": 0.018,
-          "max": 0.341
+          "missing": 58,
+          "mean": 0.09675,
+          "sd": 0.017851,
+          "min": 0.048,
+          "max": 0.151
         },
         "chr_adult_obesity": {
           "source_id": "chr_adult_obesity",
           "id": "chr_adult_obesity",
           "name": "chr_adult_obesity",
-          "duplicates": 49865,
+          "duplicates": 409,
           "info": {
             "id": "chr_adult_obesity",
             "short_name": "Adult Obesity",
@@ -3727,7 +3727,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3735,17 +3735,17 @@
             15
           ],
           "type": "float",
-          "missing": 10,
-          "mean": 0.32385,
-          "sd": 0.053549,
-          "min": 0.107,
-          "max": 0.589
+          "missing": 3,
+          "mean": 0.294841,
+          "sd": 0.04286,
+          "min": 0.187,
+          "max": 0.415
         },
         "chr_poor_or_fair_health": {
           "source_id": "chr_poor_or_fair_health",
           "id": "chr_poor_or_fair_health",
           "name": "chr_poor_or_fair_health",
-          "duplicates": 35953,
+          "duplicates": 419,
           "info": {
             "id": "chr_poor_or_fair_health",
             "short_name": "Poor or Fair Health",
@@ -3765,7 +3765,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3773,17 +3773,17 @@
             15
           ],
           "type": "float",
-          "missing": 2439,
-          "mean": 0.176889,
-          "sd": 0.05353,
-          "min": 0.02,
-          "max": 0.508
+          "missing": 7,
+          "mean": 0.157342,
+          "sd": 0.031861,
+          "min": 0.1,
+          "max": 0.244723
         },
         "chr_poor_physical_health_days": {
           "source_id": "chr_poor_physical_health_days",
           "id": "chr_poor_physical_health_days",
           "name": "chr_poor_physical_health_days",
-          "duplicates": 24666,
+          "duplicates": 361,
           "info": {
             "id": "chr_poor_physical_health_days",
             "short_name": "Poor Physical Health Days",
@@ -3803,7 +3803,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3811,17 +3811,17 @@
             15
           ],
           "type": "float",
-          "missing": 1542,
-          "mean": 3.936851,
-          "sd": 0.909677,
-          "min": 0.6,
-          "max": 11.2
+          "missing": 7,
+          "mean": 3.61684,
+          "sd": 0.537857,
+          "min": 2.275738,
+          "max": 5.34421
         },
         "chr_poor_mental_health_days": {
           "source_id": "chr_poor_mental_health_days",
           "id": "chr_poor_mental_health_days",
           "name": "chr_poor_mental_health_days",
-          "duplicates": 24688,
+          "duplicates": 360,
           "info": {
             "id": "chr_poor_mental_health_days",
             "short_name": "Poor Mental Health Days",
@@ -3841,7 +3841,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3849,17 +3849,17 @@
             15
           ],
           "type": "float",
-          "missing": 2010,
-          "mean": 4.128936,
-          "sd": 1.048567,
-          "min": 0.4,
-          "max": 10.1
+          "missing": 7,
+          "mean": 3.931107,
+          "sd": 0.770168,
+          "min": 2.4,
+          "max": 6.728684
         },
         "chr_premature_death": {
           "source_id": "chr_premature_death",
           "id": "chr_premature_death",
           "name": "chr_premature_death",
-          "duplicates": 8307,
+          "duplicates": 105,
           "info": {
             "id": "chr_premature_death",
             "short_name": "Premature Death",
@@ -3879,7 +3879,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3887,17 +3887,17 @@
             15
           ],
           "type": "float",
-          "missing": 1086,
-          "mean": 8559.287104,
-          "sd": 2834.350007,
-          "min": 0,
-          "max": 46417.851928
+          "missing": 0,
+          "mean": 7393.455128,
+          "sd": 1544.945878,
+          "min": 5038.05,
+          "max": 13327.665964
         },
         "chr_premature_age_adjusted_mortality": {
           "source_id": "chr_premature_age_adjusted_mortality",
           "id": "chr_premature_age_adjusted_mortality",
           "name": "chr_premature_age_adjusted_mortality",
-          "duplicates": 30436,
+          "duplicates": 285,
           "info": {
             "id": "chr_premature_age_adjusted_mortality",
             "short_name": "Premature Age-Adjusted Mortality",
@@ -3917,7 +3917,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3925,17 +3925,17 @@
             15
           ],
           "type": "float",
-          "missing": 10245,
-          "mean": 416.932727,
-          "sd": 123.674853,
-          "min": 118.5,
-          "max": 1948.611234
+          "missing": 156,
+          "mean": 362.140273,
+          "sd": 69.616698,
+          "min": 262.2,
+          "max": 629.291493
         },
         "chr_life_expectancy": {
           "source_id": "chr_life_expectancy",
           "id": "chr_life_expectancy",
           "name": "chr_life_expectancy",
-          "duplicates": 31844,
+          "duplicates": 519,
           "info": {
             "id": "chr_life_expectancy",
             "short_name": "Life Expectancy",
@@ -3955,7 +3955,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -3963,17 +3963,17 @@
             15
           ],
           "type": "float",
-          "missing": 28773,
-          "mean": 76.730568,
-          "sd": 3.369253,
-          "min": 53.980813,
-          "max": 113.462137
+          "missing": 468,
+          "mean": 78.080964,
+          "sd": 1.983766,
+          "min": 71.920238,
+          "max": 82.290383
         },
         "chr_preventable_hospital_stays": {
           "source_id": "chr_preventable_hospital_stays",
           "id": "chr_preventable_hospital_stays",
           "name": "chr_preventable_hospital_stays",
-          "duplicates": 23023,
+          "duplicates": 18,
           "info": {
             "id": "chr_preventable_hospital_stays",
             "short_name": "Preventable Hospital Stays",
@@ -3993,7 +3993,7 @@
             "source_file": {
               "project": "county_health_rankings",
               "data_dir": "/data/county_health_rankings/standard",
-              "file": "data_county.csv.gz"
+              "file": "data_state.csv.gz"
             }
           },
           "time_range": [
@@ -4001,11 +4001,11 @@
             15
           ],
           "type": "float",
-          "missing": 1467,
-          "mean": 1750.494796,
-          "sd": 2212.640029,
-          "min": 12.23,
-          "max": 33333
+          "missing": 1,
+          "mean": 1560.648149,
+          "sd": 1856.112198,
+          "min": 23.32,
+          "max": 6168
         }
       },
       "id": "bundle_county_chronic/dist/county_chronic.parquet|outcome_name"
