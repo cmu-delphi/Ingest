@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 13132,
+      "bytes": 13126,
       "encoding": "windows-1252",
-      "md5": "77181df97947d60b8c14db4413812d47",
+      "md5": "0b70e9f7bf76b50142f58457e82a45db",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "9a007ea8fcb80d40dbe42e0ed4f351ac05117c43",
           "976bfe876620ca8546bdb06cb4bc1c1a3e6acdce",
           "a11a501c64bb15dd3c892194edde430c22338eef",
@@ -357,9 +358,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Tue Dec 29 07:14:32 2026 +0000",
           "Mon Dec 28 07:13:26 2026 +0000",
           "Sun Dec 27 07:09:36 2026 +0000",
@@ -534,6 +537,7 @@
           "Thu Jul 16 12:53:03 2026 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled daily data update",
           "scheduled daily data update",
@@ -718,8 +722,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:10:44.584363",
-      "last_modified": "2026-12-29 18:10:44.584363",
+      "created": "2026-12-30 07:10:29.20572",
+      "last_modified": "2026-12-30 07:10:29.20572",
       "vintage": {},
       "row_count": 1326,
       "entity_count": 263,
@@ -1186,7 +1190,7 @@
           },
           {
             "name": "date_scraped",
-            "duplicates": 1267,
+            "duplicates": 1266,
             "info": {
               "id": "date_scraped",
               "short_name": "Date Scraped",
@@ -1264,7 +1268,8 @@
               "12-19-2026": 35,
               "12-23-2026": 1,
               "12-26-2026": 42,
-              "12-29-2026": 50
+              "12-29-2026": 3,
+              "12-30-2026": 47
             }
           },
           {
@@ -1339,7 +1344,7 @@
           }
         ]
       },
-      "sha512": "2e2cd4de9f11d8b4bc989566a0806bdcc78b5721a9ac9db06300134e40aa8b220cbb5d5088afcb9f91a9f71593148485b9c9572470e2219167fa79e466089749"
+      "sha512": "ddb5afb0dfd6312649936e54c2c063fdf04921af801e631b3b40b74c715c376405f1211cb54fbd150fd960bd458e514cb246c65eb6b238b20162fb585e4868a8"
     }
   ],
   "measure_info": {
@@ -1461,7 +1466,7 @@
         "geography": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["05033", "05131", "21051", "29077", "53033", "55133"],
+          "added_levels": [],
           "dropped_levels": []
         },
         "time": {
@@ -1479,7 +1484,7 @@
         "estimated_onset": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-21-2026",
+          "added_levels": [],
           "dropped_levels": []
         },
         "value": {
@@ -1493,13 +1498,13 @@
         "date_scraped": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "12-30-2026",
           "dropped_levels": []
         },
         "date_epic_updated": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-29-2026",
+          "added_levels": [],
           "dropped_levels": []
         }
       }
