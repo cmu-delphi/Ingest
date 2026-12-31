@@ -4,14 +4,15 @@
   "licenses": [],
   "resources": [
     {
-      "bytes": 13126,
+      "bytes": 13146,
       "encoding": "windows-1252",
-      "md5": "0b70e9f7bf76b50142f58457e82a45db",
+      "md5": "deea32682b31c78c1e6b4835b6ca60d2",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "3fd2b287b63a275bd587aea78a21ae4a8c8a6af3",
           "2270595959fd7f58494770fa650167cd4cec2547",
           "9a007ea8fcb80d40dbe42e0ed4f351ac05117c43",
           "976bfe876620ca8546bdb06cb4bc1c1a3e6acdce",
@@ -359,9 +360,11 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Wed Dec 30 07:10:49 2026 +0000",
           "Tue Dec 29 18:38:40 2026 +0000",
           "Tue Dec 29 07:14:32 2026 +0000",
           "Mon Dec 28 07:13:26 2026 +0000",
@@ -537,6 +540,7 @@
           "Thu Jul 16 12:53:03 2026 -0400"
         ],
         "message": [
+          "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
           "scheduled daily data update",
@@ -722,11 +726,11 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-30 07:10:29.20572",
-      "last_modified": "2026-12-30 07:10:29.20572",
+      "created": "2026-12-31 07:10:04.597975",
+      "last_modified": "2026-12-31 07:10:04.597975",
       "vintage": {},
-      "row_count": 1326,
-      "entity_count": 263,
+      "row_count": 1327,
+      "entity_count": 264,
       "schema": {
         "fields": [
           {
@@ -894,6 +898,7 @@
               "37193": 4,
               "38059": 15,
               "39": 15,
+              "39035": 1,
               "39055": 6,
               "39061": 2,
               "39071": 1,
@@ -1003,13 +1008,13 @@
           },
           {
             "name": "time",
-            "duplicates": 1302,
+            "duplicates": 1303,
             "info": [],
             "time_range": [12, 18],
             "type": "string",
             "missing": 0,
             "table": {
-              "01-02-2027": 50,
+              "01-02-2027": 51,
               "07-18-2026": 14,
               "08-01-2026": 15,
               "08-08-2026": 38,
@@ -1037,7 +1042,7 @@
           },
           {
             "name": "condition",
-            "duplicates": 1301,
+            "duplicates": 1302,
             "info": {
               "id": "condition",
               "short_name": "Alerted Condition",
@@ -1072,7 +1077,7 @@
               "Heat Illness": 27,
               "Legionellosis": 8,
               "Lyme disease": 4,
-              "Measles": 115,
+              "Measles": 116,
               "Mpox": 9,
               "Rabies": 4,
               "Salmonellosis": 7,
@@ -1086,7 +1091,7 @@
           },
           {
             "name": "estimated_onset",
-            "duplicates": 1300,
+            "duplicates": 1301,
             "info": {
               "id": "estimated_onset",
               "short_name": "Estimated Onset Date",
@@ -1130,13 +1135,13 @@
               "11-23-2026": 15,
               "11-30-2026": 20,
               "12-07-2026": 21,
-              "12-14-2026": 11,
+              "12-14-2026": 12,
               "12-21-2026": 1
             }
           },
           {
             "name": "value",
-            "duplicates": 292,
+            "duplicates": 293,
             "info": {
               "id": "value",
               "short_name": "Health Alert Rate (Cases per 100k)",
@@ -1157,14 +1162,14 @@
             "time_range": [12, 18],
             "type": "float",
             "missing": 0,
-            "mean": 642.430468,
-            "sd": 1154.181949,
+            "mean": 640.403919,
+            "sd": 1156.597018,
             "min": 0,
             "max": 20000
           },
           {
             "name": "partial_week_flag",
-            "duplicates": 1324,
+            "duplicates": 1325,
             "info": {
               "id": "partial_week_flag",
               "short_name": "Partial Week?",
@@ -1183,14 +1188,14 @@
             "time_range": [12, 18],
             "type": "integer",
             "missing": 0,
-            "mean": 0.365762,
-            "sd": 0.481825,
+            "mean": 0.3685,
+            "sd": 0.48258,
             "min": 0,
             "max": 1
           },
           {
             "name": "date_scraped",
-            "duplicates": 1266,
+            "duplicates": 1267,
             "info": {
               "id": "date_scraped",
               "short_name": "Date Scraped",
@@ -1269,12 +1274,12 @@
               "12-23-2026": 1,
               "12-26-2026": 42,
               "12-29-2026": 3,
-              "12-30-2026": 47
+              "12-31-2026": 48
             }
           },
           {
             "name": "date_epic_updated",
-            "duplicates": 1280,
+            "duplicates": 1281,
             "info": {
               "id": "date_epic_updated",
               "short_name": "Date Epic Updated",
@@ -1339,12 +1344,12 @@
               "12-11-2026": 76,
               "12-18-2026": 36,
               "12-24-2026": 45,
-              "12-29-2026": 47
+              "12-30-2026": 48
             }
           }
         ]
       },
-      "sha512": "ddb5afb0dfd6312649936e54c2c063fdf04921af801e631b3b40b74c715c376405f1211cb54fbd150fd960bd458e514cb246c65eb6b238b20162fb585e4868a8"
+      "sha512": "37331b8bcd6a42eec524a7ce76049558239d86ff26baa03c621825e06f95ae6dc608c62391b63e6b722e0424b625e7e31517f2ebdea6a6492ddd4e2d6cf8f35b"
     }
   ],
   "measure_info": {
@@ -1466,7 +1471,7 @@
         "geography": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "39035",
           "dropped_levels": []
         },
         "time": {
@@ -1498,14 +1503,14 @@
         "date_scraped": {
           "status": "present",
           "same_type": true,
-          "added_levels": "12-30-2026",
-          "dropped_levels": []
+          "added_levels": "12-31-2026",
+          "dropped_levels": "12-30-2026"
         },
         "date_epic_updated": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
+          "added_levels": "12-30-2026",
+          "dropped_levels": "12-29-2026"
         }
       }
     }

@@ -3,14 +3,15 @@
   "title": "Bundle Respiratory",
   "resources": [
     {
-      "bytes": 1880738,
+      "bytes": 1899320,
       "encoding": "windows-1252",
-      "md5": "a0cacf6c7823a9d1eaa553bbe28bf7d1",
+      "md5": "6eeb02854117369941c9f16364ab4258",
       "format": "parquet",
       "name": "covid_ed_visits_by_county",
       "filename": "covid_ed_visits_by_county.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -201,6 +202,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -307,6 +309,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -455,6 +458,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -613,8 +617,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:31.56218",
-      "last_modified": "2026-12-29 18:37:31.56218",
+      "created": "2026-12-31 07:13:04.99426",
+      "last_modified": "2026-12-31 07:13:04.99426",
       "vintage": {},
       "row_count": 694161,
       "entity_count": 0,
@@ -988,17 +992,18 @@
           }
         ]
       },
-      "sha512": "4c57532dc26ff610ebd467d31bbcde24e775f89d88ba7dc99d7b34325f913b5e85c1ca468ba805c3703dcc76d37aa7192a904f928d9e1df906569b709bfddd77"
+      "sha512": "28a86e2a30e18a154ec522bc129d98294b986dbc73a10a21b6713f8584d71bd8053409e48f1972fe136a464715ae15fa5aacf594f1c51fb1d69c2dabab9c42bb"
     },
     {
-      "bytes": 950177,
+      "bytes": 944257,
       "encoding": "windows-1252",
-      "md5": "ebcaff1dd26bdeb22596ea4747ce39d6",
+      "md5": "2233dae3db27c331481b12971a848897",
       "format": "parquet",
       "name": "covid_overall_trends",
       "filename": "covid_overall_trends.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "e94cba81a7530101c6945fb8300297debb094152",
           "09ed3cfe70866f4ce678839e38719f64157f2a46",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
@@ -1300,6 +1305,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -1475,6 +1481,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Sat Dec 26 07:10:49 2026 +0000",
           "Fri Dec 25 18:39:02 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
@@ -1713,6 +1720,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -1961,8 +1969,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:30.887166",
-      "last_modified": "2026-12-29 18:37:30.887166",
+      "created": "2026-12-31 07:13:03.455258",
+      "last_modified": "2026-12-31 07:13:03.455258",
       "vintage": {},
       "row_count": 29806,
       "entity_count": 52,
@@ -2525,17 +2533,18 @@
           }
         ]
       },
-      "sha512": "70e01e8c409aac8e06497ef79e33cd262a5d79d72cd250b0bbc27d0f40753edba8e5b4b3908eadee8e6a5be1a9095e69a88695f6b752e2cedb146cc289b38063"
+      "sha512": "249c1e5fda2d16b94d578d01b4c7457c65a7a422c92243cb64a5534e9782b37a143262baedf2ef4b1ce04fb41d1f325cc9bc89f40243d5ba0e71cf2038bebea5"
     },
     {
-      "bytes": 1493493,
+      "bytes": 1495485,
       "encoding": "UTF-16BE",
-      "md5": "fcf5a02a29e1dcb5be7229397f843c18",
+      "md5": "a376fe7d337815af8b3d0ae3c3ab35b7",
       "format": "parquet",
       "name": "covid_trends_by_age",
       "filename": "covid_trends_by_age.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -2749,6 +2758,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -2864,6 +2874,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -3028,6 +3039,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -3202,8 +3214,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:34.04323",
-      "last_modified": "2026-12-29 18:37:34.04323",
+      "created": "2026-12-31 07:13:08.160265",
+      "last_modified": "2026-12-31 07:13:08.160265",
       "vintage": {},
       "row_count": 142439,
       "entity_count": 53,
@@ -3843,17 +3855,18 @@
           }
         ]
       },
-      "sha512": "fe5c6e41b2064da821e4ec00485ff635052515191fa35965bb741a2a2a485a58fbb1dd51a0e0e11e6445da6185ae24ece7b4b3e5b9456877cd9f33d5e0526c18"
+      "sha512": "66f80f9144a76f1e7584c7f05a5ce12546dd9c787d103a24035355ad700f404e6d640ee69a7429c22cbaa4f341f510230e2c5d83a99c5d92069c2bbb6c974944"
     },
     {
-      "bytes": 1924933,
+      "bytes": 1945963,
       "encoding": "windows-1252",
-      "md5": "ec1a9a625cbdaeb0032d4bf7deae31d5",
+      "md5": "830f4eacd4785fb1f4bb295c2b14d96a",
       "format": "parquet",
       "name": "flu_ed_visits_by_county",
       "filename": "flu_ed_visits_by_county.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -4044,6 +4057,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -4150,6 +4164,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -4298,6 +4313,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -4456,8 +4472,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:31.443177",
-      "last_modified": "2026-12-29 18:37:31.443177",
+      "created": "2026-12-31 07:13:04.66526",
+      "last_modified": "2026-12-31 07:13:04.66526",
       "vintage": {},
       "row_count": 694161,
       "entity_count": 0,
@@ -4831,17 +4847,18 @@
           }
         ]
       },
-      "sha512": "2d115f88415143304abf686bbcdcead70ae1d9f5da364ceff7cc7b75d653845deff4aff306092e6b6d996b16f78e635803bbe8cf0ba51fb0bb724744ae659f4e"
+      "sha512": "94116554f952353ed8216c538763a9064a725e9b6e81f7ad921634eba0ed2e0768c709384eeec8717cc86644ef089ccbad8a4044e0c124f3eaba5e936c65b93f"
     },
     {
-      "bytes": 959438,
+      "bytes": 953538,
       "encoding": "windows-1252",
-      "md5": "1020afb4c8cecfa028139d2e9fdee024",
+      "md5": "3df9ee175e0cf751263c1d15777eef8d",
       "format": "parquet",
       "name": "flu_overall_trends",
       "filename": "flu_overall_trends.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "e94cba81a7530101c6945fb8300297debb094152",
           "09ed3cfe70866f4ce678839e38719f64157f2a46",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
@@ -5158,6 +5175,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -5344,6 +5362,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Sat Dec 26 07:10:49 2026 +0000",
           "Fri Dec 25 18:39:02 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
@@ -5595,6 +5614,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -5856,8 +5876,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:30.826164",
-      "last_modified": "2026-12-29 18:37:30.826164",
+      "created": "2026-12-31 07:13:03.364258",
+      "last_modified": "2026-12-31 07:13:03.364258",
       "vintage": {},
       "row_count": 30411,
       "entity_count": 52,
@@ -6969,17 +6989,18 @@
           }
         ]
       },
-      "sha512": "4795388615829c091144c101a5b3fac2550e846c49f73be14218e95fe351ec09fb8f7bf04b9710b618aefd31a47117a63cd8eec3f5c62cd7fd62b30be3c0b592"
+      "sha512": "f90bff332de37187838b48c7fb1b43581c42d83790288118787bc502b7581137dd90c90a8f4c5d9c6ddf1f28534db82a699f32230f92e3a143db7960476d1c87"
     },
     {
-      "bytes": 1376775,
+      "bytes": 1368380,
       "encoding": "UTF-16BE",
-      "md5": "83c5f7c0b376e7f61d0e83550c62b0c4",
+      "md5": "7532c15d8af7e1b6c3aaab73ac23bf4c",
       "format": "parquet",
       "name": "flu_trends_by_age",
       "filename": "flu_trends_by_age.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -7193,6 +7214,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -7308,6 +7330,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -7472,6 +7495,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -7646,8 +7670,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:33.988229",
-      "last_modified": "2026-12-29 18:37:33.988229",
+      "created": "2026-12-31 07:13:08.074265",
+      "last_modified": "2026-12-31 07:13:08.074265",
       "vintage": {},
       "row_count": 38664,
       "entity_count": 52,
@@ -8028,17 +8052,18 @@
           }
         ]
       },
-      "sha512": "e00e022a5a99f6ce1e97db9448e69287e9bea9c5a8c9e2a2a1de11ed7cefcde29460cea760fbb3f0971eef44b873a74c09a6719d751dee01bfb76d1af1347931"
+      "sha512": "968b7d269ebe56dfbd7aeec13a25781a9e402131f0ce5219601acab8e298c6a3d56a39a71225e62a75879f2d6f1bdf9a83f3e590c839655f58757ecc60641268"
     },
     {
-      "bytes": 141423,
+      "bytes": 131280,
       "encoding": "windows-1252",
-      "md5": "5bddfcbb86fe7aed0872d015f426e01d",
+      "md5": "5491f043cae1a7eeecb27f67c96278db",
       "format": "parquet",
       "name": "other_measures_trends",
       "filename": "other_measures_trends.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -8137,6 +8162,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -8149,6 +8175,7 @@
           "anshap32 <73296024+anshap32@users.noreply.github.com>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -8204,6 +8231,7 @@
           "Mon Jul 6 14:46:24 2026 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -8269,78 +8297,78 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:35.156253",
-      "last_modified": "2026-12-29 18:37:35.156253",
+      "created": "2026-12-31 07:13:09.971268",
+      "last_modified": "2026-12-31 07:13:09.971268",
       "vintage": {},
-      "row_count": 135579,
+      "row_count": 136047,
       "entity_count": 52,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 135527,
+            "duplicates": 135995,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
             "missing": 0,
             "table": {
-              "Alabama": 2625,
-              "Alaska": 2625,
-              "Arizona": 2625,
-              "Arkansas": 2625,
-              "California": 2625,
-              "Colorado": 2625,
-              "Connecticut": 2625,
-              "Delaware": 2364,
-              "District of Columbia": 2592,
-              "Florida": 2364,
-              "Georgia": 2625,
-              "Hawaii": 2625,
-              "Idaho": 2625,
-              "Illinois": 2625,
-              "Indiana": 2625,
-              "Iowa": 2625,
-              "Kansas": 2625,
-              "Kentucky": 2625,
-              "Louisiana": 2625,
-              "Maine": 2538,
-              "Maryland": 2625,
-              "Massachusetts": 2625,
-              "Michigan": 2625,
-              "Minnesota": 2625,
-              "Mississippi": 2364,
-              "Missouri": 2625,
-              "Montana": 2625,
-              "Nebraska": 2625,
-              "Nevada": 2625,
-              "New Hampshire": 2625,
-              "New Jersey": 2625,
-              "New Mexico": 2625,
-              "New York": 2625,
-              "North Carolina": 2625,
-              "North Dakota": 2625,
-              "Ohio": 2625,
-              "Oklahoma": 2625,
-              "Oregon": 2625,
-              "Pennsylvania": 2625,
-              "Rhode Island": 2364,
-              "South Carolina": 2625,
-              "South Dakota": 2625,
-              "Tennessee": 2625,
-              "Texas": 2625,
-              "United States": 2868,
-              "Utah": 2625,
-              "Vermont": 2625,
-              "Virginia": 2625,
-              "Washington": 2625,
-              "West Virginia": 2625,
-              "Wisconsin": 2625,
-              "Wyoming": 2625
+              "Alabama": 2634,
+              "Alaska": 2634,
+              "Arizona": 2634,
+              "Arkansas": 2634,
+              "California": 2634,
+              "Colorado": 2634,
+              "Connecticut": 2634,
+              "Delaware": 2373,
+              "District of Columbia": 2601,
+              "Florida": 2373,
+              "Georgia": 2634,
+              "Hawaii": 2634,
+              "Idaho": 2634,
+              "Illinois": 2634,
+              "Indiana": 2634,
+              "Iowa": 2634,
+              "Kansas": 2634,
+              "Kentucky": 2634,
+              "Louisiana": 2634,
+              "Maine": 2547,
+              "Maryland": 2634,
+              "Massachusetts": 2634,
+              "Michigan": 2634,
+              "Minnesota": 2634,
+              "Mississippi": 2373,
+              "Missouri": 2634,
+              "Montana": 2634,
+              "Nebraska": 2634,
+              "Nevada": 2634,
+              "New Hampshire": 2634,
+              "New Jersey": 2634,
+              "New Mexico": 2634,
+              "New York": 2634,
+              "North Carolina": 2634,
+              "North Dakota": 2634,
+              "Ohio": 2634,
+              "Oklahoma": 2634,
+              "Oregon": 2634,
+              "Pennsylvania": 2634,
+              "Rhode Island": 2373,
+              "South Carolina": 2634,
+              "South Dakota": 2634,
+              "Tennessee": 2634,
+              "Texas": 2634,
+              "United States": 2877,
+              "Utah": 2634,
+              "Vermont": 2634,
+              "Virginia": 2634,
+              "Washington": 2634,
+              "West Virginia": 2634,
+              "Wisconsin": 2634,
+              "Wyoming": 2634
             }
           },
           {
             "name": "date",
-            "duplicates": 135237,
+            "duplicates": 135705,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -8686,13 +8714,13 @@
               "2026-12-23": 420,
               "2026-12-24": 420,
               "2026-12-25": 420,
-              "2026-12-26": 420,
+              "2026-12-26": 888,
               "2026-12-27": 420
             }
           },
           {
             "name": "source",
-            "duplicates": 135576,
+            "duplicates": 136044,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -8700,12 +8728,12 @@
             "table": {
               "CDC CFA Rt": 12684,
               "CDC NCHS Mortality": 1683,
-              "CDC NNDSS": 121212
+              "CDC NNDSS": 121680
             }
           },
           {
             "name": "variable",
-            "duplicates": 135558,
+            "duplicates": 136026,
             "info": [],
             "time_range": [-1, -1],
             "type": "string",
@@ -8720,15 +8748,15 @@
               "cdc_rt_rsv": 1390,
               "cdc_rt_rsv_lower": 1390,
               "cdc_rt_rsv_upper": 1390,
-              "haemophilus_influenzae_invasive_disease_age_5_years_non_b_serotype": 13468,
-              "haemophilus_influenzae_invasive_disease_age_5_years_nontypeable": 13468,
-              "haemophilus_influenzae_invasive_disease_age_5_years_serotype_b": 13468,
-              "haemophilus_influenzae_invasive_disease_age_5_years_unknown_serotype": 13468,
-              "haemophilus_influenzae_invasive_disease_all_ages_all_serotypes": 13468,
-              "influenza_associated_pediatric_mortality": 13468,
-              "novel_influenza_a_virus_infections_confirmed": 13468,
-              "novel_influenza_a_virus_infections_total": 13468,
-              "pertussis": 13468,
+              "haemophilus_influenzae_invasive_disease_age_5_years_non_b_serotype": 13520,
+              "haemophilus_influenzae_invasive_disease_age_5_years_nontypeable": 13520,
+              "haemophilus_influenzae_invasive_disease_age_5_years_serotype_b": 13520,
+              "haemophilus_influenzae_invasive_disease_age_5_years_unknown_serotype": 13520,
+              "haemophilus_influenzae_invasive_disease_all_ages_all_serotypes": 13520,
+              "influenza_associated_pediatric_mortality": 13520,
+              "novel_influenza_a_virus_infections_confirmed": 13520,
+              "novel_influenza_a_virus_infections_total": 13520,
+              "pertussis": 13520,
               "rate_chronic_lower_respiratory_diseases": 561,
               "rate_covid_19": 561,
               "rate_influenza_and_pneumonia": 561
@@ -8736,29 +8764,30 @@
           },
           {
             "name": "value",
-            "duplicates": 127767,
+            "duplicates": 128229,
             "info": [],
             "time_range": [-1, -1],
             "type": "float",
             "missing": 0,
-            "mean": 39.309995,
-            "sd": 503.28496,
+            "mean": 39.485691,
+            "sd": 504.328553,
             "min": 0,
             "max": 35493
           }
         ]
       },
-      "sha512": "8ea787e5b6998173421e7bddc27081eb9a92bebb0ad7c463b1cfd041f45e8417d9b72e0ef1c7fccd84e190d34400ad420734bc67e40e3a67885bdc6759dca478"
+      "sha512": "a8e52024514e500b9562f4b5089e33be4a60283c970f2167662c423ab65c23a9841f1b9cb6c6fbd8f7f26465e8f958654f49c51f96d6f73bfa02dab394a1a4c5"
     },
     {
-      "bytes": 140891,
+      "bytes": 140812,
       "encoding": "UTF-16BE",
-      "md5": "4ae52f67551a8c5cbf64c1325b9b7866",
+      "md5": "c76a619b458a053dbaa826a03b60f893",
       "format": "parquet",
       "name": "pneumococcus_by_geography_year",
       "filename": "pneumococcus_by_geography_year.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -8904,6 +8933,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -8965,6 +8995,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -9068,6 +9099,7 @@
           "Wed Nov 26 09:28:06 2025 -0500"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -9181,8 +9213,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:34.974249",
-      "last_modified": "2026-12-29 18:37:34.974249",
+      "created": "2026-12-31 07:13:09.706268",
+      "last_modified": "2026-12-31 07:13:09.706268",
       "vintage": {},
       "row_count": 23760,
       "entity_count": 10,
@@ -9410,17 +9442,18 @@
           }
         ]
       },
-      "sha512": "eb4391ddd317d1c9eacd964ef9beffcf210fe00f44a3367d0a9872ff1eb750661538099122c68f24253c9759a163b1533032673356da6b5b50a57a852e082857"
+      "sha512": "367ed805195a24b84dd012d8ca0adb9ed3e1b3039954da4fbffe0063ff2fe9372989770c907a50c328cf1a171e5db51ee3d8ff3833e8c950d5ef1ca291e44bd7"
     },
     {
-      "bytes": 4752,
+      "bytes": 4756,
       "encoding": "UTF-16BE",
-      "md5": "db606f14cbec5ef3cc7c6ecf137d7d76",
+      "md5": "8483cd54b7539b64a939aad78d636a6c",
       "format": "parquet",
       "name": "pneumococcus_by_geography",
       "filename": "pneumococcus_by_geography.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -9579,6 +9612,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -9653,6 +9687,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -9769,6 +9804,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -9895,8 +9931,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:34.768245",
-      "last_modified": "2026-12-29 18:37:34.768245",
+      "created": "2026-12-31 07:13:09.367267",
+      "last_modified": "2026-12-31 07:13:09.367267",
       "vintage": {},
       "row_count": 880,
       "entity_count": 10,
@@ -10097,17 +10133,18 @@
           }
         ]
       },
-      "sha512": "9d7263439878c07f72678a64611018d6171121cdef2e4b9c74ca43a8dddc4862e2dc86551d74fb9716cb51f20c226507f1b305a7fbf7925e33f396ab6fa85f5b"
+      "sha512": "74230b8963d6cb49275c0b644e8828dffdee6b4d0ccf64c9d538da5b989e476afb1b6dbffa6e7d434f3299fcbd690d449201f0cd4bbc0c951303c828c1487de7"
     },
     {
-      "bytes": 1847,
+      "bytes": 1857,
       "encoding": "windows-1252",
-      "md5": "5bd128f5875aa7beef9e9c995766fbe0",
+      "md5": "a9968b6721573c9c5d537b6672877e7c",
       "format": "parquet",
       "name": "pneumococcus_comparison",
       "filename": "pneumococcus_comparison.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -10228,6 +10265,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -10264,6 +10302,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -10342,6 +10381,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -10430,8 +10470,8 @@
       "id_length": 11,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:35.01325",
-      "last_modified": "2026-12-29 18:37:35.01325",
+      "created": "2026-12-31 07:13:09.754268",
+      "last_modified": "2026-12-31 07:13:09.754268",
       "vintage": {},
       "row_count": 15,
       "entity_count": 1,
@@ -10543,17 +10583,18 @@
           }
         ]
       },
-      "sha512": "749e86c834370d1bae9e9bd835f3412fb86e80f76c6e53fe26d71d7218afc3a032f25c37ba21659006a09c48ba674feffcd2bff1cba59aa1f76a74ce4b9c4bfe"
+      "sha512": "009c77c4f8126fc2ac9f6f968160d1904462c27888d5f77e894916f9e019f42c96625edeb256a6024ccfca6587f938ec38a68a06714ee55d38d3d99f2cc8133f"
     },
     {
-      "bytes": 41805,
+      "bytes": 41787,
       "encoding": "windows-1252",
-      "md5": "eeef8921e750e6abc7a268e06c38a0cb",
+      "md5": "4e64150971292ab2b368315ff343a5fe",
       "format": "parquet",
       "name": "pneumococcus_serotype_trends",
       "filename": "pneumococcus_serotype_trends.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -10715,6 +10756,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -10792,6 +10834,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -10911,6 +10954,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -11040,8 +11084,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:34.696243",
-      "last_modified": "2026-12-29 18:37:34.696243",
+      "created": "2026-12-31 07:13:09.267267",
+      "last_modified": "2026-12-31 07:13:09.267267",
       "vintage": {},
       "row_count": 9504,
       "entity_count": 0,
@@ -11233,17 +11277,18 @@
           }
         ]
       },
-      "sha512": "9cb669882d26051a04e56ce8d2fdb306e6fb25160f1cf507ff0f10b51800072c34e94928c2e052b84c102da313acd75e36fc7b620e7144917f5dfdeaa95c7a24"
+      "sha512": "94d1859c3774a3729bed18bc60f69562de6440364fdf7a0cdb8a4d91cb6b9ffdc324634f8590a3c12213a7ee8fdeab1b2fc1c0f4ce1c4177ad1a0bb10364c318"
     },
     {
-      "bytes": 1728770,
+      "bytes": 1758683,
       "encoding": "windows-1252",
-      "md5": "8ff7bef95de30bdc30a0176394d0bdc2",
+      "md5": "b69e0e7df4396d056f031760a0b479de",
       "format": "parquet",
       "name": "rsv_ed_visits_by_county",
       "filename": "rsv_ed_visits_by_county.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -11434,6 +11479,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -11540,6 +11586,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -11688,6 +11735,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -11846,8 +11894,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:31.323175",
-      "last_modified": "2026-12-29 18:37:31.323175",
+      "created": "2026-12-31 07:13:04.335259",
+      "last_modified": "2026-12-31 07:13:04.335259",
       "vintage": {},
       "row_count": 694161,
       "entity_count": 0,
@@ -12221,17 +12269,18 @@
           }
         ]
       },
-      "sha512": "02ad0f816c839774d156ce55b90b77c3690000d7b4e1c9aaa4a75b7bbf800386a0d00de6e0ddfd6e4effcd21e690539c800ceff199709d19a8e870e5bd6a801d"
+      "sha512": "38d8e919c0e2a7f42403a6f7a2aade2a11ea872e9a36e0c16e8098cac967a5c6d766cbcf61fea1469b129d4a92d80f03f135c62bc1dcfccfd4cfbbf7c73afa32"
     },
     {
-      "bytes": 868815,
+      "bytes": 873530,
       "encoding": "windows-1252",
-      "md5": "b2a1fc214d92ea6ed4d079eec644a2e7",
+      "md5": "21bf16217867024430e1d087d70bff87",
       "format": "parquet",
       "name": "rsv_google_dma",
       "filename": "rsv_google_dma.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "6f61ae2026190ca27695e508135f6de0b844f100",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
@@ -12450,6 +12499,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -12546,6 +12596,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Tue Dec 22 18:50:38 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
@@ -12703,6 +12754,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled data build",
@@ -12870,8 +12922,8 @@
       "id_length": "NA",
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:34.640242",
-      "last_modified": "2026-12-29 18:37:34.640242",
+      "created": "2026-12-31 07:13:09.197267",
+      "last_modified": "2026-12-31 07:13:09.197267",
       "vintage": {},
       "row_count": 322350,
       "entity_count": 0,
@@ -13044,17 +13096,18 @@
           }
         ]
       },
-      "sha512": "ecc952c09aa2b9575f82b1beb1019a985e23a08c4a87cef2a55a16a4ad5736812c1814737a4131793f5537e8ea124890ad80ea80a3758a5053a7c7cdb85ecc61"
+      "sha512": "259d5bbca18aa2665680a313583d33ac6e81c15824819a4fa21c59c1e75146011ef2883decf02082f4d99c518a6b1b0388fc969c5f319c0d0be93a731e60a8df"
     },
     {
-      "bytes": 720681,
+      "bytes": 716565,
       "encoding": "windows-1252",
-      "md5": "7c060a3069811dd1b46199dbb0e416dc",
+      "md5": "7f5884cfebf44fa4b83b9d4b6bbabe9c",
       "format": "parquet",
       "name": "rsv_overall_trends",
       "filename": "rsv_overall_trends.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "e94cba81a7530101c6945fb8300297debb094152",
           "09ed3cfe70866f4ce678839e38719f64157f2a46",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
@@ -13339,6 +13392,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -13497,6 +13551,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Sat Dec 26 07:10:49 2026 +0000",
           "Fri Dec 25 18:39:02 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
@@ -13718,6 +13773,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -13949,8 +14005,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:30.764163",
-      "last_modified": "2026-12-29 18:37:30.764163",
+      "created": "2026-12-31 07:13:03.264257",
+      "last_modified": "2026-12-31 07:13:03.264257",
       "vintage": {},
       "row_count": 26953,
       "entity_count": 52,
@@ -14477,17 +14533,18 @@
           }
         ]
       },
-      "sha512": "7e9f3fc88ae83a4a7cc8918eca0385de7d6b31cbcc007d64c4d1a40598470c3e206d3203ab49e7449e976b7bdc047a71b61d95df8dcecee547b916497743045e"
+      "sha512": "aa83ce1caea9bb8e6eec4d738bf67eaa36a9ef3030805885031658144b3543a0c20ed81ff81209c6627be3d234f5f61be58b66f42ed13f7d30c20faf107e418d"
     },
     {
-      "bytes": 44548,
+      "bytes": 44628,
       "encoding": "windows-1252",
-      "md5": "06aff5aa1219642c4631ad6bd3d8e6c3",
+      "md5": "acbca438e7385d211202759fabd03493",
       "format": "parquet",
       "name": "rsv_positive_tests",
       "filename": "rsv_positive_tests.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "e94cba81a7530101c6945fb8300297debb094152",
           "09ed3cfe70866f4ce678839e38719f64157f2a46",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
@@ -14693,6 +14750,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -14810,6 +14868,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Sat Dec 26 07:10:49 2026 +0000",
           "Fri Dec 25 18:39:02 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
@@ -14971,6 +15030,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -15142,8 +15202,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:30.913166",
-      "last_modified": "2026-12-29 18:37:30.913166",
+      "created": "2026-12-31 07:13:03.509258",
+      "last_modified": "2026-12-31 07:13:03.509258",
       "vintage": {},
       "row_count": 3586,
       "entity_count": 11,
@@ -15700,17 +15760,18 @@
           }
         ]
       },
-      "sha512": "4f4cfe03d239117bd490b001b06ee510a626e95d6ed878b6eceb144ab9875a228f55e91865e9b6a3f2919bcae0058cd7aa98e2b516c43c251fe42ba1518d5abc"
+      "sha512": "e55ca827670f87700b41ff9371a3ba63abcb330666ed1dfe996f80cd92217079e54342ccddb999ef5a4d6850edc442d752a04ed5de9cdd3b523262118ac1db95"
     },
     {
-      "bytes": 164425,
+      "bytes": 165851,
       "encoding": "windows-1252",
-      "md5": "f12b31a12f92d23a2e9f4ea445558063",
+      "md5": "54137ca24715e3e6d205f4a2ffadcbab",
       "format": "parquet",
       "name": "rsv_testing_pct",
       "filename": "rsv_testing_pct.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -15880,6 +15941,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -15965,6 +16027,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -16092,6 +16155,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -16229,8 +16293,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:30.978168",
-      "last_modified": "2026-12-29 18:37:30.978168",
+      "created": "2026-12-31 07:13:03.622258",
+      "last_modified": "2026-12-31 07:13:03.622258",
       "vintage": {},
       "row_count": 25886,
       "entity_count": 52,
@@ -16595,17 +16659,18 @@
           }
         ]
       },
-      "sha512": "4d7a9859a0eea28f5b55cb74f8f927c496dba4044d2b9b21c7de53592ead5b7034a104ab2995c9971d6972dc4eab9217effa20d90e227046e7a0c6105d61c6d7"
+      "sha512": "dc3f2e1bf3813ebb65649ea58b8b8920d8c2f73dbf2304890e1c921f8c7b4295aea371247154e93c97e74ade4dc40a3c8cd647c4374eccbd3d72dc043fc72f3e"
     },
     {
-      "bytes": 1419897,
+      "bytes": 1404779,
       "encoding": "UTF-16BE",
-      "md5": "713703d3ceb57faeb794bff86725336c",
+      "md5": "dfe354ee653b95c64e96f239ca9d0f81",
       "format": "parquet",
       "name": "rsv_trends_by_age",
       "filename": "rsv_trends_by_age.parquet",
       "versions": {
         "hash": [
+          "2270595959fd7f58494770fa650167cd4cec2547",
           "de67f5f066666951cdf331b1bb4f0ec5e0a60c09",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "35b8c36a2b76e649567422581c2c30f3b612279e",
@@ -16819,6 +16884,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -16934,6 +17000,7 @@
           "Weinberger <daniel.weinberger@yale.edu>"
         ],
         "date": [
+          "Tue Dec 29 18:38:40 2026 +0000",
           "Thu Dec 24 07:13:15 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Thu Dec 17 07:14:22 2026 +0000",
@@ -17098,6 +17165,7 @@
           "Sun Aug 10 23:21:57 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled daily data update",
           "scheduled data build",
           "scheduled daily data update",
@@ -17272,8 +17340,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-29 18:37:33.955228",
-      "last_modified": "2026-12-29 18:37:33.955228",
+      "created": "2026-12-31 07:13:08.024265",
+      "last_modified": "2026-12-31 07:13:08.024265",
       "vintage": {},
       "row_count": 47868,
       "entity_count": 52,
@@ -17654,7 +17722,7 @@
           }
         ]
       },
-      "sha512": "d879f63d464df198a6cdfcf2c236440b3b3ca5d4dc50bd1d9b85bafb2e3c246740dc15367cf9dec242443fa16cc4e00c55d4e368a21b033d8f7dbbf0e57f6a64"
+      "sha512": "f7248dd51809b5d59618b5c1b2013a0430202747a715a12c6da3372538a5702c7f913e2a2bcd33e833564e01a646417b479f96a10dfada65b0806b2abd54ec4c"
     }
   ],
   "measure_info": {
@@ -20213,7 +20281,7 @@
         "week_end": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-19",
+          "added_levels": [],
           "dropped_levels": []
         },
         "percent_visits_covid": {
@@ -20239,7 +20307,7 @@
           "status": "present",
           "same_type": true,
           "added_levels": [],
-          "dropped_levels": "2024-12-21"
+          "dropped_levels": []
         },
         "value": {
           "status": "present",
@@ -20275,7 +20343,7 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-19",
+          "added_levels": [],
           "dropped_levels": []
         },
         "geography": {
@@ -20334,7 +20402,7 @@
         "week_end": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-19",
+          "added_levels": [],
           "dropped_levels": []
         },
         "percent_visits_flu": {
@@ -20360,7 +20428,7 @@
           "status": "present",
           "same_type": true,
           "added_levels": [],
-          "dropped_levels": ["2024-12-19", "2024-12-20", "2024-12-21", "2024-12-22", "2024-12-23", "2024-12-24", "2024-12-25"]
+          "dropped_levels": []
         },
         "value": {
           "status": "present",
@@ -20396,8 +20464,8 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-19",
-          "dropped_levels": "2024-12-14"
+          "added_levels": [],
+          "dropped_levels": []
         },
         "geography": {
           "status": "present",
@@ -20451,8 +20519,8 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"],
-          "dropped_levels": ["2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27"]
+          "added_levels": [],
+          "dropped_levels": []
         },
         "source": {
           "status": "present",
@@ -20610,7 +20678,7 @@
         "week_end": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-19",
+          "added_levels": [],
           "dropped_levels": []
         },
         "percent_visits_rsv": {
@@ -20633,8 +20701,8 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-26",
-          "dropped_levels": "2024-12-21"
+          "added_levels": [],
+          "dropped_levels": []
         },
         "value": {
           "status": "present",
@@ -20655,7 +20723,7 @@
           "status": "present",
           "same_type": true,
           "added_levels": [],
-          "dropped_levels": "2024-12-21"
+          "dropped_levels": []
         },
         "value": {
           "status": "present",
@@ -20785,8 +20853,8 @@
         "date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-19",
-          "dropped_levels": "2024-12-14"
+          "added_levels": [],
+          "dropped_levels": []
         },
         "geography": {
           "status": "present",
