@@ -3,14 +3,15 @@
   "title": "Respnet",
   "resources": [
     {
-      "bytes": 206313,
+      "bytes": 206938,
       "encoding": "windows-1252",
-      "md5": "6b6c20a60caa7827977fd623beff14f6",
+      "md5": "58e00541c9986e423be11be015e90f40",
       "format": "csv",
       "name": "data.csv",
       "filename": "data.csv.gz",
       "versions": {
         "hash": [
+          "09ed3cfe70866f4ce678839e38719f64157f2a46",
           "275002c3930efe41e13e0b096eeb9529d5981cdd",
           "b90ff2b601505ba0fa9225cd21644a90dada2d9a",
           "5a85f41619d558f3911c5b7390f1acab04556f83",
@@ -103,6 +104,7 @@
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
+          "GitHub Actions <actions@github.com>",
           "anshap32 <73296024+anshap32@users.noreply.github.com>",
           "GitHub Actions <actions@github.com>",
           "GitHub Actions <actions@github.com>",
@@ -151,6 +153,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Fri Dec 25 18:39:02 2026 +0000",
           "Fri Dec 18 19:01:10 2026 +0000",
           "Fri Dec 11 21:28:40 2026 +0000",
           "Fri Dec 4 18:47:37 2026 +0000",
@@ -221,6 +224,7 @@
           "Mon Jul 14 12:53:14 2025 -0400"
         ],
         "message": [
+          "scheduled data build",
           "scheduled data build",
           "scheduled data build",
           "scheduled data build",
@@ -317,18 +321,18 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-25 18:14:03.165738",
-      "last_modified": "2026-12-25 18:14:03.165738",
+      "created": "2027-01-01 18:13:59.466144",
+      "last_modified": "2027-01-01 18:13:59.466144",
       "vintage": {},
-      "row_count": 42593,
+      "row_count": 42698,
       "entity_count": 17,
       "schema": {
         "fields": [
           {
             "name": "time",
-            "duplicates": 42123,
+            "duplicates": 42227,
             "info": [],
-            "time_range": [407, 408],
+            "time_range": [408, 409],
             "type": "string",
             "missing": 0,
             "table": {
@@ -801,39 +805,40 @@
               "2026-11-28": 105,
               "2026-12-05": 105,
               "2026-12-12": 105,
-              "2026-12-19": 105
+              "2026-12-19": 105,
+              "2026-12-26": 105
             }
           },
           {
             "name": "geography",
-            "duplicates": 42576,
+            "duplicates": 42681,
             "info": [],
-            "time_range": [407, 408],
+            "time_range": [408, 409],
             "type": "string",
             "missing": 0,
             "table": {
-              "00": 3042,
-              "06": 3042,
-              "08": 2856,
-              "09": 2856,
-              "13": 3042,
+              "00": 3049,
+              "06": 3049,
+              "08": 2863,
+              "09": 2863,
+              "13": 3049,
               "19": 815,
-              "24": 3042,
-              "26": 2856,
-              "27": 3042,
-              "35": 2949,
-              "36": 3042,
-              "37": 864,
+              "24": 3049,
+              "26": 2863,
+              "27": 3049,
+              "35": 2956,
+              "36": 3049,
+              "37": 871,
               "39": 1757,
-              "41": 3042,
-              "47": 3042,
-              "49": 2856,
-              "53": 448
+              "41": 3049,
+              "47": 3049,
+              "49": 2863,
+              "53": 455
             }
           },
           {
             "name": "age",
-            "duplicates": 42586,
+            "duplicates": 42691,
             "info": {
               "id": "age",
               "short_name": "Age group",
@@ -843,22 +848,22 @@
               "measure_type": "age",
               "unit": "age group (years)"
             },
-            "time_range": [407, 408],
+            "time_range": [408, 409],
             "type": "string",
             "missing": 0,
             "table": {
-              "<1 Years": 5839,
-              "1-4 Years": 5839,
-              "18-49 Years": 6366,
-              "5-17 Years": 5839,
-              "50-64 Years": 6366,
-              "65+ Years": 6366,
-              "Total": 5978
+              "<1 Years": 5854,
+              "1-4 Years": 5854,
+              "18-49 Years": 6381,
+              "5-17 Years": 5854,
+              "50-64 Years": 6381,
+              "65+ Years": 6381,
+              "Total": 5993
             }
           },
           {
             "name": "rate_covid",
-            "duplicates": 41851,
+            "duplicates": 41956,
             "info": {
               "id": "rate_covid",
               "short_name": "Number of laboratory confirmed cases of COVID-19 per 100,000 people",
@@ -877,17 +882,17 @@
                 }
               ]
             },
-            "time_range": [407, 408],
+            "time_range": [408, 409],
             "type": "float",
             "missing": 86,
-            "mean": 4.7813,
-            "sd": 9.954596,
+            "mean": 4.78013,
+            "sd": 9.946066,
             "min": 0,
             "max": 189.2
           },
           {
             "name": "rate_rsv",
-            "duplicates": 41660,
+            "duplicates": 41764,
             "info": {
               "id": "rate_rsv",
               "short_name": "Number of laboratory confirmed cases of RSV per 100,000 people",
@@ -906,17 +911,17 @@
                 }
               ]
             },
-            "time_range": [407, 408],
+            "time_range": [408, 409],
             "type": "float",
             "missing": 0,
-            "mean": 3.911521,
-            "sd": 18.283666,
+            "mean": 3.917734,
+            "sd": 18.274963,
             "min": 0,
             "max": 739.3
           },
           {
             "name": "rate_flu",
-            "duplicates": 42416,
+            "duplicates": 42521,
             "info": {
               "id": "rate_flu",
               "short_name": "Number of laboratory confirmed cases of influenza per 100,000 people",
@@ -935,17 +940,17 @@
                 }
               ]
             },
-            "time_range": [0, 407],
+            "time_range": [0, 408],
             "type": "float",
-            "missing": 36615,
-            "mean": 1.412094,
-            "sd": 2.823565,
+            "missing": 36705,
+            "mean": 1.42568,
+            "sd": 2.836605,
             "min": 0,
             "max": 30.3
           }
         ]
       },
-      "sha512": "36333f649feffb86a1f30d675588888dbf4b2760a5235a2df8178297c2459e3d7157a57f10e647f9b6bd5397c57e6148c5e220384938160392e1d14f9d82928c"
+      "sha512": "fde252212f532cdbf72db715911dc6e0f9a833b4a806f09b63cec6793bc99148b57cbd333e6af140b354b6b20f5d1ea286eeb0ddc5233fa0eb8158c23a08dfd6"
     }
   ],
   "measure_info": {
@@ -1055,7 +1060,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-19",
+          "added_levels": "2026-12-26",
           "dropped_levels": []
         },
         "geography": {
